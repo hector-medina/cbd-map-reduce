@@ -1,0 +1,5 @@
+Adult Education	18617	2303	12.37%
+Higher Education	463915	44458	9.58%
+School Education	139753	24193	17.31%
+Vocational Education and Training	222300	23617	10.62%
+Youth	268484	68499	25.51%

@@ -1,0 +1,4746 @@
+IT - Italy -> ES - Spain	27824
+ES - Spain -> IT - Italy	24753
+FR - France -> ES - Spain	22875
+DE - Germany -> ES - Spain	16888
+PL - Poland -> ES - Spain	12822
+FR - France -> IT - Italy	11073
+DE - Germany -> FR - France	10372
+ES - Spain -> FR - France	10215
+IT - Italy -> FR - France	9924
+FR - France -> IE - Ireland	9805
+FR - France -> DE - Germany	9767
+PL - Poland -> IT - Italy	9447
+ES - Spain -> PT - Portugal	8935
+DE - Germany -> IT - Italy	8704
+ES - Spain -> DE - Germany	8333
+PL - Poland -> EL - Greece	7859
+IT - Italy -> DE - Germany	7641
+NL - Netherlands -> ES - Spain	7208
+FR - France -> BE - Belgium	7108
+DE - Germany -> IE - Ireland	6909
+PT - Portugal -> ES - Spain	6662
+IT - Italy -> IE - Ireland	6532
+RO - Romania -> ES - Spain	6029
+UK - United Kingdom -> ES - Spain	5817
+ES - Spain -> ES - Spain	5791
+ES - Spain -> PL - Poland	5756
+IT - Italy -> IT - Italy	5751
+PL - Poland -> PL - Poland	5461
+DE - Germany -> AT - Austria	5365
+PL - Poland -> PT - Portugal	5092
+FR - France -> PT - Portugal	5009
+DE - Germany -> DE - Germany	4984
+PL - Poland -> DE - Germany	4931
+RO - Romania -> PT - Portugal	4930
+IT - Italy -> PT - Portugal	4781
+EL - Greece -> ES - Spain	4732
+DE - Germany -> UK - United Kingdom	4695
+SK - Slovakia -> CZ - Czechia	4692
+FR - France -> MT - Malta	4659
+TR - Turkey -> DE - Germany	4428
+TR - Türkiye -> DE - Germany	4413
+IT - Italy -> MT - Malta	4394
+ES - Spain -> IE - Ireland	4337
+PT - Portugal -> IT - Italy	4263
+RO - Romania -> IT - Italy	4170
+DE - Germany -> SE - Sweden	4083
+DE - Germany -> NL - Netherlands	3922
+RO - Romania -> RO - Romania	3821
+DE - Germany -> FI - Finland	3812
+NL - Netherlands -> DE - Germany	3784
+CZ - Czechia -> ES - Spain	3633
+BE - Belgium -> FR - France	3625
+FR - France -> NL - Netherlands	3624
+FR - France -> SE - Sweden	3542
+FR - France -> FR - France	3517
+EL - Greece -> IT - Italy	3498
+SE - Sweden -> ES - Spain	3455
+BE - Belgium -> ES - Spain	3435
+IT - Italy -> BE - Belgium	3324
+ES - Spain -> NL - Netherlands	3293
+AT - Austria -> DE - Germany	3281
+HU - Hungary -> ES - Spain	3172
+DE - Germany -> PT - Portugal	3124
+DE - Germany -> NO - Norway	3119
+ES - Spain -> BE - Belgium	3109
+HU - Hungary -> IT - Italy	3066
+TR - Türkiye -> PL - Poland	3065
+FR - France -> FI - Finland	3053
+RO - Romania -> HU - Hungary	3017
+ES - Spain -> FI - Finland	2811
+ES - Spain -> CZ - Czechia	2802
+IT - Italy -> PL - Poland	2786
+ES - Spain -> UK - United Kingdom	2783
+FR - France -> EL - Greece	2782
+DE - Germany -> EL - Greece	2769
+FR - France -> UK - United Kingdom	2699
+NL - Netherlands -> IT - Italy	2590
+DE - Germany -> MT - Malta	2582
+UK - United Kingdom -> FR - France	2556
+DE - Germany -> PL - Poland	2545
+BG - Bulgaria -> BG - Bulgaria	2538
+AT - Austria -> ES - Spain	2488
+CZ - Czechia -> DE - Germany	2470
+IT - Italy -> NL - Netherlands	2454
+FI - Finland -> ES - Spain	2392
+TR - Turkey -> ES - Spain	2390
+HU - Hungary -> DE - Germany	2374
+TR - Türkiye -> IT - Italy	2362
+PL - Poland -> CZ - Czechia	2358
+IT - Italy -> EL - Greece	2355
+HU - Hungary -> EL - Greece	2352
+DE - Germany -> DK - Denmark	2335
+FR - France -> CZ - Czechia	2309
+TR - Turkey -> RO - Romania	2305
+TR - Turkey -> TR - Turkey	2288
+FR - France -> PL - Poland	2258
+TR - Türkiye -> ES - Spain	2236
+TR - Turkey -> IT - Italy	2216
+BG - Bulgaria -> ES - Spain	2188
+DK - Denmark -> ES - Spain	2152
+RO - Romania -> PL - Poland	2137
+CZ - Czechia -> IT - Italy	2128
+DE - Germany -> TR - Türkiye	2125
+BG - Bulgaria -> IT - Italy	2119
+BE - Belgium -> NL - Netherlands	2100
+UK - United Kingdom -> IT - Italy	2096
+NL - Netherlands -> UK - United Kingdom	2093
+FR - France -> NO - Norway	2088
+IE - Ireland -> ES - Spain	2084
+ES - Spain -> EL - Greece	2078
+EL - Greece -> DE - Germany	2074
+AT - Austria -> IT - Italy	2068
+BE - Belgium -> IT - Italy	2043
+RO - Romania -> FR - France	2027
+SE - Sweden -> IT - Italy	2017
+TR - Turkey -> CZ - Czechia	2011
+PL - Poland -> FR - France	1992
+LT - Lithuania -> IT - Italy	1985
+AT - Austria -> FR - France	1983
+TR - Türkiye -> TR - Türkiye	1981
+RO - Romania -> CY - Cyprus	1963
+HR - Croatia -> ES - Spain	1945
+PL - Poland -> MT - Malta	1944
+TR - Türkiye -> AT - Austria	1936
+FR - France -> DK - Denmark	1920
+DK - Denmark -> DE - Germany	1918
+RO - Romania -> EL - Greece	1917
+TR - Türkiye -> CZ - Czechia	1913
+IT - Italy -> FI - Finland	1909
+LT - Lithuania -> PL - Poland	1909
+CZ - Czechia -> SK - Slovakia	1906
+ES - Spain -> SE - Sweden	1905
+HR - Croatia -> HR - Croatia	1904
+CZ - Czechia -> IE - Ireland	1902
+PT - Portugal -> PT - Portugal	1888
+DE - Germany -> BE - Belgium	1885
+IT - Italy -> AT - Austria	1877
+NL - Netherlands -> SE - Sweden	1860
+TR - Turkey -> PL - Poland	1851
+CZ - Czechia -> PT - Portugal	1826
+DE - Germany -> CZ - Czechia	1822
+FI - Finland -> DE - Germany	1789
+IT - Italy -> UK - United Kingdom	1777
+EL - Greece -> CY - Cyprus	1771
+HU - Hungary -> HU - Hungary	1764
+IT - Italy -> SE - Sweden	1749
+TR - Türkiye -> RO - Romania	1749
+SK - Slovakia -> ES - Spain	1712
+ES - Spain -> MT - Malta	1704
+TR - Turkey -> AT - Austria	1700
+LT - Lithuania -> ES - Spain	1698
+NL - Netherlands -> FR - France	1685
+EL - Greece -> EL - Greece	1682
+ES - Spain -> RO - Romania	1672
+SI - Slovenia -> ES - Spain	1668
+PT - Portugal -> PL - Poland	1644
+AT - Austria -> IE - Ireland	1641
+RO - Romania -> TR - Türkiye	1633
+HU - Hungary -> RO - Romania	1627
+NL - Netherlands -> BE - Belgium	1627
+UA - Ukraine -> DE - Germany	1623
+RO - Romania -> DE - Germany	1614
+IT - Italy -> RO - Romania	1596
+SE - Sweden -> FR - France	1582
+ES - Spain -> AT - Austria	1553
+PT - Portugal -> FR - France	1543
+FR - France -> AT - Austria	1540
+TR - Turkey -> PT - Portugal	1539
+PT - Portugal -> DE - Germany	1519
+FR - France -> HU - Hungary	1514
+NO - Norway -> ES - Spain	1507
+NL - Netherlands -> FI - Finland	1484
+RO - Romania -> BG - Bulgaria	1468
+SK - Slovakia -> PL - Poland	1459
+CZ - Czechia -> PL - Poland	1458
+RO - Romania -> TR - Turkey	1449
+EL - Greece -> FR - France	1444
+PL - Poland -> SK - Slovakia	1432
+SE - Sweden -> DE - Germany	1423
+ES - Spain -> HU - Hungary	1420
+CZ - Czechia -> CZ - Czechia	1418
+UK - United Kingdom -> PT - Portugal	1390
+IT - Italy -> CZ - Czechia	1387
+PL - Poland -> IE - Ireland	1378
+DE - Germany -> HU - Hungary	1363
+SI - Slovenia -> SI - Slovenia	1361
+FI - Finland -> IT - Italy	1346
+ES - Spain -> DK - Denmark	1345
+UK - United Kingdom -> DE - Germany	1339
+SK - Slovakia -> SK - Slovakia	1336
+FI - Finland -> FI - Finland	1334
+FR - France -> LU - Luxembourg	1331
+BG - Bulgaria -> PT - Portugal	1319
+NL - Netherlands -> DK - Denmark	1315
+BE - Belgium -> DE - Germany	1312
+ES - Spain -> SI - Slovenia	1286
+NL - Netherlands -> NO - Norway	1280
+NL - Netherlands -> AT - Austria	1278
+EL - Greece -> PT - Portugal	1276
+UA - Ukraine -> PL - Poland	1261
+CZ - Czechia -> AT - Austria	1257
+NL - Netherlands -> PT - Portugal	1240
+FR - France -> RO - Romania	1235
+LV - Latvia -> LT - Lithuania	1233
+NO - Norway -> DE - Germany	1233
+GE - Georgia -> GE - Georgia	1232
+EL - Greece -> RO - Romania	1230
+SK - Slovakia -> HU - Hungary	1227
+HU - Hungary -> PT - Portugal	1200
+IE - Ireland -> FR - France	1198
+ES - Spain -> NO - Norway	1197
+HU - Hungary -> FR - France	1188
+ES - Spain -> HR - Croatia	1186
+HU - Hungary -> PL - Poland	1178
+TR - Turkey -> HU - Hungary	1178
+CY - Cyprus -> EL - Greece	1177
+BE - Belgium -> PT - Portugal	1171
+HR - Croatia -> SI - Slovenia	1168
+LV - Latvia -> ES - Spain	1156
+LV - Latvia -> IT - Italy	1152
+NL - Netherlands -> IE - Ireland	1139
+HR - Croatia -> IT - Italy	1134
+IT - Italy -> NO - Norway	1133
+NO - Norway -> NO - Norway	1125
+BE - Belgium -> FI - Finland	1123
+SK - Slovakia -> IT - Italy	1121
+TR - Turkey -> NL - Netherlands	1103
+EL - Greece -> PL - Poland	1096
+BG - Bulgaria -> RO - Romania	1091
+PL - Poland -> LT - Lithuania	1079
+IT - Italy -> DK - Denmark	1071
+CZ - Czechia -> FR - France	1070
+LT - Lithuania -> PT - Portugal	1070
+TR - Türkiye -> FR - France	1062
+NO - Norway -> IT - Italy	1055
+SI - Slovenia -> PT - Portugal	1053
+PL - Poland -> SE - Sweden	1051
+LT - Lithuania -> DE - Germany	1047
+IT - Italy -> HU - Hungary	1041
+PT - Portugal -> CZ - Czechia	1032
+BG - Bulgaria -> DE - Germany	1027
+FI - Finland -> FR - France	1024
+NO - Norway -> DK - Denmark	1024
+NO - Norway -> FR - France	1024
+TR - Türkiye -> HU - Hungary	1021
+TR - Türkiye -> NL - Netherlands	1018
+FI - Finland -> NL - Netherlands	1015
+PL - Poland -> HR - Croatia	1009
+PT - Portugal -> EL - Greece	1003
+LT - Lithuania -> LV - Latvia	1001
+PL - Poland -> RO - Romania	1001
+RO - Romania -> CZ - Czechia	1001
+PL - Poland -> HU - Hungary	983
+LT - Lithuania -> LT - Lithuania	982
+CZ - Czechia -> MT - Malta	979
+HR - Croatia -> PT - Portugal	978
+AT - Austria -> BE - Belgium	972
+ES - Spain -> TR - Türkiye	955
+TR - Türkiye -> PT - Portugal	953
+DK - Denmark -> IT - Italy	949
+EE - Estonia -> IT - Italy	946
+HR - Croatia -> DE - Germany	945
+UK - United Kingdom -> NL - Netherlands	935
+DK - Denmark -> NO - Norway	932
+HU - Hungary -> IE - Ireland	927
+BE - Belgium -> BE - Belgium	919
+EE - Estonia -> ES - Spain	910
+ES - Spain -> LT - Lithuania	908
+EE - Estonia -> EE - Estonia	902
+DK - Denmark -> FR - France	892
+LV - Latvia -> LV - Latvia	892
+PL - Poland -> CY - Cyprus	876
+EE - Estonia -> DE - Germany	856
+UK - United Kingdom -> UK - United Kingdom	852
+HU - Hungary -> MT - Malta	851
+SK - Slovakia -> DE - Germany	849
+IE - Ireland -> DE - Germany	845
+SK - Slovakia -> PT - Portugal	844
+AT - Austria -> AT - Austria	843
+AT - Austria -> NL - Netherlands	841
+FR - France -> HR - Croatia	825
+PT - Portugal -> BE - Belgium	824
+PL - Poland -> TR - Türkiye	823
+LV - Latvia -> DE - Germany	821
+HU - Hungary -> AT - Austria	819
+SE - Sweden -> NL - Netherlands	819
+FR - France -> TR - Türkiye	818
+PT - Portugal -> NL - Netherlands	812
+DK - Denmark -> IE - Ireland	809
+DE - Germany -> HR - Croatia	799
+AT - Austria -> FI - Finland	795
+IT - Italy -> LT - Lithuania	795
+NL - Netherlands -> NL - Netherlands	793
+CZ - Czechia -> HU - Hungary	780
+HU - Hungary -> CZ - Czechia	780
+LT - Lithuania -> FR - France	780
+DK - Denmark -> NL - Netherlands	777
+AT - Austria -> SE - Sweden	776
+IT - Italy -> SI - Slovenia	775
+IT - Italy -> CY - Cyprus	772
+ES - Spain -> BG - Bulgaria	768
+NL - Netherlands -> MT - Malta	767
+SI - Slovenia -> DE - Germany	763
+LV - Latvia -> PL - Poland	762
+DE - Germany -> LV - Latvia	758
+BG - Bulgaria -> EL - Greece	757
+DE - Germany -> IS - Iceland	748
+EL - Greece -> NL - Netherlands	739
+DE - Germany -> RO - Romania	737
+PT - Portugal -> HU - Hungary	735
+PL - Poland -> AT - Austria	728
+BE - Belgium -> SE - Sweden	722
+TR - Turkey -> FR - France	715
+TR - Türkiye -> BG - Bulgaria	712
+BG - Bulgaria -> PL - Poland	703
+SE - Sweden -> UK - United Kingdom	698
+DE - Germany -> SI - Slovenia	696
+BG - Bulgaria -> TR - Türkiye	693
+FR - France -> SI - Slovenia	690
+SI - Slovenia -> IT - Italy	680
+ES - Spain -> TR - Turkey	677
+FI - Finland -> BE - Belgium	677
+FR - France -> LT - Lithuania	676
+NL - Netherlands -> CZ - Czechia	673
+CZ - Czechia -> UK - United Kingdom	671
+IT - Italy -> BG - Bulgaria	666
+PL - Poland -> BG - Bulgaria	663
+CZ - Czechia -> FI - Finland	661
+NO - Norway -> UK - United Kingdom	661
+IT - Italy -> TR - Turkey	660
+AT - Austria -> PT - Portugal	659
+RO - Romania -> HR - Croatia	658
+PT - Portugal -> HR - Croatia	655
+ES - Spain -> SK - Slovakia	654
+BE - Belgium -> IE - Ireland	650
+EL - Greece -> CZ - Czechia	650
+UA - Ukraine -> ES - Spain	650
+DE - Germany -> EE - Estonia	649
+BG - Bulgaria -> TR - Turkey	646
+SE - Sweden -> BE - Belgium	632
+IT - Italy -> TR - Türkiye	626
+PL - Poland -> NL - Netherlands	623
+CZ - Czechia -> EL - Greece	620
+RS - Serbia -> RS - Serbia	618
+FI - Finland -> AT - Austria	613
+SE - Sweden -> IE - Ireland	605
+CZ - Czechia -> SI - Slovenia	602
+PT - Portugal -> SI - Slovenia	602
+CZ - Czechia -> NL - Netherlands	600
+FI - Finland -> PT - Portugal	600
+HU - Hungary -> SK - Slovakia	600
+FR - France -> IS - Iceland	598
+TR - Türkiye -> EL - Greece	597
+UK - United Kingdom -> MT - Malta	597
+IT - Italy -> HR - Croatia	595
+SI - Slovenia -> HR - Croatia	595
+LT - Lithuania -> TR - Turkey	594
+NL - Netherlands -> EL - Greece	594
+PL - Poland -> TR - Turkey	591
+IS - Iceland -> IS - Iceland	590
+PT - Portugal -> FI - Finland	589
+UK - United Kingdom -> SE - Sweden	588
+BE - Belgium -> UK - United Kingdom	586
+BE - Belgium -> MT - Malta	582
+SE - Sweden -> DK - Denmark	578
+ES - Spain -> IS - Iceland	577
+IE - Ireland -> IE - Ireland	575
+LV - Latvia -> PT - Portugal	575
+EL - Greece -> AT - Austria	574
+PT - Portugal -> IE - Ireland	573
+SE - Sweden -> SE - Sweden	569
+SI - Slovenia -> AT - Austria	569
+PT - Portugal -> RO - Romania	563
+BE - Belgium -> DK - Denmark	562
+CY - Cyprus -> CY - Cyprus	558
+ES - Spain -> LV - Latvia	555
+BE - Belgium -> AT - Austria	554
+DK - Denmark -> UK - United Kingdom	554
+RS - Serbia -> IT - Italy	546
+RO - Romania -> AT - Austria	545
+SK - Slovakia -> IE - Ireland	545
+CZ - Czechia -> BE - Belgium	543
+DE - Germany -> LT - Lithuania	543
+HU - Hungary -> UK - United Kingdom	543
+FI - Finland -> SE - Sweden	538
+IT - Italy -> LV - Latvia	536
+SE - Sweden -> NO - Norway	536
+FR - France -> EE - Estonia	535
+UK - United Kingdom -> RO - Romania	535
+EE - Estonia -> FI - Finland	534
+HU - Hungary -> CY - Cyprus	534
+UK - United Kingdom -> EL - Greece	533
+HU - Hungary -> FI - Finland	530
+AL - Albania -> IT - Italy	527
+DE - Germany -> TR - Turkey	527
+PL - Poland -> SI - Slovenia	526
+LV - Latvia -> EE - Estonia	520
+IE - Ireland -> IT - Italy	518
+PL - Poland -> UK - United Kingdom	518
+DK - Denmark -> IS - Iceland	508
+PL - Poland -> BE - Belgium	508
+EL - Greece -> HU - Hungary	507
+DK - Denmark -> DK - Denmark	505
+HU - Hungary -> NL - Netherlands	501
+BG - Bulgaria -> FR - France	500
+EL - Greece -> TR - Turkey	498
+HR - Croatia -> IE - Ireland	497
+ES - Spain -> CY - Cyprus	494
+SK - Slovakia -> AT - Austria	492
+LT - Lithuania -> EL - Greece	491
+DK - Denmark -> BE - Belgium	490
+NO - Norway -> NL - Netherlands	486
+MA - Morocco -> MA - Morocco	484
+FI - Finland -> IE - Ireland	480
+AT - Austria -> HR - Croatia	479
+AT - Austria -> UK - United Kingdom	479
+LT - Lithuania -> CZ - Czechia	477
+RS - Serbia -> EL - Greece	477
+IE - Ireland -> NL - Netherlands	475
+NL - Netherlands -> HU - Hungary	474
+TR - Türkiye -> LT - Lithuania	474
+PL - Poland -> LV - Latvia	472
+EE - Estonia -> PT - Portugal	469
+LT - Lithuania -> MT - Malta	469
+ES - Spain -> EE - Estonia	468
+MT - Malta -> IT - Italy	467
+EL - Greece -> UK - United Kingdom	464
+PT - Portugal -> MT - Malta	463
+SE - Sweden -> PT - Portugal	461
+BE - Belgium -> NO - Norway	460
+IT - Italy -> EE - Estonia	458
+MK - The Republic of North Macedonia -> TR - Turkey	458
+PT - Portugal -> BG - Bulgaria	457
+AT - Austria -> DK - Denmark	456
+EL - Greece -> BG - Bulgaria	454
+PL - Poland -> DK - Denmark	451
+TR - Turkey -> UK - United Kingdom	451
+HU - Hungary -> HR - Croatia	448
+IT - Italy -> SK - Slovakia	448
+LT - Lithuania -> TR - Türkiye	448
+TR - Turkey -> LT - Lithuania	447
+AM - Armenia -> GE - Georgia	445
+PT - Portugal -> AT - Austria	444
+SK - Slovakia -> MT - Malta	443
+FI - Finland -> DK - Denmark	442
+HR - Croatia -> PL - Poland	442
+LT - Lithuania -> EE - Estonia	440
+DK - Denmark -> SE - Sweden	437
+UA - Ukraine -> FR - France	437
+TR - Turkey -> BE - Belgium	434
+EL - Greece -> BE - Belgium	433
+MK - North Macedonia -> TR - Türkiye	433
+SK - Slovakia -> HR - Croatia	433
+TR - Türkiye -> MK - North Macedonia	433
+RS - Serbia -> ES - Spain	430
+FR - France -> BG - Bulgaria	429
+DE - Germany -> CY - Cyprus	428
+CZ - Czechia -> LV - Latvia	424
+LT - Lithuania -> RO - Romania	423
+NL - Netherlands -> TR - Türkiye	422
+TR - Türkiye -> BE - Belgium	422
+SE - Sweden -> AT - Austria	421
+BE - Belgium -> CA - Canada	418
+HU - Hungary -> DK - Denmark	418
+FR - France -> CY - Cyprus	417
+PL - Poland -> FI - Finland	413
+RO - Romania -> BE - Belgium	408
+SI - Slovenia -> PL - Poland	406
+SI - Slovenia -> CZ - Czechia	405
+UA - Ukraine -> HU - Hungary	405
+UK - United Kingdom -> DK - Denmark	403
+AM - Armenia -> AM - Armenia	394
+RO - Romania -> SK - Slovakia	394
+EE - Estonia -> FR - France	393
+BE - Belgium -> CZ - Czechia	388
+BG - Bulgaria -> HU - Hungary	387
+FR - France -> LV - Latvia	385
+TR - Turkey -> FI - Finland	385
+CZ - Czechia -> HR - Croatia	383
+AT - Austria -> SI - Slovenia	382
+IL - Israel -> DE - Germany	382
+LT - Lithuania -> AT - Austria	381
+EL - Greece -> SE - Sweden	380
+RS - Serbia -> DE - Germany	378
+RS - Serbia -> SI - Slovenia	378
+DK - Denmark -> AT - Austria	375
+RO - Romania -> SI - Slovenia	375
+LT - Lithuania -> NL - Netherlands	374
+AT - Austria -> NO - Norway	373
+GE - Georgia -> PL - Poland	370
+PT - Portugal -> TR - Türkiye	369
+SE - Sweden -> FI - Finland	369
+UK - United Kingdom -> FI - Finland	369
+MK - North Macedonia -> MK - North Macedonia	367
+CZ - Czechia -> SE - Sweden	365
+GE - Georgia -> DE - Germany	364
+RO - Romania -> LT - Lithuania	364
+CZ - Czechia -> CY - Cyprus	363
+LV - Latvia -> EL - Greece	362
+AT - Austria -> MT - Malta	361
+CY - Cyprus -> IT - Italy	359
+HR - Croatia -> FR - France	359
+PT - Portugal -> SE - Sweden	358
+LT - Lithuania -> CY - Cyprus	357
+SI - Slovenia -> FI - Finland	357
+BE - Belgium -> EL - Greece	356
+SE - Sweden -> MT - Malta	354
+FI - Finland -> EL - Greece	353
+FI - Finland -> UK - United Kingdom	353
+FR - France -> SK - Slovakia	352
+BA - Bosnia and Herzegovina -> ES - Spain	350
+NO - Norway -> PT - Portugal	349
+PL - Poland -> NO - Norway	348
+PT - Portugal -> LT - Lithuania	347
+UK - United Kingdom -> BE - Belgium	347
+IT - Italy -> IS - Iceland	346
+EL - Greece -> FI - Finland	345
+SK - Slovakia -> FR - France	345
+FR - France -> CA - Canada	344
+HR - Croatia -> AT - Austria	342
+MK - North Macedonia -> BG - Bulgaria	342
+DE - Germany -> BG - Bulgaria	339
+SK - Slovakia -> RO - Romania	339
+BG - Bulgaria -> AT - Austria	337
+LV - Latvia -> RO - Romania	336
+PT - Portugal -> UK - United Kingdom	335
+CZ - Czechia -> RO - Romania	334
+SE - Sweden -> IS - Iceland	334
+AT - Austria -> CZ - Czechia	333
+TR - Turkey -> DK - Denmark	332
+CY - Cyprus -> PL - Poland	329
+DE - Germany -> LU - Luxembourg	329
+PT - Portugal -> TR - Turkey	329
+DK - Denmark -> PT - Portugal	327
+MT - Malta -> MT - Malta	326
+RS - Serbia -> HR - Croatia	326
+PL - Poland -> GE - Georgia	325
+LV - Latvia -> FR - France	322
+LT - Lithuania -> HU - Hungary	320
+FI - Finland -> CZ - Czechia	319
+MK - North Macedonia -> RO - Romania	319
+HR - Croatia -> RO - Romania	318
+LT - Lithuania -> FI - Finland	318
+BE - Belgium -> PL - Poland	317
+GE - Georgia -> IT - Italy	317
+DE - Germany -> GE - Georgia	314
+UK - United Kingdom -> TR - Turkey	314
+EE - Estonia -> LV - Latvia	313
+FR - France -> MA - Morocco	313
+PT - Portugal -> DK - Denmark	313
+LV - Latvia -> CZ - Czechia	312
+RO - Romania -> NL - Netherlands	312
+AT - Austria -> EL - Greece	311
+MK - North Macedonia -> IT - Italy	310
+LT - Lithuania -> DK - Denmark	309
+LT - Lithuania -> NO - Norway	309
+LT - Lithuania -> SI - Slovenia	309
+AL - Albania -> ES - Spain	308
+FR - France -> TR - Turkey	308
+CZ - Czechia -> NO - Norway	307
+FI - Finland -> EE - Estonia	306
+HU - Hungary -> TR - Turkey	303
+GE - Georgia -> ES - Spain	302
+UA - Ukraine -> LT - Lithuania	302
+CY - Cyprus -> DE - Germany	301
+DK - Denmark -> FI - Finland	301
+HU - Hungary -> TR - Türkiye	300
+IE - Ireland -> UK - United Kingdom	299
+IS - Iceland -> DK - Denmark	299
+CZ - Czechia -> DK - Denmark	298
+FI - Finland -> NO - Norway	298
+UA - Ukraine -> IT - Italy	298
+MK - The Republic of North Macedonia -> IT - Italy	297
+TR - Türkiye -> LV - Latvia	297
+EL - Greece -> IE - Ireland	296
+UK - United Kingdom -> CZ - Czechia	296
+UK - United Kingdom -> IE - Ireland	295
+FI - Finland -> IS - Iceland	294
+RS - Serbia -> BG - Bulgaria	291
+EE - Estonia -> NL - Netherlands	289
+DE - Germany -> IL - Israel	288
+HU - Hungary -> BE - Belgium	288
+LU - Luxembourg -> DE - Germany	288
+TR - Turkey -> EL - Greece	288
+BG - Bulgaria -> CZ - Czechia	287
+EE - Estonia -> CY - Cyprus	287
+LV - Latvia -> CY - Cyprus	287
+RS - Serbia -> HU - Hungary	286
+SI - Slovenia -> IE - Ireland	286
+BE - Belgium -> EE - Estonia	284
+CZ - Czechia -> EE - Estonia	284
+UA - Ukraine -> IE - Ireland	281
+EL - Greece -> TR - Türkiye	279
+IE - Ireland -> FI - Finland	279
+PT - Portugal -> SK - Slovakia	279
+BG - Bulgaria -> MK - The Republic of North Macedonia	277
+CZ - Czechia -> TR - Türkiye	277
+IE - Ireland -> BE - Belgium	277
+MT - Malta -> ES - Spain	277
+SI - Slovenia -> FR - France	276
+TR - Turkey -> BG - Bulgaria	276
+HR - Croatia -> EL - Greece	275
+RO - Romania -> MT - Malta	273
+RO - Romania -> UK - United Kingdom	273
+CY - Cyprus -> ES - Spain	272
+LU - Luxembourg -> LU - Luxembourg	271
+TR - Türkiye -> FI - Finland	271
+SI - Slovenia -> NL - Netherlands	270
+CZ - Czechia -> TR - Turkey	269
+MK - North Macedonia -> HR - Croatia	266
+UK - United Kingdom -> NO - Norway	266
+BE - Belgium -> LU - Luxembourg	265
+EL - Greece -> LT - Lithuania	265
+HU - Hungary -> SI - Slovenia	265
+CZ - Czechia -> LT - Lithuania	263
+UA - Ukraine -> GE - Georgia	263
+BE - Belgium -> HU - Hungary	262
+BE - Belgium -> SI - Slovenia	260
+BG - Bulgaria -> CY - Cyprus	260
+TR - Turkey -> LV - Latvia	260
+DE - Germany -> SK - Slovakia	258
+UK - United Kingdom -> AT - Austria	258
+HR - Croatia -> HU - Hungary	256
+BG - Bulgaria -> MT - Malta	255
+BG - Bulgaria -> RS - Serbia	255
+LT - Lithuania -> HR - Croatia	255
+RO - Romania -> LV - Latvia	254
+PT - Portugal -> CY - Cyprus	253
+NO - Norway -> BE - Belgium	251
+UA - Ukraine -> RO - Romania	251
+DK - Denmark -> CZ - Czechia	250
+MA - Morocco -> ES - Spain	250
+SK - Slovakia -> EL - Greece	249
+NO - Norway -> SE - Sweden	247
+PT - Portugal -> NO - Norway	247
+AT - Austria -> HU - Hungary	246
+EE - Estonia -> DK - Denmark	245
+NO - Norway -> AT - Austria	245
+IT - Italy -> AL - Albania	244
+PL - Poland -> EE - Estonia	244
+HR - Croatia -> CZ - Czechia	243
+HR - Croatia -> NL - Netherlands	243
+IT - Italy -> GE - Georgia	243
+LT - Lithuania -> UK - United Kingdom	243
+NO - Norway -> IE - Ireland	243
+FI - Finland -> HU - Hungary	241
+FI - Finland -> MT - Malta	241
+LT - Lithuania -> BE - Belgium	241
+EE - Estonia -> LT - Lithuania	238
+TR - Türkiye -> SE - Sweden	237
+LT - Lithuania -> SE - Sweden	236
+SE - Sweden -> EL - Greece	236
+TR - Turkey -> SE - Sweden	236
+MK - North Macedonia -> ES - Spain	235
+EE - Estonia -> CZ - Czechia	234
+BA - Bosnia and Herzegovina -> DE - Germany	233
+EL - Greece -> SI - Slovenia	233
+HR - Croatia -> TR - Turkey	233
+MK - North Macedonia -> PL - Poland	233
+LV - Latvia -> AT - Austria	231
+TR - Türkiye -> SI - Slovenia	230
+NL - Netherlands -> PL - Poland	229
+EL - Greece -> HR - Croatia	228
+SI - Slovenia -> RS - Serbia	228
+UA - Ukraine -> CZ - Czechia	228
+IE - Ireland -> PT - Portugal	227
+BE - Belgium -> HR - Croatia	226
+EE - Estonia -> PL - Poland	226
+SK - Slovakia -> FI - Finland	226
+AM - Armenia -> ES - Spain	224
+BG - Bulgaria -> MK - North Macedonia	224
+IT - Italy -> CH - Switzerland	223
+TR - Turkey -> MK - The Republic of North Macedonia	223
+BE - Belgium -> TR - Türkiye	222
+LU - Luxembourg -> FR - France	220
+RO - Romania -> DK - Denmark	220
+HU - Hungary -> NO - Norway	219
+RS - Serbia -> FR - France	218
+TN - Tunisia -> FR - France	218
+AL - Albania -> RO - Romania	217
+TR - Türkiye -> HR - Croatia	217
+AL - Albania -> DE - Germany	216
+LV - Latvia -> NL - Netherlands	216
+SK - Slovakia -> SI - Slovenia	215
+NO - Norway -> FI - Finland	214
+TR - Türkiye -> RS - Serbia	214
+EL - Greece -> LV - Latvia	213
+LV - Latvia -> TR - Türkiye	213
+PS - Palestine -> IT - Italy	213
+BG - Bulgaria -> HR - Croatia	210
+DE - Germany -> RS - Serbia	210
+LV - Latvia -> FI - Finland	210
+PT - Portugal -> LV - Latvia	210
+FR - France -> CH - Switzerland	208
+UA - Ukraine -> TR - Turkey	208
+NL - Netherlands -> TR - Turkey	207
+EL - Greece -> GE - Georgia	206
+IS - Iceland -> FI - Finland	206
+RO - Romania -> FI - Finland	206
+NL - Netherlands -> HR - Croatia	205
+EE - Estonia -> BE - Belgium	204
+TR - Turkey -> SI - Slovenia	203
+ES - Spain -> MA - Morocco	202
+LT - Lithuania -> GE - Georgia	202
+ES - Spain -> GE - Georgia	199
+IE - Ireland -> MT - Malta	199
+LV - Latvia -> MT - Malta	199
+SI - Slovenia -> BE - Belgium	199
+TN - Tunisia -> ES - Spain	198
+NL - Netherlands -> SI - Slovenia	197
+PT - Portugal -> EE - Estonia	197
+RO - Romania -> RS - Serbia	194
+LT - Lithuania -> SK - Slovakia	193
+SI - Slovenia -> EL - Greece	193
+SI - Slovenia -> UK - United Kingdom	193
+IT - Italy -> RS - Serbia	192
+CZ - Czechia -> IS - Iceland	191
+GE - Georgia -> AM - Armenia	191
+RO - Romania -> AL - Albania	191
+BG - Bulgaria -> NL - Netherlands	190
+LV - Latvia -> GE - Georgia	190
+RO - Romania -> NO - Norway	190
+SK - Slovakia -> BG - Bulgaria	190
+BA - Bosnia and Herzegovina -> HR - Croatia	189
+HU - Hungary -> EE - Estonia	188
+GE - Georgia -> FR - France	187
+LT - Lithuania -> BG - Bulgaria	187
+TR - Turkey -> SK - Slovakia	187
+HR - Croatia -> RS - Serbia	186
+HU - Hungary -> BG - Bulgaria	186
+IE - Ireland -> AT - Austria	186
+SK - Slovakia -> BE - Belgium	185
+ES - Spain -> BA - Bosnia and Herzegovina	184
+RS - Serbia -> PL - Poland	184
+BA - Bosnia and Herzegovina -> PL - Poland	183
+AL - Albania -> PL - Poland	182
+MK - North Macedonia -> DE - Germany	181
+RS - Serbia -> RO - Romania	181
+SK - Slovakia -> LV - Latvia	181
+AT - Austria -> PL - Poland	180
+TR - Türkiye -> SK - Slovakia	180
+UK - United Kingdom -> CY - Cyprus	179
+FI - Finland -> SI - Slovenia	178
+IT - Italy -> MA - Morocco	178
+TR - Turkey -> NO - Norway	178
+UA - Ukraine -> SK - Slovakia	178
+BE - Belgium -> MA - Morocco	177
+BG - Bulgaria -> FI - Finland	177
+BG - Bulgaria -> LV - Latvia	177
+IE - Ireland -> SE - Sweden	177
+MK - North Macedonia -> PT - Portugal	177
+EE - Estonia -> SE - Sweden	176
+EL - Greece -> NO - Norway	176
+BA - Bosnia and Herzegovina -> TR - Turkey	174
+NL - Netherlands -> RO - Romania	174
+TR - Turkey -> BA - Bosnia and Herzegovina	174
+EE - Estonia -> HU - Hungary	173
+EL - Greece -> DK - Denmark	173
+MK - The Republic of North Macedonia -> ES - Spain	173
+RO - Romania -> MA - Morocco	173
+BE - Belgium -> IS - Iceland	172
+EE - Estonia -> EL - Greece	172
+IS - Iceland -> IT - Italy	172
+HU - Hungary -> IS - Iceland	171
+IS - Iceland -> ES - Spain	171
+MD - Moldova (Republic of) -> RO - Romania	170
+NL - Netherlands -> LT - Lithuania	170
+UA - Ukraine -> FI - Finland	170
+LV - Latvia -> HU - Hungary	168
+NO - Norway -> IS - Iceland	168
+HR - Croatia -> CY - Cyprus	167
+SE - Sweden -> CZ - Czechia	167
+BG - Bulgaria -> SK - Slovakia	166
+SE - Sweden -> HR - Croatia	164
+BE - Belgium -> BG - Bulgaria	163
+CZ - Czechia -> BG - Bulgaria	163
+EE - Estonia -> NO - Norway	163
+SK - Slovakia -> LT - Lithuania	163
+BE - Belgium -> LT - Lithuania	162
+EE - Estonia -> AT - Austria	161
+EL - Greece -> SK - Slovakia	161
+BG - Bulgaria -> IE - Ireland	160
+NO - Norway -> CZ - Czechia	160
+TR - Türkiye -> EE - Estonia	160
+EE - Estonia -> TR - Turkey	159
+LV - Latvia -> HR - Croatia	159
+LV - Latvia -> TR - Turkey	159
+SI - Slovenia -> NO - Norway	158
+AM - Armenia -> PL - Poland	157
+BE - Belgium -> CY - Cyprus	157
+GE - Georgia -> LT - Lithuania	157
+HR - Croatia -> BE - Belgium	157
+HR - Croatia -> FI - Finland	157
+MK - The Republic of North Macedonia -> MK - The Republic of North Macedonia	157
+PT - Portugal -> IS - Iceland	157
+DK - Denmark -> SK - Slovakia	156
+FI - Finland -> HR - Croatia	156
+GE - Georgia -> RO - Romania	156
+MA - Morocco -> FR - France	156
+RS - Serbia -> AT - Austria	156
+TN - Tunisia -> IT - Italy	156
+DK - Denmark -> EL - Greece	155
+IT - Italy -> LU - Luxembourg	154
+LV - Latvia -> DK - Denmark	153
+DE - Germany -> CH - Switzerland	152
+NL - Netherlands -> EE - Estonia	152
+SK - Slovakia -> CY - Cyprus	152
+BE - Belgium -> CH - Switzerland	151
+BG - Bulgaria -> UK - United Kingdom	151
+IE - Ireland -> PL - Poland	151
+SI - Slovenia -> HU - Hungary	151
+EE - Estonia -> UK - United Kingdom	150
+FR - France -> GE - Georgia	150
+NL - Netherlands -> IS - Iceland	150
+RO - Romania -> EE - Estonia	150
+RO - Romania -> SE - Sweden	150
+UA - Ukraine -> LV - Latvia	150
+AM - Armenia -> DE - Germany	149
+EE - Estonia -> SI - Slovenia	149
+TR - Türkiye -> DK - Denmark	149
+PS - Palestine -> PS - Palestine	148
+SI - Slovenia -> CY - Cyprus	148
+TR - Turkey -> EE - Estonia	148
+AM - Armenia -> RO - Romania	147
+LV - Latvia -> SI - Slovenia	147
+SI - Slovenia -> MT - Malta	147
+AL - Albania -> TR - Turkey	146
+AT - Austria -> TR - Türkiye	146
+TR - Turkey -> HR - Croatia	146
+BE - Belgium -> RO - Romania	145
+EE - Estonia -> TR - Türkiye	145
+MK - North Macedonia -> RS - Serbia	145
+UA - Ukraine -> AT - Austria	145
+MK - The Republic of North Macedonia -> RO - Romania	144
+UA - Ukraine -> HR - Croatia	144
+HR - Croatia -> LT - Lithuania	143
+BA - Bosnia and Herzegovina -> IT - Italy	142
+LV - Latvia -> SK - Slovakia	142
+SI - Slovenia -> TR - Türkiye	142
+SK - Slovakia -> EE - Estonia	142
+TR - Turkey -> GE - Georgia	141
+TR - Turkey -> JO - Jordan	141
+UA - Ukraine -> UK - United Kingdom	141
+UK - United Kingdom -> PL - Poland	141
+IE - Ireland -> EL - Greece	140
+IS - Iceland -> SE - Sweden	140
+RS - Serbia -> MK - North Macedonia	140
+SI - Slovenia -> SE - Sweden	140
+SK - Slovakia -> TR - Turkey	140
+ES - Spain -> RS - Serbia	139
+MK - The Republic of North Macedonia -> DE - Germany	139
+NO - Norway -> EL - Greece	139
+PT - Portugal -> RS - Serbia	139
+GE - Georgia -> TR - Turkey	138
+TR - Turkey -> MA - Morocco	138
+XK - Kosovo * UN resolution -> DE - Germany	138
+EE - Estonia -> IE - Ireland	137
+FR - France -> TN - Tunisia	137
+LV - Latvia -> BG - Bulgaria	137
+MK - The Republic of North Macedonia -> HR - Croatia	137
+DK - Denmark -> TR - Türkiye	136
+RO - Romania -> GE - Georgia	136
+SK - Slovakia -> TR - Türkiye	136
+MK - The Republic of North Macedonia -> EL - Greece	135
+HR - Croatia -> BG - Bulgaria	134
+PL - Poland -> RS - Serbia	134
+GE - Georgia -> PT - Portugal	133
+IS - Iceland -> DE - Germany	133
+EL - Greece -> IS - Iceland	132
+MK - North Macedonia -> SI - Slovenia	132
+SI - Slovenia -> DK - Denmark	132
+UA - Ukraine -> SE - Sweden	132
+DK - Denmark -> HU - Hungary	131
+HR - Croatia -> TR - Türkiye	131
+IL - Israel -> IL - Israel	131
+LV - Latvia -> NO - Norway	131
+NL - Netherlands -> BG - Bulgaria	131
+BG - Bulgaria -> SI - Slovenia	130
+CI - Cote d'Ivoire -> ES - Spain	130
+EE - Estonia -> RO - Romania	130
+MT - Malta -> IE - Ireland	130
+SI - Slovenia -> SK - Slovakia	130
+LV - Latvia -> BE - Belgium	129
+RS - Serbia -> TR - Turkey	129
+CZ - Czechia -> IL - Israel	128
+FI - Finland -> PL - Poland	128
+HU - Hungary -> LT - Lithuania	127
+IS - Iceland -> UK - United Kingdom	127
+SE - Sweden -> MK - The Republic of North Macedonia	127
+IS - Iceland -> NO - Norway	126
+UA - Ukraine -> PT - Portugal	126
+AL - Albania -> EL - Greece	125
+BE - Belgium -> LV - Latvia	125
+MK - The Republic of North Macedonia -> BG - Bulgaria	125
+EL - Greece -> EE - Estonia	124
+NO - Norway -> PL - Poland	124
+UK - United Kingdom -> HU - Hungary	124
+AT - Austria -> IS - Iceland	123
+DK - Denmark -> LV - Latvia	123
+MT - Malta -> UK - United Kingdom	123
+BA - Bosnia and Herzegovina -> CZ - Czechia	122
+BA - Bosnia and Herzegovina -> FR - France	122
+ES - Spain -> MK - North Macedonia	122
+HU - Hungary -> SE - Sweden	122
+SK - Slovakia -> SE - Sweden	122
+ES - Spain -> AL - Albania	121
+NL - Netherlands -> LV - Latvia	121
+RO - Romania -> IE - Ireland	121
+SE - Sweden -> SI - Slovenia	121
+UA - Ukraine -> NL - Netherlands	121
+UK - United Kingdom -> BG - Bulgaria	121
+HU - Hungary -> LV - Latvia	120
+MA - Morocco -> IT - Italy	120
+PT - Portugal -> CV - Cape Verde	120
+RS - Serbia -> TR - Türkiye	120
+TR - Türkiye -> NO - Norway	120
+VN - Viet Nam -> IT - Italy	120
+MK - The Republic of North Macedonia -> PL - Poland	119
+RU - Russian Federation -> DE - Germany	119
+AZ - Azerbaijan -> GE - Georgia	118
+CZ - Czechia -> GE - Georgia	118
+ES - Spain -> ME - Montenegro	118
+GE - Georgia -> LV - Latvia	118
+UA - Ukraine -> NO - Norway	118
+DK - Denmark -> LT - Lithuania	117
+DZ - Algeria -> ES - Spain	117
+EE - Estonia -> HR - Croatia	117
+PL - Poland -> BA - Bosnia and Herzegovina	117
+RO - Romania -> LU - Luxembourg	117
+SE - Sweden -> CH - Switzerland	117
+BA - Bosnia and Herzegovina -> RO - Romania	116
+CY - Cyprus -> FR - France	116
+ES - Spain -> US - United States of America	116
+GE - Georgia -> NL - Netherlands	116
+BA - Bosnia and Herzegovina -> BA - Bosnia and Herzegovina	115
+DE - Germany -> BA - Bosnia and Herzegovina	115
+EG - Egypt -> DE - Germany	115
+PS - Palestine -> DE - Germany	115
+UK - United Kingdom -> SK - Slovakia	115
+FR - France -> RS - Serbia	114
+UA - Ukraine -> EE - Estonia	114
+ES - Spain -> LU - Luxembourg	113
+SK - Slovakia -> NL - Netherlands	113
+EE - Estonia -> MT - Malta	112
+EL - Greece -> RS - Serbia	112
+LT - Lithuania -> IS - Iceland	112
+PL - Poland -> AL - Albania	112
+PT - Portugal -> LU - Luxembourg	112
+HR - Croatia -> BA - Bosnia and Herzegovina	111
+HR - Croatia -> IS - Iceland	111
+RS - Serbia -> SE - Sweden	111
+SK - Slovakia -> NO - Norway	111
+IT - Italy -> US - United States of America	110
+UK - United Kingdom -> IS - Iceland	110
+AM - Armenia -> IT - Italy	109
+BA - Bosnia and Herzegovina -> SI - Slovenia	109
+EE - Estonia -> GE - Georgia	109
+RS - Serbia -> CZ - Czechia	109
+AL - Albania -> FR - France	108
+GH - Ghana -> DE - Germany	108
+JO - Jordan -> DE - Germany	108
+PL - Poland -> IS - Iceland	108
+SI - Slovenia -> EE - Estonia	108
+FI - Finland -> GE - Georgia	107
+LV - Latvia -> SE - Sweden	107
+TN - Tunisia -> TR - Turkey	107
+IE - Ireland -> DK - Denmark	106
+LV - Latvia -> IE - Ireland	106
+PL - Poland -> IL - Israel	106
+SI - Slovenia -> IS - Iceland	106
+SI - Slovenia -> LT - Lithuania	106
+AT - Austria -> EE - Estonia	105
+AT - Austria -> LV - Latvia	105
+BG - Bulgaria -> LT - Lithuania	105
+HR - Croatia -> SK - Slovakia	105
+IE - Ireland -> CZ - Czechia	105
+LV - Latvia -> UK - United Kingdom	105
+RS - Serbia -> PT - Portugal	105
+SI - Slovenia -> TR - Turkey	105
+DE - Germany -> AM - Armenia	104
+AT - Austria -> RO - Romania	103
+IE - Ireland -> LU - Luxembourg	103
+IT - Italy -> AM - Armenia	103
+PL - Poland -> LU - Luxembourg	103
+IL - Israel -> IT - Italy	102
+ME - Montenegro -> ES - Spain	102
+NO - Norway -> TR - Türkiye	102
+AL - Albania -> AL - Albania	101
+CY - Cyprus -> PT - Portugal	101
+EE - Estonia -> IS - Iceland	101
+HR - Croatia -> GE - Georgia	101
+IL - Israel -> AT - Austria	101
+ME - Montenegro -> IT - Italy	101
+RO - Romania -> BA - Bosnia and Herzegovina	101
+AT - Austria -> CY - Cyprus	100
+MK - North Macedonia -> EL - Greece	100
+SE - Sweden -> CY - Cyprus	100
+GE - Georgia -> AT - Austria	99
+HU - Hungary -> RS - Serbia	99
+IL - Israel -> PL - Poland	99
+SE - Sweden -> EE - Estonia	99
+TR - Turkey -> XK - Kosovo * UN resolution	99
+AM - Armenia -> PT - Portugal	98
+EG - Egypt -> ES - Spain	98
+IL - Israel -> CZ - Czechia	98
+IS - Iceland -> NL - Netherlands	98
+LB - Lebanon -> FR - France	98
+MK - North Macedonia -> FR - France	98
+TR - Turkey -> RS - Serbia	98
+GE - Georgia -> HU - Hungary	97
+RU - Russian Federation -> ES - Spain	97
+XK - Kosovo * UN resolution -> TR - Turkey	97
+AT - Austria -> SK - Slovakia	96
+AZ - Azerbaijan -> TR - Turkey	96
+DK - Denmark -> EE - Estonia	96
+RO - Romania -> MD - Moldova (Republic of)	96
+HR - Croatia -> SE - Sweden	95
+TR - Turkey -> AL - Albania	95
+AZ - Azerbaijan -> AZ - Azerbaijan	94
+BG - Bulgaria -> EE - Estonia	94
+MT - Malta -> NL - Netherlands	94
+NL - Netherlands -> GE - Georgia	94
+PT - Portugal -> MA - Morocco	94
+AM - Armenia -> FR - France	93
+GE - Georgia -> EE - Estonia	93
+DK - Denmark -> PL - Poland	92
+GE - Georgia -> TR - Türkiye	92
+IE - Ireland -> HU - Hungary	92
+SE - Sweden -> TR - Türkiye	92
+BG - Bulgaria -> BE - Belgium	91
+EL - Greece -> MT - Malta	91
+HR - Croatia -> MK - North Macedonia	91
+MD - Republic of Moldova -> RO - Romania	91
+TN - Tunisia -> MA - Morocco	91
+TR - Türkiye -> GE - Georgia	91
+DZ - Algeria -> TR - Turkey	90
+GE - Georgia -> CZ - Czechia	90
+GE - Georgia -> HR - Croatia	90
+HR - Croatia -> DK - Denmark	90
+HU - Hungary -> GE - Georgia	90
+MK - North Macedonia -> HU - Hungary	90
+AL - Albania -> BG - Bulgaria	89
+RS - Serbia -> MK - The Republic of North Macedonia	89
+SN - Senegal -> ES - Spain	89
+AM - Armenia -> EL - Greece	88
+ZA - South Africa -> DE - Germany	88
+BE - Belgium -> US - United States of America	87
+LT - Lithuania -> IE - Ireland	87
+LU - Luxembourg -> PT - Portugal	87
+MD - Moldova (Republic of) -> DE - Germany	87
+RO - Romania -> MK - North Macedonia	87
+FR - France -> US - United States of America	86
+IT - Italy -> BA - Bosnia and Herzegovina	86
+JO - Jordan -> IT - Italy	86
+MD - Moldova (Republic of) -> IT - Italy	86
+PS - Palestine -> ES - Spain	86
+LU - Luxembourg -> BE - Belgium	85
+XK - Kosovo * UN resolution -> PL - Poland	85
+AL - Albania -> PT - Portugal	84
+BE - Belgium -> SK - Slovakia	84
+DE - Germany -> MK - The Republic of North Macedonia	84
+LU - Luxembourg -> IT - Italy	84
+MT - Malta -> FI - Finland	84
+MT - Malta -> HU - Hungary	84
+SE - Sweden -> HU - Hungary	84
+UK - United Kingdom -> SI - Slovenia	84
+AT - Austria -> IL - Israel	83
+JO - Jordan -> TR - Turkey	83
+NO - Norway -> HU - Hungary	83
+RO - Romania -> IS - Iceland	83
+SE - Sweden -> PL - Poland	83
+SK - Slovakia -> GE - Georgia	83
+CV - Cape Verde -> PT - Portugal	82
+CY - Cyprus -> SE - Sweden	82
+IE - Ireland -> IS - Iceland	82
+IL - Israel -> NL - Netherlands	82
+TR - Turkey -> IE - Ireland	82
+XK - Kosovo * UN resolution -> IT - Italy	82
+HR - Croatia -> MT - Malta	81
+MK - The Republic of North Macedonia -> DK - Denmark	81
+RS - Serbia -> CY - Cyprus	81
+BG - Bulgaria -> LU - Luxembourg	80
+ME - Montenegro -> SI - Slovenia	80
+MK - The Republic of North Macedonia -> FR - France	80
+MK - The Republic of North Macedonia -> PT - Portugal	80
+MK - The Republic of North Macedonia -> SE - Sweden	80
+RS - Serbia -> BA - Bosnia and Herzegovina	80
+AL - Albania -> CZ - Czechia	79
+MT - Malta -> PL - Poland	79
+NL - Netherlands -> CY - Cyprus	79
+BA - Bosnia and Herzegovina -> PT - Portugal	78
+FI - Finland -> LT - Lithuania	78
+IE - Ireland -> HR - Croatia	78
+IS - Iceland -> BE - Belgium	78
+SK - Slovakia -> DK - Denmark	78
+DZ - Algeria -> FR - France	77
+JO - Jordan -> PL - Poland	77
+MD - Moldova (Republic of) -> BG - Bulgaria	77
+NL - Netherlands -> SK - Slovakia	77
+BG - Bulgaria -> AL - Albania	76
+HR - Croatia -> NO - Norway	76
+JO - Jordan -> ES - Spain	76
+MA - Morocco -> PL - Poland	76
+MT - Malta -> EL - Greece	76
+TN - Tunisia -> PT - Portugal	76
+UA - Ukraine -> EL - Greece	76
+BA - Bosnia and Herzegovina -> RS - Serbia	75
+DE - Germany -> US - United States of America	75
+DK - Denmark -> GE - Georgia	75
+DZ - Algeria -> PT - Portugal	75
+HR - Croatia -> LV - Latvia	75
+MT - Malta -> DE - Germany	75
+PT - Portugal -> GE - Georgia	75
+RO - Romania -> ME - Montenegro	75
+SI - Slovenia -> LV - Latvia	75
+ZA - South Africa -> ES - Spain	75
+BE - Belgium -> TR - Turkey	74
+DZ - Algeria -> IT - Italy	74
+EE - Estonia -> SK - Slovakia	74
+ES - Spain -> CL - Chile	74
+HR - Croatia -> UK - United Kingdom	74
+LB - Lebanon -> IT - Italy	74
+ME - Montenegro -> RO - Romania	74
+AL - Albania -> AT - Austria	73
+BA - Bosnia and Herzegovina -> AT - Austria	73
+BG - Bulgaria -> DK - Denmark	73
+SE - Sweden -> TR - Turkey	73
+SE - Sweden -> ZA - South Africa	73
+UK - United Kingdom -> LT - Lithuania	73
+BG - Bulgaria -> NO - Norway	72
+HR - Croatia -> MK - The Republic of North Macedonia	72
+MA - Morocco -> TR - Turkey	72
+TN - Tunisia -> DE - Germany	72
+TR - Türkiye -> MT - Malta	72
+UA - Ukraine -> TR - Türkiye	72
+AM - Armenia -> AT - Austria	71
+BA - Bosnia and Herzegovina -> EL - Greece	71
+IE - Ireland -> SI - Slovenia	71
+MT - Malta -> FR - France	71
+SK - Slovakia -> UK - United Kingdom	71
+UA - Ukraine -> SI - Slovenia	71
+UZ - Uzbekistan -> IT - Italy	71
+NO - Norway -> EE - Estonia	70
+PT - Portugal -> BA - Bosnia and Herzegovina	70
+TR - Türkiye -> IE - Ireland	70
+IS - Iceland -> CZ - Czechia	69
+MK - The Republic of North Macedonia -> UK - United Kingdom	69
+AT - Austria -> CH - Switzerland	68
+DE - Germany -> JO - Jordan	68
+EG - Egypt -> UK - United Kingdom	68
+IT - Italy -> IL - Israel	68
+NO - Norway -> TR - Turkey	68
+TR - Turkey -> MT - Malta	68
+BA - Bosnia and Herzegovina -> TR - Türkiye	67
+CY - Cyprus -> CZ - Czechia	67
+CZ - Czechia -> BA - Bosnia and Herzegovina	67
+EG - Egypt -> MA - Morocco	67
+FR - France -> AM - Armenia	67
+IE - Ireland -> NO - Norway	67
+NO - Norway -> CY - Cyprus	67
+SE - Sweden -> LT - Lithuania	67
+UK - United Kingdom -> EE - Estonia	67
+EL - Greece -> MK - North Macedonia	66
+ET - Ethiopia -> DE - Germany	66
+GE - Georgia -> IE - Ireland	66
+HU - Hungary -> IL - Israel	66
+MD - Moldova (Republic of) -> ES - Spain	66
+TR - Turkey -> TN - Tunisia	66
+FR - France -> SN - Senegal	65
+GE - Georgia -> UK - United Kingdom	65
+LB - Lebanon -> ES - Spain	65
+AZ - Azerbaijan -> HU - Hungary	64
+AZ - Azerbaijan -> RO - Romania	64
+BE - Belgium -> GE - Georgia	64
+DK - Denmark -> MT - Malta	64
+EL - Greece -> MA - Morocco	64
+IL - Israel -> HU - Hungary	64
+IL - Israel -> RO - Romania	64
+NL - Netherlands -> ID - Indonesia	64
+PS - Palestine -> TR - Turkey	64
+RO - Romania -> IL - Israel	64
+TH - Thailand -> DE - Germany	64
+UK - United Kingdom -> HR - Croatia	64
+AT - Austria -> LU - Luxembourg	63
+CY - Cyprus -> LT - Lithuania	63
+DK - Denmark -> SI - Slovenia	63
+LV - Latvia -> IS - Iceland	63
+MT - Malta -> PT - Portugal	63
+XK - Kosovo * UN resolution -> PT - Portugal	63
+BG - Bulgaria -> SE - Sweden	62
+DK - Denmark -> CY - Cyprus	62
+DK - Denmark -> TR - Turkey	62
+GE - Georgia -> EL - Greece	62
+MT - Malta -> RO - Romania	62
+PL - Poland -> ME - Montenegro	62
+RU - Russian Federation -> IT - Italy	62
+SE - Sweden -> GE - Georgia	62
+UA - Ukraine -> BG - Bulgaria	62
+ES - Spain -> AR - Argentina	61
+KZ - Kazakhstan -> PL - Poland	61
+LT - Lithuania -> LU - Luxembourg	61
+PT - Portugal -> AM - Armenia	61
+FI - Finland -> RO - Romania	60
+GE - Georgia -> NO - Norway	60
+LT - Lithuania -> RS - Serbia	60
+MK - The Republic of North Macedonia -> NO - Norway	60
+MK - The Republic of North Macedonia -> RS - Serbia	60
+NO - Norway -> HR - Croatia	60
+BE - Belgium -> PS - Palestine	59
+CY - Cyprus -> UK - United Kingdom	59
+ES - Spain -> CH - Switzerland	59
+FI - Finland -> LV - Latvia	59
+FR - France -> AL - Albania	59
+IT - Italy -> TN - Tunisia	59
+KZ - Kazakhstan -> DE - Germany	59
+ME - Montenegro -> PL - Poland	59
+MK - The Republic of North Macedonia -> SI - Slovenia	59
+RS - Serbia -> SK - Slovakia	59
+AL - Albania -> NL - Netherlands	58
+CY - Cyprus -> NL - Netherlands	58
+IS - Iceland -> FR - France	58
+IT - Italy -> US - United States	58
+LU - Luxembourg -> AT - Austria	58
+MA - Morocco -> RO - Romania	58
+MD - Moldova (Republic of) -> PL - Poland	58
+PL - Poland -> MA - Morocco	58
+UG - Uganda -> UK - United Kingdom	58
+CV - Cape Verde -> ES - Spain	57
+DE - Germany -> RU - Russian Federation	57
+GE - Georgia -> DK - Denmark	57
+NL - Netherlands -> LU - Luxembourg	57
+VN - Viet Nam -> PL - Poland	57
+XK - Kosovo * UN resolution -> SE - Sweden	57
+AT - Austria -> LT - Lithuania	56
+AZ - Azerbaijan -> ES - Spain	56
+DE - Germany -> CA - Canada	56
+DE - Germany -> MK - North Macedonia	56
+IS - Iceland -> PT - Portugal	56
+MK - The Republic of North Macedonia -> HU - Hungary	56
+SK - Slovakia -> RS - Serbia	56
+SN - Senegal -> FR - France	56
+TN - Tunisia -> TN - Tunisia	56
+DE - Germany -> ZA - South Africa	55
+FI - Finland -> SK - Slovakia	55
+TR - Turkey -> AZ - Azerbaijan	55
+VN - Viet Nam -> DE - Germany	55
+BE - Belgium -> RS - Serbia	54
+CZ - Czechia -> RS - Serbia	54
+DK - Denmark -> RO - Romania	54
+ES - Spain -> AM - Armenia	54
+FI - Finland -> CY - Cyprus	54
+FI - Finland -> TR - Türkiye	54
+LU - Luxembourg -> ES - Spain	54
+MY - Malaysia -> TR - Turkey	54
+NL - Netherlands -> US - United States of America	54
+DE - Germany -> PS - Palestine	53
+EE - Estonia -> BG - Bulgaria	53
+HU - Hungary -> AL - Albania	53
+IL - Israel -> ES - Spain	53
+IT - Italy -> MK - The Republic of North Macedonia	53
+JO - Jordan -> EL - Greece	53
+MK - North Macedonia -> SE - Sweden	53
+NL - Netherlands -> SR - Suriname	53
+NL - Netherlands -> ZA - South Africa	53
+TR - Türkiye -> LU - Luxembourg	53
+AM - Armenia -> BG - Bulgaria	52
+CY - Cyprus -> BG - Bulgaria	52
+DE - Germany -> AL - Albania	52
+DZ - Algeria -> PL - Poland	52
+ES - Spain -> MK - The Republic of North Macedonia	52
+GE - Georgia -> BG - Bulgaria	52
+GE - Georgia -> FI - Finland	52
+JO - Jordan -> PT - Portugal	52
+JO - Jordan -> UK - United Kingdom	52
+RU - Russian Federation -> TR - Turkey	52
+UA - Ukraine -> BE - Belgium	52
+EG - Egypt -> IT - Italy	51
+GE - Georgia -> SK - Slovakia	51
+HR - Croatia -> EE - Estonia	51
+IE - Ireland -> TR - Turkey	51
+LB - Lebanon -> DE - Germany	51
+MT - Malta -> BE - Belgium	51
+NL - Netherlands -> IL - Israel	51
+RS - Serbia -> EE - Estonia	51
+AL - Albania -> HU - Hungary	50
+CY - Cyprus -> HU - Hungary	50
+DK - Denmark -> US - United States of America	50
+ES - Spain -> IL - Israel	50
+KZ - Kazakhstan -> ES - Spain	50
+MA - Morocco -> BE - Belgium	50
+MK - North Macedonia -> CY - Cyprus	50
+MK - The Republic of North Macedonia -> CY - Cyprus	50
+PS - Palestine -> FR - France	50
+PT - Portugal -> AL - Albania	50
+SI - Slovenia -> BG - Bulgaria	50
+TN - Tunisia -> RO - Romania	50
+AZ - Azerbaijan -> PL - Poland	49
+DE - Germany -> MA - Morocco	49
+ES - Spain -> CA - Canada	49
+ME - Montenegro -> DE - Germany	49
+MK - North Macedonia -> AT - Austria	49
+MK - North Macedonia -> CZ - Czechia	49
+MT - Malta -> CZ - Czechia	49
+PL - Poland -> AM - Armenia	49
+PL - Poland -> MK - North Macedonia	49
+US - United States -> IT - Italy	49
+AM - Armenia -> LT - Lithuania	48
+AM - Armenia -> UK - United Kingdom	48
+BA - Bosnia and Herzegovina -> HU - Hungary	48
+ES - Spain -> MX - Mexico	48
+FR - France -> IL - Israel	48
+IR - Iran (Islamic Republic of) -> ES - Spain	48
+NL - Netherlands -> CA - Canada	48
+PL - Poland -> JO - Jordan	48
+PS - Palestine -> FI - Finland	48
+TR - Turkey -> DZ - Algeria	48
+BE - Belgium -> JP - Japan	47
+CZ - Czechia -> CH - Switzerland	47
+EG - Egypt -> RO - Romania	47
+FI - Finland -> TR - Turkey	47
+ID - Indonesia -> TR - Turkey	47
+IS - Iceland -> PL - Poland	47
+MA - Morocco -> PT - Portugal	47
+RS - Serbia -> DK - Denmark	47
+AM - Armenia -> CZ - Czechia	46
+BG - Bulgaria -> GE - Georgia	46
+GE - Georgia -> SI - Slovenia	46
+HR - Croatia -> LU - Luxembourg	46
+IL - Israel -> BE - Belgium	46
+IL - Israel -> UK - United Kingdom	46
+IT - Italy -> PS - Palestine	46
+MK - The Republic of North Macedonia -> LT - Lithuania	46
+PL - Poland -> US - United States	46
+UK - United Kingdom -> JO - Jordan	46
+AM - Armenia -> LV - Latvia	45
+AT - Austria -> BG - Bulgaria	45
+CY - Cyprus -> HR - Croatia	45
+FI - Finland -> BG - Bulgaria	45
+FR - France -> JP - Japan	45
+ME - Montenegro -> EL - Greece	45
+RO - Romania -> MK - The Republic of North Macedonia	45
+SI - Slovenia -> RO - Romania	45
+VN - Viet Nam -> ES - Spain	45
+AM - Armenia -> HR - Croatia	44
+AT - Austria -> RS - Serbia	44
+BA - Bosnia and Herzegovina -> NL - Netherlands	44
+BE - Belgium -> KR - South Korea	44
+FI - Finland -> LU - Luxembourg	44
+IE - Ireland -> CY - Cyprus	44
+IN - India -> ES - Spain	44
+IT - Italy -> MK - North Macedonia	44
+MD - Moldova (Republic of) -> EL - Greece	44
+NO - Norway -> LV - Latvia	44
+RS - Serbia -> BE - Belgium	44
+RU - Russian Federation -> FR - France	44
+TZ - Tanzania (United Republic of) -> DE - Germany	44
+CY - Cyprus -> RO - Romania	43
+DE - Germany -> LI - Liechtenstein	43
+ES - Spain -> ZA - South Africa	43
+GE - Georgia -> CY - Cyprus	43
+IE - Ireland -> EE - Estonia	43
+LT - Lithuania -> IL - Israel	43
+LV - Latvia -> AM - Armenia	43
+MD - Republic of Moldova -> GE - Georgia	43
+MK - The Republic of North Macedonia -> EE - Estonia	43
+MT - Malta -> AT - Austria	43
+NO - Norway -> GE - Georgia	43
+TN - Tunisia -> PL - Poland	43
+UA - Ukraine -> AM - Armenia	43
+AT - Austria -> CA - Canada	42
+AZ - Azerbaijan -> IT - Italy	42
+BE - Belgium -> MX - Mexico	42
+DE - Germany -> JP - Japan	42
+ES - Spain -> JP - Japan	42
+KZ - Kazakhstan -> NL - Netherlands	42
+RS - Serbia -> LT - Lithuania	42
+AM - Armenia -> CY - Cyprus	41
+BA - Bosnia and Herzegovina -> LT - Lithuania	41
+BA - Bosnia and Herzegovina -> SK - Slovakia	41
+CM - Cameroon -> DE - Germany	41
+CZ - Czechia -> LU - Luxembourg	41
+DE - Germany -> TN - Tunisia	41
+DZ - Algeria -> RO - Romania	41
+MA - Morocco -> DE - Germany	41
+MA - Morocco -> TR - Türkiye	41
+MG - Madagascar -> FR - France	41
+PT - Portugal -> TN - Tunisia	41
+RO - Romania -> JO - Jordan	41
+SK - Slovakia -> LU - Luxembourg	41
+TN - Tunisia -> EL - Greece	41
+AL - Albania -> LT - Lithuania	40
+AZ - Azerbaijan -> TR - Türkiye	40
+HR - Croatia -> AM - Armenia	40
+IS - Iceland -> HU - Hungary	40
+IS - Iceland -> IE - Ireland	40
+LT - Lithuania -> AL - Albania	40
+MK - North Macedonia -> NL - Netherlands	40
+MK - The Republic of North Macedonia -> CZ - Czechia	40
+SK - Slovakia -> IS - Iceland	40
+UK - United Kingdom -> LV - Latvia	40
+US - United States -> DE - Germany	40
+AL - Albania -> LV - Latvia	39
+AM - Armenia -> BE - Belgium	39
+AZ - Azerbaijan -> DE - Germany	39
+BY - Belarus -> GE - Georgia	39
+CY - Cyprus -> NO - Norway	39
+DE - Germany -> EG - Egypt	39
+FI - Finland -> CA - Canada	39
+ID - Indonesia -> PL - Poland	39
+JO - Jordan -> TR - Türkiye	39
+KZ - Kazakhstan -> IT - Italy	39
+LT - Lithuania -> KR - Korea (Republic of)	39
+ME - Montenegro -> HR - Croatia	39
+TN - Tunisia -> TR - Türkiye	39
+UA - Ukraine -> DK - Denmark	39
+UK - United Kingdom -> GE - Georgia	39
+XK - Kosovo * UN resolution -> AT - Austria	39
+AL - Albania -> UK - United Kingdom	38
+AW - Aruba -> AW - Aruba	38
+CO - Colombia -> FR - France	38
+IT - Italy -> JP - Japan	38
+LI - Liechtenstein -> ES - Spain	38
+MA - Morocco -> HU - Hungary	38
+MT - Malta -> HR - Croatia	38
+NO - Norway -> MT - Malta	38
+PL - Poland -> MK - The Republic of North Macedonia	38
+PS - Palestine -> TR - Türkiye	38
+PT - Portugal -> BR - Brazil	38
+TR - Turkey -> RU - Russian Federation	38
+UZ - Uzbekistan -> FR - France	38
+BE - Belgium -> AL - Albania	37
+BE - Belgium -> CW - Curaçao	37
+CO - Colombia -> ES - Spain	37
+CY - Cyprus -> BE - Belgium	37
+EE - Estonia -> MA - Morocco	37
+FR - France -> BA - Bosnia and Herzegovina	37
+FR - France -> BR - Brazil	37
+JO - Jordan -> JO - Jordan	37
+LB - Lebanon -> TR - Turkey	37
+ME - Montenegro -> PT - Portugal	37
+NO - Norway -> RO - Romania	37
+RO - Romania -> TN - Tunisia	37
+SI - Slovenia -> ME - Montenegro	37
+SK - Slovakia -> AL - Albania	37
+US - United States -> PL - Poland	37
+AM - Armenia -> HU - Hungary	36
+AM - Armenia -> NL - Netherlands	36
+EG - Egypt -> EL - Greece	36
+EL - Greece -> AM - Armenia	36
+ES - Spain -> CO - Colombia	36
+ES - Spain -> CV - Cape Verde	36
+FR - France -> AZ - Azerbaijan	36
+HU - Hungary -> US - United States of America	36
+ID - Indonesia -> NL - Netherlands	36
+LB - Lebanon -> TR - Türkiye	36
+ME - Montenegro -> ME - Montenegro	36
+MK - North Macedonia -> LT - Lithuania	36
+MK - North Macedonia -> LU - Luxembourg	36
+MK - North Macedonia -> LV - Latvia	36
+MT - Malta -> SE - Sweden	36
+NO - Norway -> SI - Slovenia	36
+RO - Romania -> AM - Armenia	36
+RO - Romania -> AZ - Azerbaijan	36
+RS - Serbia -> MT - Malta	36
+SI - Slovenia -> MK - The Republic of North Macedonia	36
+UK - United Kingdom -> XK - Kosovo * UN resolution	36
+BE - Belgium -> MK - North Macedonia	35
+CY - Cyprus -> FI - Finland	35
+DE - Germany -> TH - Thailand	35
+ES - Spain -> CI - Cote d'Ivoire	35
+GE - Georgia -> BE - Belgium	35
+IN - India -> DE - Germany	35
+KE - Kenya -> DE - Germany	35
+MD - Moldova (Republic of) -> TR - Turkey	35
+MK - North Macedonia -> EE - Estonia	35
+MT - Malta -> TR - Türkiye	35
+PL - Poland -> XK - Kosovo * UN resolution	35
+RO - Romania -> EG - Egypt	35
+SE - Sweden -> RS - Serbia	35
+SI - Slovenia -> BA - Bosnia and Herzegovina	35
+TR - Turkey -> PS - Palestine	35
+TR - Türkiye -> MA - Morocco	35
+UA - Ukraine -> CY - Cyprus	35
+AT - Austria -> GE - Georgia	34
+CM - Cameroon -> FR - France	34
+DK - Denmark -> RS - Serbia	34
+GH - Ghana -> UK - United Kingdom	34
+HU - Hungary -> AM - Armenia	34
+IN - India -> PL - Poland	34
+LU - Luxembourg -> NL - Netherlands	34
+RS - Serbia -> NL - Netherlands	34
+XK - Kosovo * UN resolution -> NL - Netherlands	34
+XK - Kosovo * UN resolution -> RO - Romania	34
+XK - Kosovo * UN resolution -> UK - United Kingdom	34
+AL - Albania -> SI - Slovenia	33
+AW - Aruba -> BE - Belgium	33
+BE - Belgium -> BJ - Benin	33
+BR - Brazil -> UK - United Kingdom	33
+CL - Chile -> ES - Spain	33
+CN - China (People's Republic of) -> ES - Spain	33
+DK - Denmark -> BG - Bulgaria	33
+DK - Denmark -> GH - Ghana	33
+DK - Denmark -> HR - Croatia	33
+EL - Greece -> AL - Albania	33
+ES - Spain -> LB - Lebanon	33
+FR - France -> LB - Lebanon	33
+IR - Iran (Islamic Republic of) -> DE - Germany	33
+KZ - Kazakhstan -> FR - France	33
+LV - Latvia -> AL - Albania	33
+MK - North Macedonia -> SK - Slovakia	33
+MK - The Republic of North Macedonia -> AT - Austria	33
+MK - The Republic of North Macedonia -> LV - Latvia	33
+MT - Malta -> CY - Cyprus	33
+MT - Malta -> GE - Georgia	33
+PH - Philippines -> ES - Spain	33
+SE - Sweden -> SK - Slovakia	33
+US - United States -> ES - Spain	33
+UZ - Uzbekistan -> PL - Poland	33
+AM - Armenia -> TR - Turkey	32
+BE - Belgium -> AW - Aruba	32
+BJ - Benin -> RO - Romania	32
+BR - Brazil -> IT - Italy	32
+CI - Cote d'Ivoire -> FR - France	32
+EL - Greece -> LU - Luxembourg	32
+IE - Ireland -> TR - Türkiye	32
+MT - Malta -> BG - Bulgaria	32
+NA - Namibia -> DE - Germany	32
+RU - Russian Federation -> BE - Belgium	32
+RU - Russian Federation -> UK - United Kingdom	32
+TG - Togo -> ES - Spain	32
+CL - Chile -> DE - Germany	31
+CZ - Czechia -> CA - Canada	31
+DE - Germany -> AU - Australia	31
+EL - Greece -> MK - The Republic of North Macedonia	31
+ES - Spain -> AZ - Azerbaijan	31
+ES - Spain -> JO - Jordan	31
+HR - Croatia -> BR - Brazil	31
+IT - Italy -> AZ - Azerbaijan	31
+JO - Jordan -> DK - Denmark	31
+MK - The Republic of North Macedonia -> NL - Netherlands	31
+MT - Malta -> EE - Estonia	31
+MY - Malaysia -> UK - United Kingdom	31
+NO - Norway -> LT - Lithuania	31
+PL - Poland -> ID - Indonesia	31
+PT - Portugal -> CH - Switzerland	31
+PT - Portugal -> EG - Egypt	31
+PT - Portugal -> XK - Kosovo * UN resolution	31
+RS - Serbia -> UK - United Kingdom	31
+TH - Thailand -> AT - Austria	31
+UZ - Uzbekistan -> ES - Spain	31
+XK - Kosovo * UN resolution -> EL - Greece	31
+AL - Albania -> BE - Belgium	30
+AR - Argentina -> IT - Italy	30
+CM - Cameroon -> IT - Italy	30
+CY - Cyprus -> DK - Denmark	30
+DE - Germany -> GH - Ghana	30
+DE - Germany -> MX - Mexico	30
+EE - Estonia -> RS - Serbia	30
+FR - France -> TG - Togo	30
+GE - Georgia -> AZ - Azerbaijan	30
+IS - Iceland -> EL - Greece	30
+JO - Jordan -> RO - Romania	30
+ME - Montenegro -> HU - Hungary	30
+MK - North Macedonia -> BE - Belgium	30
+MX - Mexico -> ES - Spain	30
+PL - Poland -> VN - Viet Nam	30
+TN - Tunisia -> BE - Belgium	30
+TR - Turkey -> ZA - South Africa	30
+UA - Ukraine -> MT - Malta	30
+AL - Albania -> RS - Serbia	29
+BA - Bosnia and Herzegovina -> BE - Belgium	29
+BA - Bosnia and Herzegovina -> BG - Bulgaria	29
+BG - Bulgaria -> IL - Israel	29
+FR - France -> KR - South Korea	29
+FR - France -> MK - North Macedonia	29
+FR - France -> PS - Palestine	29
+FR - France -> TH - Thailand	29
+FR - France -> US - United States	29
+ID - Indonesia -> ES - Spain	29
+IE - Ireland -> LV - Latvia	29
+IL - Israel -> EL - Greece	29
+IL - Israel -> FI - Finland	29
+JO - Jordan -> LT - Lithuania	29
+MD - Moldova (Republic of) -> HU - Hungary	29
+ME - Montenegro -> SK - Slovakia	29
+MY - Malaysia -> FR - France	29
+NL - Netherlands -> KE - Kenya	29
+TH - Thailand -> PT - Portugal	29
+TR - Turkey -> MY - Malaysia	29
+UZ - Uzbekistan -> DE - Germany	29
+AM - Armenia -> NO - Norway	28
+AR - Argentina -> ES - Spain	28
+BE - Belgium -> ME - Montenegro	28
+BE - Belgium -> ZA - South Africa	28
+BT - Bhutan -> DE - Germany	28
+DE - Germany -> US - United States	28
+EE - Estonia -> LU - Luxembourg	28
+EG - Egypt -> FR - France	28
+ES - Spain -> KR - South Korea	28
+FR - France -> AE - United Arab Emirates	28
+FR - France -> MG - Madagascar	28
+FR - France -> ZA - South Africa	28
+IL - Israel -> LT - Lithuania	28
+IN - India -> BE - Belgium	28
+JO - Jordan -> AT - Austria	28
+KH - Cambodia -> ES - Spain	28
+KZ - Kazakhstan -> PT - Portugal	28
+NL - Netherlands -> MK - North Macedonia	28
+PK - Pakistan -> TR - Turkey	28
+ZA - South Africa -> SE - Sweden	28
+AL - Albania -> SE - Sweden	27
+AL - Albania -> SK - Slovakia	27
+AR - Argentina -> DE - Germany	27
+BA - Bosnia and Herzegovina -> UK - United Kingdom	27
+BG - Bulgaria -> MA - Morocco	27
+BJ - Benin -> ES - Spain	27
+CY - Cyprus -> AT - Austria	27
+CZ - Czechia -> US - United States of America	27
+EE - Estonia -> AM - Armenia	27
+EG - Egypt -> PT - Portugal	27
+EL - Greece -> EG - Egypt	27
+ES - Spain -> AU - Australia	27
+ES - Spain -> US - United States	27
+ET - Ethiopia -> IT - Italy	27
+FI - Finland -> RS - Serbia	27
+GE - Georgia -> LU - Luxembourg	27
+HN - Honduras -> ES - Spain	27
+KE - Kenya -> UK - United Kingdom	27
+MD - Republic of Moldova -> AM - Armenia	27
+PT - Portugal -> JO - Jordan	27
+PT - Portugal -> ZA - South Africa	27
+RU - Russian Federation -> PL - Poland	27
+SE - Sweden -> RO - Romania	27
+SI - Slovenia -> GE - Georgia	27
+VN - Viet Nam -> RO - Romania	27
+AR - Argentina -> FR - France	26
+AR - Argentina -> HR - Croatia	26
+AZ - Azerbaijan -> BG - Bulgaria	26
+BA - Bosnia and Herzegovina -> SE - Sweden	26
+BE - Belgium -> CL - Chile	26
+BE - Belgium -> IL - Israel	26
+BG - Bulgaria -> IS - Iceland	26
+BJ - Benin -> FR - France	26
+BR - Brazil -> ES - Spain	26
+BR - Brazil -> HR - Croatia	26
+CM - Cameroon -> ES - Spain	26
+CY - Cyprus -> LV - Latvia	26
+DE - Germany -> XK - Kosovo * UN resolution	26
+EG - Egypt -> PL - Poland	26
+ES - Spain -> RU - Russian Federation	26
+IR - Iran (Islamic Republic of) -> PL - Poland	26
+IT - Italy -> CL - Chile	26
+KG - Kyrgyzstan -> PL - Poland	26
+MD - Moldova (Republic of) -> CZ - Czechia	26
+NL - Netherlands -> UG - Uganda	26
+PL - Poland -> KZ - Kazakhstan	26
+PT - Portugal -> US - United States	26
+RU - Russian Federation -> AT - Austria	26
+SK - Slovakia -> AM - Armenia	26
+TR - Turkey -> ME - Montenegro	26
+AT - Austria -> MX - Mexico	25
+BE - Belgium -> BA - Bosnia and Herzegovina	25
+BF - Burkina Faso -> FR - France	25
+BR - Brazil -> PL - Poland	25
+BT - Bhutan -> ES - Spain	25
+CZ - Czechia -> AL - Albania	25
+DE - Germany -> AZ - Azerbaijan	25
+DE - Germany -> VN - Vietnam	25
+EL - Greece -> ME - Montenegro	25
+ES - Spain -> EC - Ecuador	25
+ES - Spain -> EG - Egypt	25
+ES - Spain -> TN - Tunisia	25
+FR - France -> AU - Australia	25
+FR - France -> CI - Cote d'Ivoire	25
+FR - France -> KH - Cambodia	25
+GH - Ghana -> FI - Finland	25
+IE - Ireland -> IL - Israel	25
+IS - Iceland -> EE - Estonia	25
+IT - Italy -> CA - Canada	25
+LB - Lebanon -> SI - Slovenia	25
+LT - Lithuania -> MK - The Republic of North Macedonia	25
+MD - Moldova (Republic of) -> GE - Georgia	25
+MD - Moldova (Republic of) -> LV - Latvia	25
+MD - Moldova (Republic of) -> PT - Portugal	25
+MD - Republic of Moldova -> PL - Poland	25
+MK - North Macedonia -> DK - Denmark	25
+MT - Malta -> SI - Slovenia	25
+NL - Netherlands -> AL - Albania	25
+NL - Netherlands -> AM - Armenia	25
+NL - Netherlands -> BO - Bolivia	25
+PS - Palestine -> PT - Portugal	25
+PS - Palestine -> SE - Sweden	25
+SE - Sweden -> MK - North Macedonia	25
+SE - Sweden -> PS - Palestine	25
+TR - Turkey -> LB - Lebanon	25
+UK - United Kingdom -> IL - Israel	25
+UZ - Uzbekistan -> RO - Romania	25
+XK - Kosovo * UN resolution -> FR - France	25
+XK - Kosovo * UN resolution -> HU - Hungary	25
+AM - Armenia -> EE - Estonia	24
+AM - Armenia -> LU - Luxembourg	24
+AT - Austria -> US - United States	24
+AZ - Azerbaijan -> EL - Greece	24
+BE - Belgium -> CO - Colombia	24
+BG - Bulgaria -> AZ - Azerbaijan	24
+CL - Chile -> IT - Italy	24
+CY - Cyprus -> RS - Serbia	24
+DE - Germany -> AR - Argentina	24
+DK - Denmark -> CA - Canada	24
+FR - France -> AR - Argentina	24
+FR - France -> BJ - Benin	24
+GH - Ghana -> DK - Denmark	24
+HR - Croatia -> JO - Jordan	24
+HU - Hungary -> AZ - Azerbaijan	24
+ID - Indonesia -> FR - France	24
+JO - Jordan -> BG - Bulgaria	24
+KE - Kenya -> NL - Netherlands	24
+LT - Lithuania -> CH - Switzerland	24
+LT - Lithuania -> MA - Morocco	24
+LT - Lithuania -> MK - North Macedonia	24
+MA - Morocco -> BG - Bulgaria	24
+MA - Morocco -> EL - Greece	24
+MD - Moldova (Republic of) -> LT - Lithuania	24
+MZ - Mozambique -> PT - Portugal	24
+NL - Netherlands -> AU - Australia	24
+NL - Netherlands -> RS - Serbia	24
+SE - Sweden -> LU - Luxembourg	24
+UA - Ukraine -> MD - Republic of Moldova	24
+VN - Viet Nam -> FR - France	24
+XK - Kosovo * UN resolution -> LT - Lithuania	24
+BE - Belgium -> BR - Brazil	23
+CA - Canada -> ES - Spain	23
+CU - Cuba -> ES - Spain	23
+CZ - Czechia -> IN - India	23
+CZ - Czechia -> ZA - South Africa	23
+DE - Germany -> KE - Kenya	23
+EC - Ecuador -> ES - Spain	23
+ES - Spain -> CU - Cuba	23
+ES - Spain -> SN - Senegal	23
+ES - Spain -> VN - Viet Nam	23
+HU - Hungary -> MA - Morocco	23
+KE - Kenya -> RO - Romania	23
+KH - Cambodia -> PL - Poland	23
+KZ - Kazakhstan -> UK - United Kingdom	23
+LI - Liechtenstein -> DE - Germany	23
+LT - Lithuania -> BA - Bosnia and Herzegovina	23
+MD - Republic of Moldova -> ES - Spain	23
+MD - Republic of Moldova -> MD - Republic of Moldova	23
+ME - Montenegro -> FR - France	23
+MK - The Republic of North Macedonia -> LU - Luxembourg	23
+NL - Netherlands -> CH - Switzerland	23
+PT - Portugal -> MZ - Mozambique	23
+SE - Sweden -> LV - Latvia	23
+TH - Thailand -> CZ - Czechia	23
+TR - Turkey -> TZ - Tanzania (United Republic of)	23
+TR - Türkiye -> BA - Bosnia and Herzegovina	23
+UK - United Kingdom -> MY - Malaysia	23
+UK - United Kingdom -> RS - Serbia	23
+ZA - South Africa -> PL - Poland	23
+AZ - Azerbaijan -> FR - France	22
+CY - Cyprus -> IE - Ireland	22
+DE - Germany -> KR - South Korea	22
+FI - Finland -> CH - Switzerland	22
+FR - France -> CL - Chile	22
+IL - Israel -> FR - France	22
+KH - Cambodia -> FR - France	22
+LB - Lebanon -> EL - Greece	22
+LU - Luxembourg -> SE - Sweden	22
+LV - Latvia -> RS - Serbia	22
+MX - Mexico -> DE - Germany	22
+NL - Netherlands -> TZ - Tanzania (United Republic of)	22
+PL - Poland -> EG - Egypt	22
+PS - Palestine -> BE - Belgium	22
+PT - Portugal -> AZ - Azerbaijan	22
+PT - Portugal -> ME - Montenegro	22
+RO - Romania -> KH - Cambodia	22
+RU - Russian Federation -> CZ - Czechia	22
+RU - Russian Federation -> PT - Portugal	22
+SE - Sweden -> BA - Bosnia and Herzegovina	22
+UG - Uganda -> EL - Greece	22
+ZA - South Africa -> PT - Portugal	22
+BE - Belgium -> SN - Senegal	21
+BE - Belgium -> TN - Tunisia	21
+BO - Bolivia -> ES - Spain	21
+BY - Belarus -> HU - Hungary	21
+CA - Canada -> DE - Germany	21
+EG - Egypt -> CY - Cyprus	21
+EL - Greece -> BA - Bosnia and Herzegovina	21
+EL - Greece -> IL - Israel	21
+FI - Finland -> IL - Israel	21
+FR - France -> MU - Mauritius	21
+FR - France -> MX - Mexico	21
+GH - Ghana -> ES - Spain	21
+GH - Ghana -> FR - France	21
+HU - Hungary -> ME - Montenegro	21
+IE - Ireland -> LT - Lithuania	21
+IN - India -> UK - United Kingdom	21
+KZ - Kazakhstan -> HU - Hungary	21
+LB - Lebanon -> PL - Poland	21
+LT - Lithuania -> JO - Jordan	21
+MD - Moldova (Republic of) -> BE - Belgium	21
+MD - Moldova (Republic of) -> FR - France	21
+MD - Moldova (Republic of) -> NL - Netherlands	21
+ME - Montenegro -> LV - Latvia	21
+ME - Montenegro -> RS - Serbia	21
+ME - Montenegro -> SE - Sweden	21
+MK - The Republic of North Macedonia -> SK - Slovakia	21
+MT - Malta -> LT - Lithuania	21
+MY - Malaysia -> IT - Italy	21
+NG - Nigeria -> ES - Spain	21
+NP - Nepal -> DE - Germany	21
+NP - Nepal -> ES - Spain	21
+PE - Peru -> ES - Spain	21
+PL - Poland -> IN - India	21
+PS - Palestine -> RO - Romania	21
+RU - Russian Federation -> AZ - Azerbaijan	21
+SE - Sweden -> BG - Bulgaria	21
+SE - Sweden -> MA - Morocco	21
+TN - Tunisia -> HU - Hungary	21
+TR - Turkey -> LU - Luxembourg	21
+TR - Turkey -> SD - Sudan	21
+XK - Kosovo * UN resolution -> BE - Belgium	21
+XK - Kosovo * UN resolution -> DK - Denmark	21
+ZA - South Africa -> BE - Belgium	21
+ZA - South Africa -> FR - France	21
+BA - Bosnia and Herzegovina -> IE - Ireland	20
+BE - Belgium -> AM - Armenia	20
+BR - Brazil -> FR - France	20
+BT - Bhutan -> RO - Romania	20
+BY - Belarus -> CZ - Czechia	20
+CY - Cyprus -> MT - Malta	20
+CZ - Czechia -> VN - Viet Nam	20
+DK - Denmark -> FO - Faroe Islands	20
+DZ - Algeria -> EL - Greece	20
+ES - Spain -> UY - Uruguay	20
+FR - France -> CO - Colombia	20
+FR - France -> CR - Costa Rica	20
+HU - Hungary -> BA - Bosnia and Herzegovina	20
+HU - Hungary -> LU - Luxembourg	20
+IL - Israel -> SI - Slovenia	20
+IT - Italy -> BR - Brazil	20
+IT - Italy -> LB - Lebanon	20
+JP - Japan -> FR - France	20
+KE - Kenya -> EL - Greece	20
+KG - Kyrgyzstan -> DE - Germany	20
+KG - Kyrgyzstan -> FR - France	20
+KZ - Kazakhstan -> RO - Romania	20
+LT - Lithuania -> AM - Armenia	20
+MK - The Republic of North Macedonia -> FI - Finland	20
+MT - Malta -> LV - Latvia	20
+PL - Poland -> IR - Iran (Islamic Republic of)	20
+PL - Poland -> US - United States of America	20
+PL - Poland -> ZA - South Africa	20
+PT - Portugal -> MK - North Macedonia	20
+RU - Russian Federation -> SE - Sweden	20
+SK - Slovakia -> ME - Montenegro	20
+TR - Türkiye -> AZ - Azerbaijan	20
+TR - Türkiye -> UK - United Kingdom	20
+TZ - Tanzania (United Republic of) -> ES - Spain	20
+TZ - Tanzania (United Republic of) -> NL - Netherlands	20
+UK - United Kingdom -> GH - Ghana	20
+XK - Kosovo * UN resolution -> ES - Spain	20
+ZA - South Africa -> EL - Greece	20
+ZA - South Africa -> IT - Italy	20
+AL - Albania -> HR - Croatia	19
+AZ - Azerbaijan -> PT - Portugal	19
+BD - Bangladesh -> TR - Turkey	19
+BE - Belgium -> GL - Greenland	19
+BE - Belgium -> RW - Rwanda	19
+BG - Bulgaria -> VN - Viet Nam	19
+DE - Germany -> NA - Namibia	19
+EG - Egypt -> LV - Latvia	19
+ES - Spain -> CR - Costa Rica	19
+ES - Spain -> KH - Cambodia	19
+FI - Finland -> MK - North Macedonia	19
+FR - France -> ID - Indonesia	19
+FR - France -> RU - Russian Federation	19
+GT - Guatemala -> ES - Spain	19
+IL - Israel -> DK - Denmark	19
+IS - Iceland -> SI - Slovenia	19
+KH - Cambodia -> BE - Belgium	19
+KZ - Kazakhstan -> CZ - Czechia	19
+LB - Lebanon -> DK - Denmark	19
+LT - Lithuania -> XK - Kosovo * UN resolution	19
+LV - Latvia -> LU - Luxembourg	19
+MD - Republic of Moldova -> DE - Germany	19
+MT - Malta -> RS - Serbia	19
+MY - Malaysia -> DE - Germany	19
+MY - Malaysia -> ES - Spain	19
+MY - Malaysia -> PL - Poland	19
+MZ - Mozambique -> ES - Spain	19
+NL - Netherlands -> RW - Rwanda	19
+NL - Netherlands -> TZ - Tanzania	19
+NP - Nepal -> PL - Poland	19
+PL - Poland -> CA - Canada	19
+PL - Poland -> LB - Lebanon	19
+PS - Palestine -> UK - United Kingdom	19
+RO - Romania -> DZ - Algeria	19
+RS - Serbia -> FI - Finland	19
+RS - Serbia -> IS - Iceland	19
+SI - Slovenia -> AZ - Azerbaijan	19
+TJ - Tajikistan -> ES - Spain	19
+XK - Kosovo -> XK - Kosovo	19
+AM - Armenia -> SK - Slovakia	18
+AT - Austria -> PE - Peru	18
+AW - Aruba -> IT - Italy	18
+BG - Bulgaria -> JO - Jordan	18
+BR - Brazil -> PT - Portugal	18
+CI - Cote d'Ivoire -> DE - Germany	18
+CZ - Czechia -> MK - The Republic of North Macedonia	18
+DK - Denmark -> CH - Switzerland	18
+EL - Greece -> ZA - South Africa	18
+ES - Spain -> PE - Peru	18
+ES - Spain -> PH - Philippines	18
+FR - France -> LI - Liechtenstein	18
+GH - Ghana -> IE - Ireland	18
+GN - Guinea -> FR - France	18
+HU - Hungary -> US - United States	18
+IS - Iceland -> LT - Lithuania	18
+IS - Iceland -> RO - Romania	18
+IT - Italy -> ME - Montenegro	18
+JO - Jordan -> GE - Georgia	18
+LT - Lithuania -> JP - Japan	18
+MX - Mexico -> PL - Poland	18
+PH - Philippines -> BG - Bulgaria	18
+PK - Pakistan -> IT - Italy	18
+PL - Poland -> JP - Japan	18
+PT - Portugal -> IL - Israel	18
+PT - Portugal -> MY - Malaysia	18
+PT - Portugal -> TH - Thailand	18
+RS - Serbia -> NO - Norway	18
+RU - Russia -> DE - Germany	18
+SK - Slovakia -> MK - North Macedonia	18
+TH - Thailand -> FR - France	18
+TH - Thailand -> IT - Italy	18
+TR - Turkey -> KR - Korea (Republic of)	18
+TR - Turkey -> US - United States	18
+VN - Viet Nam -> BE - Belgium	18
+XK - Kosovo * UN resolution -> CZ - Czechia	18
+ZA - South Africa -> CZ - Czechia	18
+ZA - South Africa -> FI - Finland	18
+AL - Albania -> TR - Türkiye	17
+AM - Armenia -> FI - Finland	17
+AT - Austria -> US - United States of America	17
+BE - Belgium -> SG - Singapore	17
+BE - Belgium -> TH - Thailand	17
+BR - Brazil -> DE - Germany	17
+DE - Germany -> CO - Colombia	17
+DK - Denmark -> IL - Israel	17
+EG - Egypt -> SE - Sweden	17
+FR - France -> GL - Greenland	17
+GE - Georgia -> MT - Malta	17
+GL - Greenland -> DE - Germany	17
+HR - Croatia -> IL - Israel	17
+HR - Croatia -> ME - Montenegro	17
+HU - Hungary -> JP - Japan	17
+IR - Iran (Islamic Republic of) -> TR - Turkey	17
+IS - Iceland -> GL - Greenland	17
+IT - Italy -> ZA - South Africa	17
+JO - Jordan -> HR - Croatia	17
+KG - Kyrgyzstan -> ES - Spain	17
+KG - Kyrgyzstan -> RO - Romania	17
+LB - Lebanon -> LB - Lebanon	17
+LI - Liechtenstein -> BE - Belgium	17
+LT - Lithuania -> KR - South Korea	17
+LT - Lithuania -> US - United States	17
+LV - Latvia -> JO - Jordan	17
+MD - Moldova (Republic of) -> JO - Jordan	17
+MD - Republic of Moldova -> IT - Italy	17
+MG - Madagascar -> IT - Italy	17
+MK - North Macedonia -> NO - Norway	17
+MT - Malta -> DK - Denmark	17
+MT - Malta -> IS - Iceland	17
+MZ - Mozambique -> IT - Italy	17
+NG - Nigeria -> DE - Germany	17
+NL - Netherlands -> AE - United Arab Emirates	17
+NL - Netherlands -> CO - Colombia	17
+NO - Norway -> LB - Lebanon	17
+NO - Norway -> RS - Serbia	17
+PL - Poland -> AZ - Azerbaijan	17
+PL - Poland -> KH - Cambodia	17
+PL - Poland -> NP - Nepal	17
+PT - Portugal -> DZ - Algeria	17
+PT - Portugal -> MK - The Republic of North Macedonia	17
+PT - Portugal -> PS - Palestine	17
+RO - Romania -> ID - Indonesia	17
+RO - Romania -> MU - Mauritius	17
+SK - Slovakia -> MY - Malaysia	17
+SK - Slovakia -> PE - Peru	17
+TR - Turkey -> AM - Armenia	17
+US - United States -> RO - Romania	17
+VN - Viet Nam -> AT - Austria	17
+XK - Kosovo * UN resolution -> HR - Croatia	17
+XK - Kosovo * UN resolution -> NO - Norway	17
+ZA - South Africa -> NL - Netherlands	17
+AM - Armenia -> DK - Denmark	16
+AM - Armenia -> IE - Ireland	16
+AT - Austria -> TH - Thailand	16
+BE - Belgium -> AU - Australia	16
+BE - Belgium -> KH - Cambodia	16
+BE - Belgium -> MK - The Republic of North Macedonia	16
+BY - Belarus -> AM - Armenia	16
+CM - Cameroon -> RO - Romania	16
+CY - Cyprus -> SK - Slovakia	16
+CZ - Czechia -> MK - North Macedonia	16
+DE - Germany -> CL - Chile	16
+DE - Germany -> VN - Viet Nam	16
+EL - Greece -> JO - Jordan	16
+EL - Greece -> TN - Tunisia	16
+ET - Ethiopia -> ES - Spain	16
+ET - Ethiopia -> TR - Turkey	16
+FI - Finland -> US - United States of America	16
+FR - France -> EG - Egypt	16
+GE - Georgia -> MD - Republic of Moldova	16
+GE - Georgia -> SE - Sweden	16
+HR - Croatia -> MA - Morocco	16
+HU - Hungary -> KE - Kenya	16
+HU - Hungary -> TH - Thailand	16
+IE - Ireland -> SK - Slovakia	16
+IL - Israel -> HR - Croatia	16
+IT - Italy -> JO - Jordan	16
+JP - Japan -> IT - Italy	16
+KZ - Kazakhstan -> EL - Greece	16
+LB - Lebanon -> AT - Austria	16
+LB - Lebanon -> BE - Belgium	16
+LB - Lebanon -> HU - Hungary	16
+LB - Lebanon -> PT - Portugal	16
+LT - Lithuania -> US - United States of America	16
+LU - Luxembourg -> FI - Finland	16
+LU - Luxembourg -> MT - Malta	16
+LV - Latvia -> PH - Philippines	16
+MA - Morocco -> IE - Ireland	16
+ML - Mali -> IT - Italy	16
+NA - Namibia -> ES - Spain	16
+NL - Netherlands -> GH - Ghana	16
+NL - Netherlands -> MX - Mexico	16
+PL - Poland -> MX - Mexico	16
+PT - Portugal -> ST - Sao Tome and Principe	16
+RS - Serbia -> LV - Latvia	16
+SD - Sudan -> ES - Spain	16
+SR - Suriname -> NL - Netherlands	16
+TR - Türkiye -> CY - Cyprus	16
+TR - Türkiye -> MD - Republic of Moldova	16
+UK - United Kingdom -> LU - Luxembourg	16
+UK - United Kingdom -> MA - Morocco	16
+UK - United Kingdom -> UG - Uganda	16
+US - United States -> FR - France	16
+US - United States -> HU - Hungary	16
+XK - Kosovo -> RS - Serbia	16
+XK - Kosovo * UN resolution -> SI - Slovenia	16
+ZA - South Africa -> RO - Romania	16
+AL - Albania -> BA - Bosnia and Herzegovina	15
+AM - Armenia -> TR - Türkiye	15
+BA - Bosnia and Herzegovina -> IS - Iceland	15
+BG - Bulgaria -> AM - Armenia	15
+BT - Bhutan -> NL - Netherlands	15
+BY - Belarus -> DE - Germany	15
+BY - Belarus -> PL - Poland	15
+CA - Canada -> FR - France	15
+CA - Canada -> IT - Italy	15
+CN - China (People's Republic of) -> DE - Germany	15
+DK - Denmark -> AU - Australia	15
+DK - Denmark -> LU - Luxembourg	15
+DK - Denmark -> ZA - South Africa	15
+DO - Dominican Republic -> TR - Turkey	15
+DZ - Algeria -> DE - Germany	15
+EE - Estonia -> AZ - Azerbaijan	15
+EG - Egypt -> NL - Netherlands	15
+ES - Spain -> BR - Brazil	15
+ES - Spain -> GH - Ghana	15
+ES - Spain -> MR - Mauritania	15
+GH - Ghana -> NL - Netherlands	15
+IE - Ireland -> BG - Bulgaria	15
+IL - Israel -> PS - Palestine	15
+IL - Israel -> SK - Slovakia	15
+IT - Italy -> AR - Argentina	15
+IT - Italy -> AU - Australia	15
+IT - Italy -> TH - Thailand	15
+JO - Jordan -> CZ - Czechia	15
+JP - Japan -> DE - Germany	15
+KE - Kenya -> ES - Spain	15
+KH - Cambodia -> DE - Germany	15
+KZ - Kazakhstan -> SE - Sweden	15
+LT - Lithuania -> AZ - Azerbaijan	15
+LV - Latvia -> ME - Montenegro	15
+MA - Morocco -> NL - Netherlands	15
+MD - Moldova (Republic of) -> SK - Slovakia	15
+MD - Republic of Moldova -> EE - Estonia	15
+ME - Montenegro -> CZ - Czechia	15
+MK - The Republic of North Macedonia -> AL - Albania	15
+MY - Malaysia -> PT - Portugal	15
+NL - Netherlands -> NP - Nepal	15
+RU - Russian Federation -> BG - Bulgaria	15
+RU - Russian Federation -> HU - Hungary	15
+SY - Syrian Arab Republic -> CZ - Czechia	15
+SY - Syrian Arab Republic -> IT - Italy	15
+UA - Ukraine -> LU - Luxembourg	15
+UK - United Kingdom -> IN - India	15
+UK - United Kingdom -> MK - The Republic of North Macedonia	15
+AL - Albania -> EE - Estonia	14
+AL - Albania -> FI - Finland	14
+AL - Albania -> MK - The Republic of North Macedonia	14
+AT - Austria -> TR - Turkey	14
+BG - Bulgaria -> BA - Bosnia and Herzegovina	14
+BG - Bulgaria -> CW - Curaçao	14
+BT - Bhutan -> PL - Poland	14
+BY - Belarus -> IT - Italy	14
+CO - Colombia -> NL - Netherlands	14
+CW - Curaçao -> CW - Curaçao	14
+CY - Cyprus -> EE - Estonia	14
+CZ - Czechia -> AM - Armenia	14
+EE - Estonia -> KE - Kenya	14
+EG - Egypt -> EG - Egypt	14
+ES - Spain -> GT - Guatemala	14
+ES - Spain -> ID - Indonesia	14
+FR - France -> MK - The Republic of North Macedonia	14
+GH - Ghana -> CZ - Czechia	14
+HR - Croatia -> AR - Argentina	14
+IQ - Iraq -> FR - France	14
+IQ - Iraq -> UK - United Kingdom	14
+IR - Iran (Islamic Republic of) -> RO - Romania	14
+IS - Iceland -> AT - Austria	14
+IT - Italy -> VN - Viet Nam	14
+KE - Kenya -> SE - Sweden	14
+MA - Morocco -> HR - Croatia	14
+ME - Montenegro -> AT - Austria	14
+MK - The Republic of North Macedonia -> BE - Belgium	14
+MU - Mauritius -> FR - France	14
+NL - Netherlands -> BA - Bosnia and Herzegovina	14
+NL - Netherlands -> MY - Malaysia	14
+PH - Philippines -> LV - Latvia	14
+PL - Poland -> BR - Brazil	14
+PL - Poland -> MD - Moldova (Republic of)	14
+PL - Poland -> UZ - Uzbekistan	14
+PS - Palestine -> IL - Israel	14
+PS - Palestine -> PL - Poland	14
+SK - Slovakia -> BA - Bosnia and Herzegovina	14
+TH - Thailand -> RO - Romania	14
+TR - Turkey -> IL - Israel	14
+UG - Uganda -> DE - Germany	14
+UG - Uganda -> TR - Turkey	14
+UZ - Uzbekistan -> CZ - Czechia	14
+XK - Kosovo -> DE - Germany	14
+XK - Kosovo -> PL - Poland	14
+XK - Kosovo -> TR - Türkiye	14
+XK - Kosovo * UN resolution -> SK - Slovakia	14
+AT - Austria -> AM - Armenia	13
+AZ - Azerbaijan -> SK - Slovakia	13
+BA - Bosnia and Herzegovina -> DK - Denmark	13
+BE - Belgium -> IN - India	13
+BF - Burkina Faso -> ES - Spain	13
+BR - Brazil -> NL - Netherlands	13
+BY - Belarus -> ES - Spain	13
+CA - Canada -> CZ - Czechia	13
+CL - Chile -> RO - Romania	13
+CN - China (People's Republic of) -> IE - Ireland	13
+CR - Costa Rica -> ES - Spain	13
+DE - Germany -> GL - Greenland	13
+DK - Denmark -> NZ - New Zealand	13
+DK - Denmark -> XK - Kosovo * UN resolution	13
+DZ - Algeria -> BE - Belgium	13
+EG - Egypt -> TR - Turkey	13
+ES - Spain -> HN - Honduras	13
+ES - Spain -> SG - Singapore	13
+FI - Finland -> AL - Albania	13
+FI - Finland -> AU - Australia	13
+FI - Finland -> NP - Nepal	13
+FR - France -> DZ - Algeria	13
+FR - France -> TW - Taiwan	13
+FR - France -> UZ - Uzbekistan	13
+GH - Ghana -> HU - Hungary	13
+GL - Greenland -> GL - Greenland	13
+HU - Hungary -> KR - South Korea	13
+HU - Hungary -> SM - San Marino	13
+HU - Hungary -> TN - Tunisia	13
+HU - Hungary -> XK - Kosovo * UN resolution	13
+ID - Indonesia -> DE - Germany	13
+IL - Israel -> CY - Cyprus	13
+IN - India -> IT - Italy	13
+IR - Iran (Islamic Republic of) -> EL - Greece	13
+IT - Italy -> KE - Kenya	13
+KE - Kenya -> FR - France	13
+KE - Kenya -> IE - Ireland	13
+KE - Kenya -> IT - Italy	13
+KE - Kenya -> PL - Poland	13
+KE - Kenya -> TR - Turkey	13
+LB - Lebanon -> SE - Sweden	13
+LI - Liechtenstein -> IE - Ireland	13
+LU - Luxembourg -> MA - Morocco	13
+LU - Luxembourg -> RO - Romania	13
+MD - Republic of Moldova -> EL - Greece	13
+MD - Republic of Moldova -> TR - Türkiye	13
+ML - Mali -> DK - Denmark	13
+MM - Myanmar -> DE - Germany	13
+MT - Malta -> NO - Norway	13
+MZ - Mozambique -> DE - Germany	13
+NL - Netherlands -> EC - Ecuador	13
+NL - Netherlands -> EG - Egypt	13
+NL - Netherlands -> SX - Sint Maarten	13
+PL - Poland -> DZ - Algeria	13
+PS - Palestine -> SK - Slovakia	13
+PT - Portugal -> LB - Lebanon	13
+RO - Romania -> SX - Sint Maarten	13
+RO - Romania -> US - United States of America	13
+RO - Romania -> ZA - South Africa	13
+RS - Serbia -> ME - Montenegro	13
+RW - Rwanda -> DE - Germany	13
+SK - Slovakia -> MA - Morocco	13
+SN - Senegal -> IT - Italy	13
+SO - Somalia -> TR - Turkey	13
+SY - Syrian Arab Republic -> ES - Spain	13
+SY - Syrian Arab Republic -> HU - Hungary	13
+TL - Timor Leste -> DE - Germany	13
+TR - Turkey -> DO - Dominican Republic	13
+TR - Turkey -> MD - Moldova (Republic of)	13
+TR - Turkey -> UA - Ukraine	13
+TR - Türkiye -> IS - Iceland	13
+UG - Uganda -> NL - Netherlands	13
+UG - Uganda -> SE - Sweden	13
+UK - United Kingdom -> AM - Armenia	13
+UK - United Kingdom -> BA - Bosnia and Herzegovina	13
+UY - Uruguay -> ES - Spain	13
+ZA - South Africa -> UK - United Kingdom	13
+AT - Austria -> RU - Russian Federation	12
+AZ - Azerbaijan -> LT - Lithuania	12
+AZ - Azerbaijan -> ME - Montenegro	12
+AZ - Azerbaijan -> UK - United Kingdom	12
+BA - Bosnia and Herzegovina -> AM - Armenia	12
+BA - Bosnia and Herzegovina -> MT - Malta	12
+BE - Belgium -> AZ - Azerbaijan	12
+BE - Belgium -> LB - Lebanon	12
+BE - Belgium -> MG - Madagascar	12
+BR - Brazil -> IE - Ireland	12
+BT - Bhutan -> SE - Sweden	12
+CA - Canada -> PL - Poland	12
+CU - Cuba -> IT - Italy	12
+CY - Cyprus -> AM - Armenia	12
+CY - Cyprus -> SI - Slovenia	12
+CZ - Czechia -> EG - Egypt	12
+CZ - Czechia -> MD - Republic of Moldova	12
+CZ - Czechia -> PH - Philippines	12
+DE - Germany -> CM - Cameroon	12
+DE - Germany -> CR - Costa Rica	12
+DE - Germany -> CW - Curaçao	12
+DE - Germany -> LB - Lebanon	12
+DE - Germany -> MY - Malaysia	12
+EE - Estonia -> JO - Jordan	12
+ES - Spain -> BO - Bolivia	12
+ES - Spain -> IN - India	12
+ES - Spain -> KE - Kenya	12
+ET - Ethiopia -> CZ - Czechia	12
+FR - France -> MC - Monaco	12
+FR - France -> VN - Vietnam	12
+HN - Honduras -> PL - Poland	12
+HT - Haiti -> FR - France	12
+HT - Haiti -> RO - Romania	12
+HU - Hungary -> CH - Switzerland	12
+ID - Indonesia -> HR - Croatia	12
+IN - India -> RO - Romania	12
+IN - India -> TR - Turkey	12
+IQ - Iraq -> CZ - Czechia	12
+IQ - Iraq -> IT - Italy	12
+IR - Iran (Islamic Republic of) -> IT - Italy	12
+IT - Italy -> MZ - Mozambique	12
+JO - Jordan -> EE - Estonia	12
+JP - Japan -> ES - Spain	12
+KE - Kenya -> FI - Finland	12
+KG - Kyrgyzstan -> NO - Norway	12
+KZ - Kazakhstan -> LT - Lithuania	12
+LT - Lithuania -> TN - Tunisia	12
+MD - Moldova (Republic of) -> MD - Moldova (Republic of)	12
+MK - The Republic of North Macedonia -> BA - Bosnia and Herzegovina	12
+MK - The Republic of North Macedonia -> GE - Georgia	12
+MU - Mauritius -> PL - Poland	12
+MY - Malaysia -> CZ - Czechia	12
+MY - Malaysia -> SK - Slovakia	12
+NE - Niger -> FR - France	12
+NL - Netherlands -> BR - Brazil	12
+NL - Netherlands -> NZ - New Zealand	12
+NL - Netherlands -> PH - Philippines	12
+NO - Norway -> LU - Luxembourg	12
+NO - Norway -> PS - Palestine	12
+NP - Nepal -> IT - Italy	12
+PH - Philippines -> CZ - Czechia	12
+PL - Poland -> CH - Switzerland	12
+PS - Palestine -> MT - Malta	12
+PT - Portugal -> CV - Cabo Verde	12
+RS - Serbia -> AL - Albania	12
+RU - Russian Federation -> FI - Finland	12
+RU - Russian Federation -> HR - Croatia	12
+RU - Russian Federation -> RO - Romania	12
+SK - Slovakia -> IL - Israel	12
+SN - Senegal -> RO - Romania	12
+TH - Thailand -> ES - Spain	12
+TH - Thailand -> NL - Netherlands	12
+TJ - Tajikistan -> LV - Latvia	12
+TN - Tunisia -> BG - Bulgaria	12
+TR - Turkey -> DJ - Djibouti	12
+TR - Turkey -> GH - Ghana	12
+TZ - Tanzania (United Republic of) -> TR - Turkey	12
+UA - Ukraine -> AZ - Azerbaijan	12
+UG - Uganda -> NO - Norway	12
+UK - United Kingdom -> JP - Japan	12
+UZ - Uzbekistan -> SK - Slovakia	12
+VN - Viet Nam -> HU - Hungary	12
+VN - Viet Nam -> NL - Netherlands	12
+XK - Kosovo * UN resolution -> XK - Kosovo * UN resolution	12
+AM - Armenia -> MT - Malta	11
+AT - Austria -> ZA - South Africa	11
+AZ - Azerbaijan -> EE - Estonia	11
+AZ - Azerbaijan -> LV - Latvia	11
+BA - Bosnia and Herzegovina -> EE - Estonia	11
+BE - Belgium -> EC - Ecuador	11
+BY - Belarus -> NO - Norway	11
+CM - Cameroon -> PL - Poland	11
+CN - China (People's Republic of) -> SI - Slovenia	11
+CO - Colombia -> BG - Bulgaria	11
+CW - Curaçao -> HR - Croatia	11
+CY - Cyprus -> GE - Georgia	11
+CZ - Czechia -> JP - Japan	11
+CZ - Czechia -> ME - Montenegro	11
+DE - Germany -> ID - Indonesia	11
+DE - Germany -> IN - India	11
+DE - Germany -> KZ - Kazakhstan	11
+DE - Germany -> ME - Montenegro	11
+DE - Germany -> TZ - Tanzania (United Republic of)	11
+DK - Denmark -> LB - Lebanon	11
+EG - Egypt -> AZ - Azerbaijan	11
+EL - Greece -> TH - Thailand	11
+ES - Spain -> NP - Nepal	11
+ET - Ethiopia -> BE - Belgium	11
+FI - Finland -> LI - Liechtenstein	11
+FR - France -> HK - Hong Kong	11
+GE - Georgia -> CW - Curaçao	11
+HU - Hungary -> CA - Canada	11
+HU - Hungary -> JO - Jordan	11
+HU - Hungary -> LB - Lebanon	11
+HU - Hungary -> MK - The Republic of North Macedonia	11
+IE - Ireland -> RO - Romania	11
+IN - India -> FR - France	11
+IN - India -> NO - Norway	11
+IR - Iran (Islamic Republic of) -> CZ - Czechia	11
+IS - Iceland -> RS - Serbia	11
+IT - Italy -> UG - Uganda	11
+JO - Jordan -> BE - Belgium	11
+JO - Jordan -> FI - Finland	11
+JP - Japan -> PL - Poland	11
+KR - Korea (Republic of) -> ES - Spain	11
+KZ - Kazakhstan -> AT - Austria	11
+KZ - Kazakhstan -> EE - Estonia	11
+KZ - Kazakhstan -> SI - Slovenia	11
+LA - Lao (People's Democratic Republic) -> SE - Sweden	11
+LB - Lebanon -> JO - Jordan	11
+LB - Lebanon -> RO - Romania	11
+LI - Liechtenstein -> LI - Liechtenstein	11
+LK - Sri Lanka -> RO - Romania	11
+LU - Luxembourg -> UK - United Kingdom	11
+LV - Latvia -> IL - Israel	11
+LV - Latvia -> MK - The Republic of North Macedonia	11
+LV - Latvia -> TJ - Tajikistan	11
+LV - Latvia -> US - United States	11
+MX - Mexico -> AT - Austria	11
+MY - Malaysia -> RO - Romania	11
+NP - Nepal -> UK - United Kingdom	11
+PL - Poland -> KE - Kenya	11
+PT - Portugal -> IN - India	11
+PT - Portugal -> NP - Nepal	11
+RO - Romania -> DO - Dominican Republic	11
+RO - Romania -> KG - Kyrgyzstan	11
+RO - Romania -> KR - Korea (Republic of)	11
+RO - Romania -> MX - Mexico	11
+RO - Romania -> US - United States	11
+RS - Serbia -> IL - Israel	11
+RU - Russia -> CY - Cyprus	11
+RU - Russian Federation -> EL - Greece	11
+RU - Russian Federation -> LV - Latvia	11
+RW - Rwanda -> NL - Netherlands	11
+SI - Slovenia -> MK - North Macedonia	11
+SV - El Salvador -> ES - Spain	11
+TH - Thailand -> HU - Hungary	11
+TH - Thailand -> SE - Sweden	11
+TN - Tunisia -> SE - Sweden	11
+TW - Taiwan -> AT - Austria	11
+TZ - Tanzania (United Republic of) -> AT - Austria	11
+UG - Uganda -> ES - Spain	11
+UK - United Kingdom -> EG - Egypt	11
+UK - United Kingdom -> TN - Tunisia	11
+AM - Armenia -> MD - Republic of Moldova	10
+AR - Argentina -> TR - Turkey	10
+AT - Austria -> AE - United Arab Emirates	10
+AT - Austria -> BA - Bosnia and Herzegovina	10
+AT - Austria -> TZ - Tanzania	10
+AZ - Azerbaijan -> DK - Denmark	10
+BA - Bosnia and Herzegovina -> LV - Latvia	10
+BE - Belgium -> LI - Liechtenstein	10
+BE - Belgium -> PE - Peru	10
+BT - Bhutan -> CZ - Czechia	10
+CA - Canada -> NL - Netherlands	10
+CA - Canada -> PT - Portugal	10
+CD - Congo (Democratic Republic of) -> ES - Spain	10
+CN - China -> FR - France	10
+CO - Colombia -> HU - Hungary	10
+CY - Cyprus -> LU - Luxembourg	10
+CZ - Czechia -> ID - Indonesia	10
+CZ - Czechia -> MX - Mexico	10
+DE - Germany -> NZ - New Zealand	10
+DE - Germany -> UA - Ukraine	10
+DE - Germany -> XK - Kosovo	10
+DK - Denmark -> JP - Japan	10
+DK - Denmark -> TZ - Tanzania	10
+DZ - Algeria -> TN - Tunisia	10
+EC - Ecuador -> BE - Belgium	10
+EG - Egypt -> LT - Lithuania	10
+EG - Egypt -> SI - Slovenia	10
+EL - Greece -> AZ - Azerbaijan	10
+ES - Spain -> TH - Thailand	10
+ET - Ethiopia -> FR - France	10
+FI - Finland -> ZA - South Africa	10
+FR - France -> ME - Montenegro	10
+FR - France -> XK - Kosovo	10
+GH - Ghana -> SE - Sweden	10
+GH - Ghana -> TR - Turkey	10
+HT - Haiti -> ES - Spain	10
+IL - Israel -> LV - Latvia	10
+IN - India -> HR - Croatia	10
+IT - Italy -> KR - South Korea	10
+IT - Italy -> RU - Russia	10
+JO - Jordan -> MT - Malta	10
+JO - Jordan -> RS - Serbia	10
+KG - Kyrgyzstan -> HR - Croatia	10
+KH - Cambodia -> IT - Italy	10
+LA - Lao (People's Democratic Republic) -> NL - Netherlands	10
+LB - Lebanon -> BG - Bulgaria	10
+LB - Lebanon -> NO - Norway	10
+LT - Lithuania -> KZ - Kazakhstan	10
+LU - Luxembourg -> PL - Poland	10
+LY - Libya -> IT - Italy	10
+MA - Morocco -> NO - Norway	10
+MA - Morocco -> TN - Tunisia	10
+MD - Moldova (Republic of) -> AM - Armenia	10
+MD - Moldova (Republic of) -> RS - Serbia	10
+ML - Mali -> DE - Germany	10
+MR - Mauritania -> ES - Spain	10
+MX - Mexico -> RO - Romania	10
+MY - Malaysia -> AT - Austria	10
+NG - Nigeria -> TR - Turkey	10
+NG - Nigeria -> UK - United Kingdom	10
+NL - Netherlands -> AW - Aruba	10
+NL - Netherlands -> CR - Costa Rica	10
+NL - Netherlands -> TN - Tunisia	10
+NL - Netherlands -> ZM - Zambia	10
+NO - Norway -> AL - Albania	10
+NO - Norway -> AZ - Azerbaijan	10
+NO - Norway -> BG - Bulgaria	10
+NP - Nepal -> AT - Austria	10
+PK - Pakistan -> DE - Germany	10
+PL - Poland -> DO - Dominican Republic	10
+PL - Poland -> KR - Korea (Republic of)	10
+PT - Portugal -> CA - Canada	10
+PT - Portugal -> CW - Curaçao	10
+PT - Portugal -> GW - Guinea-Bissau	10
+RO - Romania -> XK - Kosovo * UN resolution	10
+RU - Russian Federation -> NL - Netherlands	10
+SI - Slovenia -> SX - Sint Maarten	10
+SK - Slovakia -> JP - Japan	10
+SK - Slovakia -> RU - Russian Federation	10
+TH - Thailand -> FI - Finland	10
+TN - Tunisia -> EE - Estonia	10
+TN - Tunisia -> SK - Slovakia	10
+TR - Turkey -> IN - India	10
+TR - Turkey -> IS - Iceland	10
+TR - Turkey -> KE - Kenya	10
+TR - Türkiye -> JO - Jordan	10
+TT - Trinidad and Tobago -> ES - Spain	10
+TW - Taiwan -> ES - Spain	10
+UK - United Kingdom -> IQ - Iraq	10
+UK - United Kingdom -> KE - Kenya	10
+UK - United Kingdom -> NA - Namibia	10
+UK - United Kingdom -> ZA - South Africa	10
+US - United States -> NO - Norway	10
+UZ - Uzbekistan -> AT - Austria	10
+XK - Kosovo -> HR - Croatia	10
+ZA - South Africa -> DK - Denmark	10
+ZA - South Africa -> IE - Ireland	10
+ZM - Zambia -> FI - Finland	10
+AL - Albania -> MK - North Macedonia	9
+AM - Armenia -> RS - Serbia	9
+AM - Armenia -> SE - Sweden	9
+AM - Armenia -> SI - Slovenia	9
+AT - Austria -> LK - Sri Lanka	9
+AT - Austria -> MN - Mongolia	9
+AT - Austria -> MY - Malaysia	9
+AU - Australia -> DE - Germany	9
+AZ - Azerbaijan -> AT - Austria	9
+BD - Bangladesh -> PL - Poland	9
+BE - Belgium -> MU - Mauritius	9
+BG - Bulgaria -> ME - Montenegro	9
+BG - Bulgaria -> XK - Kosovo * UN resolution	9
+BR - Brazil -> AT - Austria	9
+BR - Brazil -> RO - Romania	9
+BT - Bhutan -> BE - Belgium	9
+CN - China (People's Republic of) -> PL - Poland	9
+CY - Cyprus -> MK - North Macedonia	9
+CZ - Czechia -> JO - Jordan	9
+CZ - Czechia -> TH - Thailand	9
+DE - Germany -> KH - Cambodia	9
+DE - Germany -> TZ - Tanzania	9
+DK - Denmark -> CO - Colombia	9
+DK - Denmark -> MK - North Macedonia	9
+DO - Dominican Republic -> ES - Spain	9
+DZ - Algeria -> CZ - Czechia	9
+EE - Estonia -> CH - Switzerland	9
+EE - Estonia -> IL - Israel	9
+EE - Estonia -> US - United States of America	9
+EG - Egypt -> BG - Bulgaria	9
+EG - Egypt -> EE - Estonia	9
+EG - Egypt -> FI - Finland	9
+EG - Egypt -> HR - Croatia	9
+EG - Egypt -> JO - Jordan	9
+EG - Egypt -> TR - Türkiye	9
+EL - Greece -> BR - Brazil	9
+EL - Greece -> XK - Kosovo * UN resolution	9
+ES - Spain -> IR - Iran (Islamic Republic of)	9
+ES - Spain -> UZ - Uzbekistan	9
+FI - Finland -> BA - Bosnia and Herzegovina	9
+FI - Finland -> KR - South Korea	9
+FR - France -> CM - Cameroon	9
+FR - France -> MY - Malaysia	9
+FR - France -> PF - French Polynesia	9
+FR - France -> TZ - Tanzania (United Republic of)	9
+GT - Guatemala -> DE - Germany	9
+HR - Croatia -> IN - India	9
+IE - Ireland -> CA - Canada	9
+IE - Ireland -> GH - Ghana	9
+IE - Ireland -> PS - Palestine	9
+IL - Israel -> BG - Bulgaria	9
+IL - Israel -> IE - Ireland	9
+IL - Israel -> RS - Serbia	9
+IN - India -> FI - Finland	9
+IN - India -> LT - Lithuania	9
+IQ - Iraq -> PL - Poland	9
+IR - Iran (Islamic Republic of) -> AT - Austria	9
+IS - Iceland -> CY - Cyprus	9
+IT - Italy -> AE - United Arab Emirates	9
+IT - Italy -> MG - Madagascar	9
+JO - Jordan -> LV - Latvia	9
+KG - Kyrgyzstan -> EL - Greece	9
+KR - Korea (Republic of) -> DE - Germany	9
+KZ - Kazakhstan -> BE - Belgium	9
+KZ - Kazakhstan -> TR - Turkey	9
+LB - Lebanon -> CY - Cyprus	9
+LB - Lebanon -> FI - Finland	9
+LI - Liechtenstein -> IT - Italy	9
+LT - Lithuania -> DO - Dominican Republic	9
+LT - Lithuania -> EG - Egypt	9
+LT - Lithuania -> TH - Thailand	9
+LU - Luxembourg -> AM - Armenia	9
+LU - Luxembourg -> EE - Estonia	9
+LU - Luxembourg -> EL - Greece	9
+LU - Luxembourg -> HR - Croatia	9
+LV - Latvia -> BA - Bosnia and Herzegovina	9
+LV - Latvia -> XK - Kosovo * UN resolution	9
+MA - Morocco -> FI - Finland	9
+MK - The Republic of North Macedonia -> MT - Malta	9
+MX - Mexico -> FR - France	9
+MY - Malaysia -> HU - Hungary	9
+NL - Netherlands -> MA - Morocco	9
+NL - Netherlands -> MD - Republic of Moldova	9
+NL - Netherlands -> MK - The Republic of North Macedonia	9
+NO - Norway -> US - United States of America	9
+PL - Poland -> TH - Thailand	9
+PS - Palestine -> EL - Greece	9
+PS - Palestine -> SI - Slovenia	9
+PT - Portugal -> AO - Angola	9
+PT - Portugal -> VN - Viet Nam	9
+RO - Romania -> JP - Japan	9
+RW - Rwanda -> BE - Belgium	9
+SE - Sweden -> GH - Ghana	9
+SI - Slovenia -> LU - Luxembourg	9
+SK - Slovakia -> CH - Switzerland	9
+TD - Chad -> FR - France	9
+TG - Togo -> DE - Germany	9
+TH - Thailand -> PL - Poland	9
+TR - Turkey -> ID - Indonesia	9
+UK - United Kingdom -> CA - Canada	9
+US - United States -> AT - Austria	9
+US - United States -> EL - Greece	9
+UY - Uruguay -> UK - United Kingdom	9
+VN - Viet Nam -> BG - Bulgaria	9
+VN - Viet Nam -> CZ - Czechia	9
+XK - Kosovo -> AL - Albania	9
+XK - Kosovo -> MT - Malta	9
+ZA - South Africa -> TR - Turkey	9
+ZM - Zambia -> CZ - Czechia	9
+ZW - Zimbabwe -> SE - Sweden	9
+AT - Austria -> AU - Australia	8
+AT - Austria -> CL - Chile	8
+AT - Austria -> GH - Ghana	8
+AT - Austria -> ID - Indonesia	8
+AT - Austria -> NA - Namibia	8
+AU - Australia -> IT - Italy	8
+AZ - Azerbaijan -> CZ - Czechia	8
+BD - Bangladesh -> IE - Ireland	8
+BE - Belgium -> CD - Democratic Republic of the Congo	8
+BE - Belgium -> RU - Russia	8
+BO - Bolivia -> IT - Italy	8
+BR - Brazil -> CZ - Czechia	8
+BR - Brazil -> LV - Latvia	8
+BR - Brazil -> SE - Sweden	8
+BY - Belarus -> NL - Netherlands	8
+CL - Chile -> PL - Poland	8
+CL - Chile -> SE - Sweden	8
+CN - China (People's Republic of) -> BG - Bulgaria	8
+CN - China (People's Republic of) -> EL - Greece	8
+CO - Colombia -> DE - Germany	8
+CO - Colombia -> DK - Denmark	8
+CO - Colombia -> TR - Turkey	8
+CU - Cuba -> DE - Germany	8
+CU - Cuba -> PT - Portugal	8
+CY - Cyprus -> TN - Tunisia	8
+CZ - Czechia -> IR - Iran (Islamic Republic of)	8
+CZ - Czechia -> SY - Syrian Arab Republic	8
+DE - Germany -> SN - Senegal	8
+DK - Denmark -> NA - Namibia	8
+DO - Dominican Republic -> LT - Lithuania	8
+DZ - Algeria -> RS - Serbia	8
+EC - Ecuador -> DE - Germany	8
+EC - Ecuador -> UK - United Kingdom	8
+EG - Egypt -> NO - Norway	8
+ES - Spain -> AD - Andorra	8
+ES - Spain -> KR - Korea (Republic of)	8
+ES - Spain -> KZ - Kazakhstan	8
+ES - Spain -> NA - Namibia	8
+ES - Spain -> TG - Togo	8
+FI - Finland -> BR - Brazil	8
+FI - Finland -> GH - Ghana	8
+FI - Finland -> MW - Malawi	8
+FI - Finland -> TH - Thailand	8
+FR - France -> KE - Kenya	8
+FR - France -> PE - Peru	8
+IE - Ireland -> AU - Australia	8
+IE - Ireland -> DZ - Algeria	8
+IE - Ireland -> VN - Viet Nam	8
+IN - India -> AT - Austria	8
+IN - India -> LV - Latvia	8
+IR - Iran (Islamic Republic of) -> FR - France	8
+IT - Italy -> EG - Egypt	8
+IT - Italy -> MD - Republic of Moldova	8
+IT - Italy -> MX - Mexico	8
+IT - Italy -> NP - Nepal	8
+JM - Jamaica -> UK - United Kingdom	8
+JO - Jordan -> CY - Cyprus	8
+JO - Jordan -> EG - Egypt	8
+JO - Jordan -> FR - France	8
+KR - Korea (Republic of) -> PL - Poland	8
+KR - Korea (Republic of) -> PT - Portugal	8
+KR - Korea (Republic of) -> TR - Turkey	8
+LB - Lebanon -> IE - Ireland	8
+LI - Liechtenstein -> FR - France	8
+LT - Lithuania -> IN - India	8
+LU - Luxembourg -> ME - Montenegro	8
+LV - Latvia -> AZ - Azerbaijan	8
+LV - Latvia -> IN - India	8
+LV - Latvia -> MD - Moldova (Republic of)	8
+LY - Libya -> ES - Spain	8
+MA - Morocco -> CZ - Czechia	8
+MA - Morocco -> GE - Georgia	8
+MD - Republic of Moldova -> CY - Cyprus	8
+ME - Montenegro -> NL - Netherlands	8
+MG - Madagascar -> BE - Belgium	8
+MN - Mongolia -> HU - Hungary	8
+MT - Malta -> MK - The Republic of North Macedonia	8
+MT - Malta -> TR - Turkey	8
+MU - Mauritius -> RO - Romania	8
+MZ - Mozambique -> AT - Austria	8
+NA - Namibia -> CZ - Czechia	8
+NG - Nigeria -> SE - Sweden	8
+NL - Netherlands -> VN - Viet Nam	8
+PE - Peru -> AT - Austria	8
+PL - Poland -> BY - Belarus	8
+PL - Poland -> CM - Cameroon	8
+PL - Poland -> CW - Curaçao	8
+PL - Poland -> MU - Mauritius	8
+PL - Poland -> RU - Russian Federation	8
+PL - Poland -> UA - Ukraine	8
+PT - Portugal -> AR - Argentina	8
+PT - Portugal -> KR - Korea (Republic of)	8
+PT - Portugal -> RU - Russian Federation	8
+PT - Portugal -> SN - Senegal	8
+PY - Paraguay -> ES - Spain	8
+RO - Romania -> MY - Malaysia	8
+RO - Romania -> TH - Thailand	8
+RO - Romania -> VN - Viet Nam	8
+RU - Russia -> AM - Armenia	8
+SE - Sweden -> IN - India	8
+SE - Sweden -> UY - Uruguay	8
+SI - Slovenia -> AL - Albania	8
+SI - Slovenia -> PS - Palestine	8
+SK - Slovakia -> LI - Liechtenstein	8
+SK - Slovakia -> MK - The Republic of North Macedonia	8
+SK - Slovakia -> MX - Mexico	8
+SX - Sint Maarten -> NL - Netherlands	8
+SY - Syrian Arab Republic -> EL - Greece	8
+TN - Tunisia -> AT - Austria	8
+TR - Turkey -> KG - Kyrgyzstan	8
+TR - Turkey -> KH - Cambodia	8
+TR - Türkiye -> XK - Kosovo	8
+TT - Trinidad and Tobago -> UK - United Kingdom	8
+TW - Taiwan -> CZ - Czechia	8
+TW - Taiwan -> PL - Poland	8
+TZ - Tanzania (United Republic of) -> UK - United Kingdom	8
+UA - Ukraine -> RS - Serbia	8
+UG - Uganda -> IT - Italy	8
+UK - United Kingdom -> JM - Jamaica	8
+UK - United Kingdom -> MX - Mexico	8
+UK - United Kingdom -> VN - Viet Nam	8
+US - United States -> BE - Belgium	8
+US - United States -> LT - Lithuania	8
+US - United States -> PT - Portugal	8
+UY - Uruguay -> IT - Italy	8
+UY - Uruguay -> SE - Sweden	8
+XK - Kosovo -> IT - Italy	8
+XK - Kosovo * UN resolution -> BG - Bulgaria	8
+ZA - South Africa -> AT - Austria	8
+ZA - South Africa -> HU - Hungary	8
+ZM - Zambia -> ES - Spain	8
+AT - Austria -> EG - Egypt	7
+AT - Austria -> MK - North Macedonia	7
+AU - Australia -> DK - Denmark	7
+AW - Aruba -> HR - Croatia	7
+AZ - Azerbaijan -> BY - Belarus	7
+AZ - Azerbaijan -> MA - Morocco	7
+AZ - Azerbaijan -> SE - Sweden	7
+AZ - Azerbaijan -> SI - Slovenia	7
+BA - Bosnia and Herzegovina -> GE - Georgia	7
+BA - Bosnia and Herzegovina -> IL - Israel	7
+BA - Bosnia and Herzegovina -> NO - Norway	7
+BE - Belgium -> CI - Cote d'Ivoire	7
+BE - Belgium -> JO - Jordan	7
+BE - Belgium -> TG - Togo	7
+BE - Belgium -> TW - Taiwan	7
+BE - Belgium -> US - United States	7
+BJ - Benin -> IT - Italy	7
+BT - Bhutan -> IT - Italy	7
+CA - Canada -> BE - Belgium	7
+CA - Canada -> BG - Bulgaria	7
+CA - Canada -> UK - United Kingdom	7
+CL - Chile -> FR - France	7
+CO - Colombia -> CZ - Czechia	7
+CO - Colombia -> PL - Poland	7
+CU - Cuba -> SE - Sweden	7
+CZ - Czechia -> AZ - Azerbaijan	7
+CZ - Czechia -> CL - Chile	7
+CZ - Czechia -> ET - Ethiopia	7
+CZ - Czechia -> KZ - Kazakhstan	7
+CZ - Czechia -> LI - Liechtenstein	7
+CZ - Czechia -> PE - Peru	7
+DE - Germany -> EC - Ecuador	7
+DE - Germany -> PE - Peru	7
+DE - Germany -> RW - Rwanda	7
+DE - Germany -> SG - Singapore	7
+DE - Germany -> TW - Taiwan	7
+DK - Denmark -> MK - The Republic of North Macedonia	7
+DO - Dominican Republic -> DK - Denmark	7
+EE - Estonia -> BY - Belarus	7
+EE - Estonia -> TH - Thailand	7
+EL - Greece -> DO - Dominican Republic	7
+EL - Greece -> DZ - Algeria	7
+EL - Greece -> UG - Uganda	7
+ES - Spain -> DZ - Algeria	7
+ES - Spain -> PS - Palestine	7
+ET - Ethiopia -> PL - Poland	7
+FI - Finland -> KE - Kenya	7
+FI - Finland -> ZM - Zambia	7
+FR - France -> BY - Belarus	7
+FR - France -> CD - Democratic Republic of the Congo	7
+FR - France -> IN - India	7
+FR - France -> VN - Viet Nam	7
+GH - Ghana -> BE - Belgium	7
+GH - Ghana -> PL - Poland	7
+GT - Guatemala -> IT - Italy	7
+HR - Croatia -> LK - Sri Lanka	7
+HU - Hungary -> AR - Argentina	7
+HU - Hungary -> CO - Colombia	7
+HU - Hungary -> EC - Ecuador	7
+HU - Hungary -> MK - North Macedonia	7
+HU - Hungary -> MX - Mexico	7
+HU - Hungary -> ZA - South Africa	7
+ID - Indonesia -> AT - Austria	7
+ID - Indonesia -> RO - Romania	7
+ID - Indonesia -> UK - United Kingdom	7
+IL - Israel -> SE - Sweden	7
+IN - India -> EL - Greece	7
+IS - Iceland -> GW - Guinea-Bissau	7
+IT - Italy -> KZ - Kazakhstan	7
+IT - Italy -> UY - Uruguay	7
+KE - Kenya -> HU - Hungary	7
+KE - Kenya -> LT - Lithuania	7
+KE - Kenya -> NO - Norway	7
+KH - Cambodia -> RO - Romania	7
+LA - Lao (People's Democratic Republic) -> DE - Germany	7
+LB - Lebanon -> LT - Lithuania	7
+LI - Liechtenstein -> LU - Luxembourg	7
+LT - Lithuania -> MD - Republic of Moldova	7
+LT - Lithuania -> MX - Mexico	7
+LU - Luxembourg -> IE - Ireland	7
+LU - Luxembourg -> TR - Turkey	7
+MA - Morocco -> RS - Serbia	7
+MG - Madagascar -> ES - Spain	7
+ML - Mali -> FR - France	7
+MN - Mongolia -> PL - Poland	7
+MT - Malta -> CH - Switzerland	7
+MX - Mexico -> NL - Netherlands	7
+MY - Malaysia -> LT - Lithuania	7
+MZ - Mozambique -> PL - Poland	7
+NI - Nicaragua -> ES - Spain	7
+NL - Netherlands -> IN - India	7
+NO - Norway -> MG - Madagascar	7
+NP - Nepal -> FI - Finland	7
+PH - Philippines -> PT - Portugal	7
+PL - Poland -> CL - Chile	7
+PL - Poland -> CO - Colombia	7
+PL - Poland -> TN - Tunisia	7
+PS - Palestine -> IE - Ireland	7
+PT - Portugal -> MD - Moldova (Republic of)	7
+PT - Portugal -> PE - Peru	7
+PT - Portugal -> UZ - Uzbekistan	7
+RO - Romania -> ET - Ethiopia	7
+RO - Romania -> KN - St Kitts and Nevis	7
+RO - Romania -> UG - Uganda	7
+RO - Romania -> UZ - Uzbekistan	7
+RS - Serbia -> GE - Georgia	7
+RU - Russia -> AZ - Azerbaijan	7
+RU - Russia -> BY - Belarus	7
+RU - Russian Federation -> CY - Cyprus	7
+RU - Russian Federation -> EE - Estonia	7
+RU - Russian Federation -> SI - Slovenia	7
+SD - Sudan -> TR - Turkey	7
+SE - Sweden -> EG - Egypt	7
+SE - Sweden -> JP - Japan	7
+SI - Slovenia -> AM - Armenia	7
+SI - Slovenia -> EG - Egypt	7
+SI - Slovenia -> IL - Israel	7
+SK - Slovakia -> VN - Viet Nam	7
+SK - Slovakia -> XK - Kosovo * UN resolution	7
+SY - Syrian Arab Republic -> DE - Germany	7
+TK - Tokelau -> ES - Spain	7
+TR - Turkey -> KZ - Kazakhstan	7
+TW - Taiwan -> DE - Germany	7
+TZ - Tanzania (United Republic of) -> BE - Belgium	7
+UA - Ukraine -> MK - The Republic of North Macedonia	7
+UG - Uganda -> AT - Austria	7
+UG - Uganda -> BE - Belgium	7
+UK - United Kingdom -> BR - Brazil	7
+UK - United Kingdom -> CO - Colombia	7
+US - United States -> LV - Latvia	7
+US - United States -> UK - United Kingdom	7
+UZ - Uzbekistan -> LT - Lithuania	7
+VN - Viet Nam -> PT - Portugal	7
+XK - Kosovo * UN resolution -> FI - Finland	7
+ZA - South Africa -> NO - Norway	7
+AL - Albania -> GE - Georgia	6
+AL - Albania -> LU - Luxembourg	6
+AT - Austria -> CR - Costa Rica	6
+AT - Austria -> KR - South Korea	6
+AT - Austria -> TW - Taiwan	6
+AU - Australia -> ES - Spain	6
+AU - Australia -> NL - Netherlands	6
+AZ - Azerbaijan -> MT - Malta	6
+BA - Bosnia and Herzegovina -> FI - Finland	6
+BA - Bosnia and Herzegovina -> MA - Morocco	6
+BA - Bosnia and Herzegovina -> MK - The Republic of North Macedonia	6
+BE - Belgium -> AR - Argentina	6
+BE - Belgium -> CD - Congo (Democratic Republic of)	6
+BE - Belgium -> SR - Suriname	6
+BG - Bulgaria -> CA - Canada	6
+BG - Bulgaria -> EG - Egypt	6
+BG - Bulgaria -> RU - Russian Federation	6
+BG - Bulgaria -> ZA - South Africa	6
+BO - Bolivia -> DE - Germany	6
+BR - Brazil -> EL - Greece	6
+BR - Brazil -> LT - Lithuania	6
+BT - Bhutan -> HU - Hungary	6
+BT - Bhutan -> LT - Lithuania	6
+BT - Bhutan -> SK - Slovakia	6
+BY - Belarus -> AZ - Azerbaijan	6
+BY - Belarus -> BY - Belarus	6
+BY - Belarus -> CY - Cyprus	6
+BY - Belarus -> TR - Turkey	6
+CA - Canada -> HR - Croatia	6
+CI - Cote d'Ivoire -> IT - Italy	6
+CL - Chile -> BE - Belgium	6
+CL - Chile -> HR - Croatia	6
+CM - Cameroon -> PT - Portugal	6
+CN - China (People's Republic of) -> IT - Italy	6
+CW - Curaçao -> BG - Bulgaria	6
+CZ - Czechia -> CO - Colombia	6
+DE - Germany -> BR - Brazil	6
+DE - Germany -> BT - Bhutan	6
+DE - Germany -> CI - Cote d'Ivoire	6
+DE - Germany -> KG - Kyrgyzstan	6
+DE - Germany -> MD - Moldova (Republic of)	6
+DE - Germany -> MM - Myanmar	6
+DE - Germany -> NP - Nepal	6
+DK - Denmark -> ID - Indonesia	6
+DK - Denmark -> KR - South Korea	6
+DK - Denmark -> US - United States	6
+DO - Dominican Republic -> BG - Bulgaria	6
+DO - Dominican Republic -> CZ - Czechia	6
+DO - Dominican Republic -> EL - Greece	6
+DO - Dominican Republic -> PL - Poland	6
+DZ - Algeria -> MA - Morocco	6
+EE - Estonia -> LI - Liechtenstein	6
+EE - Estonia -> ME - Montenegro	6
+EE - Estonia -> MK - North Macedonia	6
+EE - Estonia -> XK - Kosovo	6
+EL - Greece -> CH - Switzerland	6
+EL - Greece -> JP - Japan	6
+EL - Greece -> MD - Moldova (Republic of)	6
+EL - Greece -> NP - Nepal	6
+EL - Greece -> PS - Palestine	6
+EL - Greece -> US - United States	6
+EL - Greece -> US - United States of America	6
+ES - Spain -> MN - Mongolia	6
+ES - Spain -> PA - Panama	6
+ES - Spain -> TJ - Tajikistan	6
+ES - Spain -> XK - Kosovo * UN resolution	6
+ET - Ethiopia -> NO - Norway	6
+FR - France -> AD - Andorra	6
+FR - France -> AW - Aruba	6
+FR - France -> DO - Dominican Republic	6
+FR - France -> KG - Kyrgyzstan	6
+FR - France -> SR - Suriname	6
+FR - France -> UY - Uruguay	6
+GE - Georgia -> LB - Lebanon	6
+GE - Georgia -> MK - North Macedonia	6
+GE - Georgia -> RS - Serbia	6
+GM - Gambia -> ES - Spain	6
+HR - Croatia -> AL - Albania	6
+HR - Croatia -> AW - Aruba	6
+HR - Croatia -> EG - Egypt	6
+HR - Croatia -> ID - Indonesia	6
+HR - Croatia -> US - United States of America	6
+HU - Hungary -> MD - Republic of Moldova	6
+HU - Hungary -> MY - Malaysia	6
+ID - Indonesia -> HU - Hungary	6
+IE - Ireland -> BR - Brazil	6
+IE - Ireland -> KZ - Kazakhstan	6
+IE - Ireland -> US - United States	6
+IL - Israel -> MA - Morocco	6
+IN - India -> DK - Denmark	6
+IN - India -> NL - Netherlands	6
+IN - India -> PT - Portugal	6
+IQ - Iraq -> ES - Spain	6
+IS - Iceland -> HR - Croatia	6
+IT - Italy -> RW - Rwanda	6
+JO - Jordan -> IS - Iceland	6
+JO - Jordan -> MA - Morocco	6
+JO - Jordan -> SE - Sweden	6
+JO - Jordan -> TN - Tunisia	6
+KG - Kyrgyzstan -> HU - Hungary	6
+KH - Cambodia -> PT - Portugal	6
+KR - Korea (Republic of) -> BG - Bulgaria	6
+KR - Korea (Republic of) -> HU - Hungary	6
+LB - Lebanon -> AM - Armenia	6
+LB - Lebanon -> HR - Croatia	6
+LS - Lesotho -> LV - Latvia	6
+LT - Lithuania -> CA - Canada	6
+LT - Lithuania -> MY - Malaysia	6
+LT - Lithuania -> PE - Peru	6
+LU - Luxembourg -> CH - Switzerland	6
+LU - Luxembourg -> CZ - Czechia	6
+LV - Latvia -> KR - Korea (Republic of)	6
+LV - Latvia -> KR - South Korea	6
+LV - Latvia -> PS - Palestine	6
+LY - Libya -> PT - Portugal	6
+MA - Morocco -> SE - Sweden	6
+MA - Morocco -> UK - United Kingdom	6
+MD - Moldova (Republic of) -> HR - Croatia	6
+MD - Republic of Moldova -> FR - France	6
+MD - Republic of Moldova -> MT - Malta	6
+ME - Montenegro -> EE - Estonia	6
+ME - Montenegro -> IS - Iceland	6
+ME - Montenegro -> LT - Lithuania	6
+MK - North Macedonia -> AL - Albania	6
+MK - North Macedonia -> BA - Bosnia and Herzegovina	6
+MK - North Macedonia -> FI - Finland	6
+MX - Mexico -> SK - Slovakia	6
+MY - Malaysia -> NL - Netherlands	6
+NA - Namibia -> PL - Poland	6
+NG - Nigeria -> EL - Greece	6
+NL - Netherlands -> AR - Argentina	6
+NL - Netherlands -> BD - Bangladesh	6
+NL - Netherlands -> JP - Japan	6
+NL - Netherlands -> PA - Panama	6
+NL - Netherlands -> PE - Peru	6
+PA - Panama -> ES - Spain	6
+PE - Peru -> PL - Poland	6
+PH - Philippines -> HR - Croatia	6
+PK - Pakistan -> ES - Spain	6
+PL - Poland -> AU - Australia	6
+PL - Poland -> HN - Honduras	6
+PL - Poland -> KG - Kyrgyzstan	6
+PL - Poland -> PS - Palestine	6
+PL - Poland -> XK - Kosovo	6
+PS - Palestine -> DK - Denmark	6
+PS - Palestine -> NO - Norway	6
+PT - Portugal -> CL - Chile	6
+PT - Portugal -> CO - Colombia	6
+PT - Portugal -> ID - Indonesia	6
+PT - Portugal -> KH - Cambodia	6
+PT - Portugal -> KZ - Kazakhstan	6
+RO - Romania -> AR - Argentina	6
+RO - Romania -> BR - Brazil	6
+RO - Romania -> CA - Canada	6
+RO - Romania -> CI - Cote d'Ivoire	6
+RS - Serbia -> RU - Russian Federation	6
+RS - Serbia -> XK - Kosovo	6
+RU - Russian Federation -> AM - Armenia	6
+SE - Sweden -> IL - Israel	6
+SE - Sweden -> US - United States of America	6
+SI - Slovenia -> MA - Morocco	6
+SI - Slovenia -> TH - Thailand	6
+SK - Slovakia -> BT - Bhutan	6
+SK - Slovakia -> DZ - Algeria	6
+SR - Suriname -> BE - Belgium	6
+TH - Thailand -> SI - Slovenia	6
+TN - Tunisia -> LV - Latvia	6
+TN - Tunisia -> NO - Norway	6
+TR - Turkey -> AR - Argentina	6
+TR - Turkey -> CA - Canada	6
+TR - Turkey -> CL - Chile	6
+TR - Turkey -> MU - Mauritius	6
+TR - Turkey -> UZ - Uzbekistan	6
+TZ - Tanzania (United Republic of) -> DK - Denmark	6
+TZ - Tanzania (United Republic of) -> IT - Italy	6
+UG - Uganda -> RO - Romania	6
+US - United States -> IE - Ireland	6
+US - United States -> TR - Turkey	6
+UY - Uruguay -> FI - Finland	6
+UZ - Uzbekistan -> EL - Greece	6
+UZ - Uzbekistan -> PT - Portugal	6
+XK - Kosovo -> PT - Portugal	6
+XK - Kosovo * UN resolution -> EE - Estonia	6
+ZA - South Africa -> HR - Croatia	6
+ZM - Zambia -> BE - Belgium	6
+AL - Albania -> AM - Armenia	5
+AL - Albania -> JO - Jordan	5
+AR - Argentina -> HU - Hungary	5
+AR - Argentina -> NL - Netherlands	5
+AR - Argentina -> PL - Poland	5
+AT - Austria -> AR - Argentina	5
+AT - Austria -> CO - Colombia	5
+AT - Austria -> NZ - New Zealand	5
+AU - Australia -> PL - Poland	5
+AZ - Azerbaijan -> LB - Lebanon	5
+AZ - Azerbaijan -> MK - The Republic of North Macedonia	5
+AZ - Azerbaijan -> NL - Netherlands	5
+AZ - Azerbaijan -> NO - Norway	5
+AZ - Azerbaijan -> TN - Tunisia	5
+BD - Bangladesh -> IT - Italy	5
+BD - Bangladesh -> LT - Lithuania	5
+BE - Belgium -> EG - Egypt	5
+BE - Belgium -> GA - Gabon	5
+BE - Belgium -> LK - Sri Lanka	5
+BE - Belgium -> XK - Kosovo * UN resolution	5
+BG - Bulgaria -> DO - Dominican Republic	5
+BI - Burundi -> ES - Spain	5
+BJ - Benin -> FI - Finland	5
+BR - Brazil -> DK - Denmark	5
+BT - Bhutan -> AT - Austria	5
+BY - Belarus -> LV - Latvia	5
+CA - Canada -> AT - Austria	5
+CI - Cote d'Ivoire -> RO - Romania	5
+CL - Chile -> AT - Austria	5
+CL - Chile -> CZ - Czechia	5
+CL - Chile -> NL - Netherlands	5
+CN - China (People's Republic of) -> BE - Belgium	5
+CN - China (People's Republic of) -> SE - Sweden	5
+CO - Colombia -> HR - Croatia	5
+CO - Colombia -> UK - United Kingdom	5
+CR - Costa Rica -> FI - Finland	5
+CR - Costa Rica -> SE - Sweden	5
+CU - Cuba -> BE - Belgium	5
+CU - Cuba -> HR - Croatia	5
+CU - Cuba -> NL - Netherlands	5
+CZ - Czechia -> CV - Cape Verde	5
+CZ - Czechia -> CW - Curaçao	5
+CZ - Czechia -> DO - Dominican Republic	5
+CZ - Czechia -> LB - Lebanon	5
+CZ - Czechia -> NP - Nepal	5
+CZ - Czechia -> RU - Russian Federation	5
+CZ - Czechia -> TW - Taiwan	5
+CZ - Czechia -> TZ - Tanzania (United Republic of)	5
+CZ - Czechia -> XK - Kosovo * UN resolution	5
+DE - Germany -> AW - Aruba	5
+DE - Germany -> NG - Nigeria	5
+DE - Germany -> UG - Uganda	5
+DK - Denmark -> BA - Bosnia and Herzegovina	5
+DK - Denmark -> TZ - Tanzania (United Republic of)	5
+DK - Denmark -> VN - Vietnam	5
+DO - Dominican Republic -> AT - Austria	5
+DZ - Algeria -> TR - Türkiye	5
+EC - Ecuador -> HU - Hungary	5
+EE - Estonia -> BR - Brazil	5
+EE - Estonia -> FJ - Fiji	5
+EE - Estonia -> JP - Japan	5
+EE - Estonia -> US - United States	5
+EE - Estonia -> XK - Kosovo * UN resolution	5
+EG - Egypt -> DK - Denmark	5
+EG - Egypt -> GE - Georgia	5
+EG - Egypt -> LB - Lebanon	5
+EL - Greece -> AU - Australia	5
+EL - Greece -> CA - Canada	5
+EL - Greece -> IN - India	5
+EL - Greece -> RU - Russian Federation	5
+ES - Spain -> BJ - Benin	5
+ES - Spain -> LI - Liechtenstein	5
+ES - Spain -> MZ - Mozambique	5
+ES - Spain -> PY - Paraguay	5
+ES - Spain -> SV - El Salvador	5
+ES - Spain -> TZ - Tanzania	5
+ES - Spain -> UG - Uganda	5
+ET - Ethiopia -> AT - Austria	5
+FI - Finland -> MZ - Mozambique	5
+FI - Finland -> PS - Palestine	5
+FR - France -> GH - Ghana	5
+FR - France -> GN - Guinea	5
+FR - France -> GT - Guatemala	5
+FR - France -> XK - Kosovo * UN resolution	5
+HR - Croatia -> ZA - South Africa	5
+HU - Hungary -> BT - Bhutan	5
+HU - Hungary -> ID - Indonesia	5
+HU - Hungary -> KZ - Kazakhstan	5
+HU - Hungary -> SG - Singapore	5
+HU - Hungary -> SX - Sint Maarten	5
+HU - Hungary -> VN - Viet Nam	5
+ID - Indonesia -> PT - Portugal	5
+IE - Ireland -> BD - Bangladesh	5
+IL - Israel -> EE - Estonia	5
+IL - Israel -> PT - Portugal	5
+IS - Iceland -> LU - Luxembourg	5
+IS - Iceland -> LV - Latvia	5
+IT - Italy -> DZ - Algeria	5
+IT - Italy -> EC - Ecuador	5
+IT - Italy -> RU - Russian Federation	5
+IT - Italy -> TG - Togo	5
+IT - Italy -> XK - Kosovo * UN resolution	5
+JM - Jamaica -> ES - Spain	5
+JP - Japan -> TR - Turkey	5
+JP - Japan -> UK - United Kingdom	5
+KG - Kyrgyzstan -> AT - Austria	5
+KZ - Kazakhstan -> BG - Bulgaria	5
+KZ - Kazakhstan -> FI - Finland	5
+LB - Lebanon -> EG - Egypt	5
+LB - Lebanon -> LV - Latvia	5
+LB - Lebanon -> MT - Malta	5
+LB - Lebanon -> UK - United Kingdom	5
+LI - Liechtenstein -> MT - Malta	5
+LI - Liechtenstein -> NL - Netherlands	5
+LK - Sri Lanka -> FR - France	5
+LR - Liberia -> ES - Spain	5
+LT - Lithuania -> BD - Bangladesh	5
+LT - Lithuania -> LB - Lebanon	5
+LT - Lithuania -> ME - Montenegro	5
+LT - Lithuania -> SG - Singapore	5
+LT - Lithuania -> TW - Taiwan	5
+LT - Lithuania -> VN - Viet Nam	5
+LU - Luxembourg -> GE - Georgia	5
+LU - Luxembourg -> SI - Slovenia	5
+LV - Latvia -> JM - Jamaica	5
+LV - Latvia -> LB - Lebanon	5
+LV - Latvia -> US - United States of America	5
+MA - Morocco -> BA - Bosnia and Herzegovina	5
+MD - Moldova (Republic of) -> SE - Sweden	5
+MD - Moldova (Republic of) -> SI - Slovenia	5
+MD - Moldova (Republic of) -> UK - United Kingdom	5
+ME - Montenegro -> BG - Bulgaria	5
+ME - Montenegro -> TR - Turkey	5
+MK - North Macedonia -> AM - Armenia	5
+MK - North Macedonia -> AZ - Azerbaijan	5
+MM - Myanmar -> ES - Spain	5
+MN - Mongolia -> FI - Finland	5
+MN - Mongolia -> RO - Romania	5
+MN - Mongolia -> SK - Slovakia	5
+MT - Malta -> IL - Israel	5
+MW - Malawi -> FI - Finland	5
+MW - Malawi -> UK - United Kingdom	5
+MX - Mexico -> BE - Belgium	5
+MX - Mexico -> HU - Hungary	5
+MX - Mexico -> LT - Lithuania	5
+MX - Mexico -> UK - United Kingdom	5
+MY - Malaysia -> EL - Greece	5
+NA - Namibia -> AT - Austria	5
+NI - Nicaragua -> RO - Romania	5
+NL - Netherlands -> KR - South Korea	5
+NL - Netherlands -> LC - Saint Lucia	5
+NL - Netherlands -> LI - Liechtenstein	5
+NL - Netherlands -> TH - Thailand	5
+NL - Netherlands -> XK - Kosovo * UN resolution	5
+NO - Norway -> JP - Japan	5
+NO - Norway -> KE - Kenya	5
+NO - Norway -> MK - North Macedonia	5
+NO - Norway -> SK - Slovakia	5
+NO - Norway -> XK - Kosovo * UN resolution	5
+NP - Nepal -> NO - Norway	5
+PE - Peru -> RO - Romania	5
+PH - Philippines -> BE - Belgium	5
+PH - Philippines -> DK - Denmark	5
+PL - Poland -> MD - Republic of Moldova	5
+PL - Poland -> PE - Peru	5
+PS - Palestine -> BG - Bulgaria	5
+PS - Palestine -> RS - Serbia	5
+PT - Portugal -> MD - Republic of Moldova	5
+PT - Portugal -> MX - Mexico	5
+PT - Portugal -> UG - Uganda	5
+PY - Paraguay -> PT - Portugal	5
+RO - Romania -> EC - Ecuador	5
+RO - Romania -> LK - Sri Lanka	5
+RO - Romania -> SN - Senegal	5
+RO - Romania -> UA - Ukraine	5
+RU - Russian Federation -> DK - Denmark	5
+RU - Russian Federation -> GE - Georgia	5
+RU - Russian Federation -> MA - Morocco	5
+RU - Russian Federation -> NO - Norway	5
+SE - Sweden -> AU - Australia	5
+SE - Sweden -> KZ - Kazakhstan	5
+SI - Slovenia -> BR - Brazil	5
+SK - Slovakia -> CU - Cuba	5
+SK - Slovakia -> NA - Namibia	5
+ST - Sao Tome and Principe -> PT - Portugal	5
+SV - El Salvador -> LT - Lithuania	5
+SY - Syrian Arab Republic -> RO - Romania	5
+SY - Syrian Arab Republic -> SK - Slovakia	5
+TD - Chad -> DE - Germany	5
+TG - Togo -> FR - France	5
+TH - Thailand -> LV - Latvia	5
+TH - Thailand -> TR - Turkey	5
+TJ - Tajikistan -> FI - Finland	5
+TN - Tunisia -> CZ - Czechia	5
+TR - Turkey -> BD - Bangladesh	5
+TR - Turkey -> BY - Belarus	5
+TR - Turkey -> IR - Iran (Islamic Republic of)	5
+TR - Turkey -> PK - Pakistan	5
+TR - Turkey -> SV - El Salvador	5
+TR - Türkiye -> AL - Albania	5
+TR - Türkiye -> AM - Armenia	5
+TR - Türkiye -> EG - Egypt	5
+TW - Taiwan -> RO - Romania	5
+TZ - Tanzania (United Republic of) -> IE - Ireland	5
+UA - Ukraine -> MK - North Macedonia	5
+UA - Ukraine -> SX - Sint Maarten	5
+UA - Ukraine -> TN - Tunisia	5
+UG - Uganda -> FI - Finland	5
+UK - United Kingdom -> CU - Cuba	5
+UK - United Kingdom -> NG - Nigeria	5
+UK - United Kingdom -> US - United States	5
+VN - Viet Nam -> IE - Ireland	5
+VN - Viet Nam -> LT - Lithuania	5
+XK - Kosovo -> SI - Slovenia	5
+ZA - South Africa -> BG - Bulgaria	5
+AM - Armenia -> IS - Iceland	4
+AM - Armenia -> MA - Morocco	4
+AO - Angola -> ES - Spain	4
+AR - Argentina -> CZ - Czechia	4
+AR - Argentina -> EL - Greece	4
+AR - Argentina -> LT - Lithuania	4
+AR - Argentina -> RO - Romania	4
+AR - Argentina -> SI - Slovenia	4
+AT - Austria -> AL - Albania	4
+AT - Austria -> DO - Dominican Republic	4
+AT - Austria -> DZ - Algeria	4
+AT - Austria -> IN - India	4
+AT - Austria -> LI - Liechtenstein	4
+AT - Austria -> UG - Uganda	4
+AZ - Azerbaijan -> HR - Croatia	4
+AZ - Azerbaijan -> MD - Republic of Moldova	4
+BA - Bosnia and Herzegovina -> AL - Albania	4
+BD - Bangladesh -> RO - Romania	4
+BE - Belgium -> BO - Bolivia	4
+BE - Belgium -> CG - Congo	4
+BE - Belgium -> CM - Cameroon	4
+BE - Belgium -> CN - China	4
+BE - Belgium -> CR - Costa Rica	4
+BE - Belgium -> GN - Guinea	4
+BE - Belgium -> HK - Hong Kong	4
+BE - Belgium -> RU - Russian Federation	4
+BE - Belgium -> VN - Viet Nam	4
+BG - Bulgaria -> CL - Chile	4
+BG - Bulgaria -> MD - Moldova (Republic of)	4
+BG - Bulgaria -> MD - Republic of Moldova	4
+BG - Bulgaria -> TN - Tunisia	4
+BG - Bulgaria -> UA - Ukraine	4
+BJ - Benin -> BE - Belgium	4
+BW - Botswana -> ES - Spain	4
+BY - Belarus -> AT - Austria	4
+BY - Belarus -> RO - Romania	4
+BY - Belarus -> RS - Serbia	4
+BY - Belarus -> TN - Tunisia	4
+CA - Canada -> DK - Denmark	4
+CA - Canada -> EL - Greece	4
+CA - Canada -> MT - Malta	4
+CA - Canada -> NO - Norway	4
+CA - Canada -> TR - Turkey	4
+CN - China (People's Republic of) -> NO - Norway	4
+CN - China (People's Republic of) -> UK - United Kingdom	4
+CO - Colombia -> AT - Austria	4
+CO - Colombia -> PT - Portugal	4
+CR - Costa Rica -> PL - Poland	4
+CU - Cuba -> EL - Greece	4
+CU - Cuba -> FR - France	4
+CU - Cuba -> HU - Hungary	4
+CU - Cuba -> NO - Norway	4
+CU - Cuba -> TR - Turkey	4
+CY - Cyprus -> TR - Turkey	4
+CY - Cyprus -> US - United States	4
+CZ - Czechia -> KH - Cambodia	4
+CZ - Czechia -> KR - South Korea	4
+CZ - Czechia -> NA - Namibia	4
+CZ - Czechia -> SN - Senegal	4
+DE - Germany -> CU - Cuba	4
+DE - Germany -> DZ - Algeria	4
+DE - Germany -> ET - Ethiopia	4
+DE - Germany -> GT - Guatemala	4
+DE - Germany -> IR - Iran (Islamic Republic of)	4
+DE - Germany -> KR - Korea (Republic of)	4
+DE - Germany -> MZ - Mozambique	4
+DK - Denmark -> AM - Armenia	4
+DK - Denmark -> AZ - Azerbaijan	4
+DK - Denmark -> MU - Mauritius	4
+DO - Dominican Republic -> FR - France	4
+DO - Dominican Republic -> HR - Croatia	4
+DO - Dominican Republic -> IT - Italy	4
+DO - Dominican Republic -> RO - Romania	4
+DZ - Algeria -> UK - United Kingdom	4
+EC - Ecuador -> IT - Italy	4
+EC - Ecuador -> PL - Poland	4
+EC - Ecuador -> RO - Romania	4
+EE - Estonia -> IN - India	4
+EE - Estonia -> KR - South Korea	4
+EE - Estonia -> MZ - Mozambique	4
+EE - Estonia -> SX - Sint Maarten	4
+EE - Estonia -> TN - Tunisia	4
+EG - Egypt -> AT - Austria	4
+EG - Egypt -> CZ - Czechia	4
+EG - Egypt -> HU - Hungary	4
+EG - Egypt -> TN - Tunisia	4
+ES - Spain -> MU - Mauritius	4
+ES - Spain -> MY - Malaysia	4
+ES - Spain -> SL - Sierra Leone	4
+ES - Spain -> XK - Kosovo	4
+FI - Finland -> CW - Curaçao	4
+FI - Finland -> EG - Egypt	4
+FI - Finland -> IN - India	4
+FI - Finland -> NA - Namibia	4
+FI - Finland -> UG - Uganda	4
+FI - Finland -> XK - Kosovo	4
+FI - Finland -> XK - Kosovo * UN resolution	4
+FR - France -> EC - Ecuador	4
+GE - Georgia -> LI - Liechtenstein	4
+GH - Ghana -> IT - Italy	4
+GM - Gambia -> TR - Turkey	4
+GT - Guatemala -> TR - Turkey	4
+HK - Hong Kong -> SE - Sweden	4
+HR - Croatia -> CU - Cuba	4
+HR - Croatia -> JP - Japan	4
+HR - Croatia -> MX - Mexico	4
+HR - Croatia -> US - United States	4
+HR - Croatia -> XK - Kosovo * UN resolution	4
+HU - Hungary -> AE - United Arab Emirates	4
+HU - Hungary -> FJ - Fiji	4
+HU - Hungary -> KR - Korea (Republic of)	4
+HU - Hungary -> MN - Mongolia	4
+HU - Hungary -> NP - Nepal	4
+HU - Hungary -> UA - Ukraine	4
+ID - Indonesia -> DK - Denmark	4
+ID - Indonesia -> LT - Lithuania	4
+ID - Indonesia -> SK - Slovakia	4
+IE - Ireland -> LI - Liechtenstein	4
+IE - Ireland -> MA - Morocco	4
+IE - Ireland -> QA - Qatar	4
+IL - Israel -> MT - Malta	4
+IN - India -> EE - Estonia	4
+IN - India -> HU - Hungary	4
+IN - India -> MT - Malta	4
+IQ - Iraq -> HU - Hungary	4
+IQ - Iraq -> TR - Turkey	4
+IR - Iran -> FR - France	4
+IR - Iran (Islamic Republic of) -> HR - Croatia	4
+IR - Iran (Islamic Republic of) -> PT - Portugal	4
+IS - Iceland -> BG - Bulgaria	4
+IS - Iceland -> SL - Sierra Leone	4
+IS - Iceland -> UG - Uganda	4
+IT - Italy -> BO - Bolivia	4
+IT - Italy -> CU - Cuba	4
+IT - Italy -> DO - Dominican Republic	4
+IT - Italy -> IN - India	4
+IT - Italy -> ML - Mali	4
+IT - Italy -> SG - Singapore	4
+IT - Italy -> TZ - Tanzania	4
+IT - Italy -> TZ - Tanzania (United Republic of)	4
+JO - Jordan -> AM - Armenia	4
+JO - Jordan -> HU - Hungary	4
+JO - Jordan -> NO - Norway	4
+JP - Japan -> BE - Belgium	4
+KE - Kenya -> SK - Slovakia	4
+KG - Kyrgyzstan -> LV - Latvia	4
+KG - Kyrgyzstan -> SK - Slovakia	4
+KG - Kyrgyzstan -> UK - United Kingdom	4
+KH - Cambodia -> AT - Austria	4
+KM - Comoros -> FR - France	4
+KR - Korea (Republic of) -> IT - Italy	4
+KR - Korea (Republic of) -> LT - Lithuania	4
+LB - Lebanon -> NL - Netherlands	4
+LI - Liechtenstein -> AT - Austria	4
+LI - Liechtenstein -> AU - Australia	4
+LK - Sri Lanka -> FI - Finland	4
+LT - Lithuania -> AU - Australia	4
+LT - Lithuania -> CO - Colombia	4
+LT - Lithuania -> CW - Curaçao	4
+LT - Lithuania -> UA - Ukraine	4
+LV - Latvia -> BR - Brazil	4
+LV - Latvia -> MX - Mexico	4
+LV - Latvia -> ZA - South Africa	4
+MA - Morocco -> LV - Latvia	4
+MD - Moldova (Republic of) -> MA - Morocco	4
+MD - Republic of Moldova -> HU - Hungary	4
+MD - Republic of Moldova -> NL - Netherlands	4
+MD - Republic of Moldova -> SI - Slovenia	4
+MD - Republic of Moldova -> SK - Slovakia	4
+ME - Montenegro -> AL - Albania	4
+ME - Montenegro -> AM - Armenia	4
+ME - Montenegro -> BE - Belgium	4
+MG - Madagascar -> NO - Norway	4
+MK - North Macedonia -> GE - Georgia	4
+ML - Mali -> ES - Spain	4
+MN - Mongolia -> DE - Germany	4
+MN - Mongolia -> FR - France	4
+MN - Mongolia -> UK - United Kingdom	4
+MT - Malta -> CO - Colombia	4
+MU - Mauritius -> TR - Turkey	4
+MV - Maldives -> PT - Portugal	4
+MX - Mexico -> CZ - Czechia	4
+MZ - Mozambique -> DK - Denmark	4
+MZ - Mozambique -> RO - Romania	4
+NA - Namibia -> DK - Denmark	4
+NA - Namibia -> FI - Finland	4
+NA - Namibia -> RO - Romania	4
+NL - Netherlands -> GM - Gambia	4
+NL - Netherlands -> PS - Palestine	4
+NL - Netherlands -> SZ - Eswatini	4
+NL - Netherlands -> US - United States	4
+NO - Norway -> BA - Bosnia and Herzegovina	4
+NO - Norway -> CU - Cuba	4
+NO - Norway -> MW - Malawi	4
+NO - Norway -> TZ - Tanzania (United Republic of)	4
+NO - Norway -> US - United States	4
+NP - Nepal -> FR - France	4
+NP - Nepal -> TR - Turkey	4
+PE - Peru -> CZ - Czechia	4
+PE - Peru -> DE - Germany	4
+PE - Peru -> SK - Slovakia	4
+PH - Philippines -> PL - Poland	4
+PK - Pakistan -> PT - Portugal	4
+PL - Poland -> AR - Argentina	4
+PL - Poland -> BB - Barbados	4
+PL - Poland -> GH - Ghana	4
+PL - Poland -> GT - Guatemala	4
+PL - Poland -> MY - Malaysia	4
+PL - Poland -> MZ - Mozambique	4
+PL - Poland -> SX - Sint Maarten	4
+PL - Poland -> TJ - Tajikistan	4
+PS - Palestine -> LT - Lithuania	4
+PY - Paraguay -> DE - Germany	4
+RO - Romania -> CL - Chile	4
+RO - Romania -> IN - India	4
+RO - Romania -> MD - Republic of Moldova	4
+RO - Romania -> MG - Madagascar	4
+RO - Romania -> NP - Nepal	4
+RO - Romania -> ZW - Zimbabwe	4
+RS - Serbia -> DZ - Algeria	4
+RU - Russian Federation -> LT - Lithuania	4
+RU - Russian Federation -> SK - Slovakia	4
+SE - Sweden -> BR - Brazil	4
+SE - Sweden -> CL - Chile	4
+SE - Sweden -> CR - Costa Rica	4
+SE - Sweden -> NA - Namibia	4
+SE - Sweden -> TH - Thailand	4
+SE - Sweden -> VN - Viet Nam	4
+SI - Slovenia -> AR - Argentina	4
+SI - Slovenia -> AU - Australia	4
+SI - Slovenia -> IN - India	4
+SI - Slovenia -> JP - Japan	4
+SI - Slovenia -> LB - Lebanon	4
+SI - Slovenia -> LI - Liechtenstein	4
+SI - Slovenia -> US - United States	4
+SK - Slovakia -> CL - Chile	4
+SK - Slovakia -> MD - Republic of Moldova	4
+SK - Slovakia -> TN - Tunisia	4
+SK - Slovakia -> UA - Ukraine	4
+SL - Sierra Leone -> ES - Spain	4
+SN - Senegal -> DE - Germany	4
+TH - Thailand -> LT - Lithuania	4
+TH - Thailand -> RS - Serbia	4
+TN - Tunisia -> DK - Denmark	4
+TN - Tunisia -> LU - Luxembourg	4
+TR - Turkey -> CM - Cameroon	4
+TR - Turkey -> CO - Colombia	4
+TR - Turkey -> CU - Cuba	4
+TR - Turkey -> ET - Ethiopia	4
+TR - Turkey -> NG - Nigeria	4
+TR - Turkey -> NP - Nepal	4
+TR - Turkey -> UG - Uganda	4
+TW - Taiwan -> BG - Bulgaria	4
+TW - Taiwan -> TR - Turkey	4
+TZ - Tanzania -> NO - Norway	4
+UA - Ukraine -> MA - Morocco	4
+UK - United Kingdom -> AU - Australia	4
+UK - United Kingdom -> CL - Chile	4
+UK - United Kingdom -> ID - Indonesia	4
+UK - United Kingdom -> SG - Singapore	4
+US - United States -> EE - Estonia	4
+US - United States -> FI - Finland	4
+UY - Uruguay -> NL - Netherlands	4
+UY - Uruguay -> PL - Poland	4
+UY - Uruguay -> PT - Portugal	4
+UZ - Uzbekistan -> TR - Turkey	4
+UZ - Uzbekistan -> UK - United Kingdom	4
+VN - Viet Nam -> UK - United Kingdom	4
+XK - Kosovo * UN resolution -> LV - Latvia	4
+XK - Kosovo * UN resolution -> MK - The Republic of North Macedonia	4
+ZA - South Africa -> LT - Lithuania	4
+ZM - Zambia -> NL - Netherlands	4
+ZW - Zimbabwe -> RO - Romania	4
+AL - Albania -> NO - Norway	3
+AO - Angola -> IT - Italy	3
+AO - Angola -> PT - Portugal	3
+AR - Argentina -> AT - Austria	3
+AT - Austria -> BR - Brazil	3
+AT - Austria -> JO - Jordan	3
+AT - Austria -> JP - Japan	3
+AT - Austria -> KE - Kenya	3
+AT - Austria -> NP - Nepal	3
+AT - Austria -> XK - Kosovo * UN resolution	3
+AW - Aruba -> PT - Portugal	3
+AZ - Azerbaijan -> MK - North Macedonia	3
+AZ - Azerbaijan -> RS - Serbia	3
+BD - Bangladesh -> DK - Denmark	3
+BE - Belgium -> AE - United Arab Emirates	3
+BE - Belgium -> GH - Ghana	3
+BE - Belgium -> MY - Malaysia	3
+BE - Belgium -> TZ - Tanzania (United Republic of)	3
+BF - Burkina Faso -> RO - Romania	3
+BG - Bulgaria -> CH - Switzerland	3
+BG - Bulgaria -> CO - Colombia	3
+BG - Bulgaria -> MU - Mauritius	3
+BG - Bulgaria -> UZ - Uzbekistan	3
+BJ - Benin -> DE - Germany	3
+BJ - Benin -> EL - Greece	3
+BO - Bolivia -> CZ - Czechia	3
+BO - Bolivia -> PL - Poland	3
+BR - Brazil -> BE - Belgium	3
+BR - Brazil -> FI - Finland	3
+BR - Brazil -> SI - Slovenia	3
+BR - Brazil -> TR - Turkey	3
+BW - Botswana -> RO - Romania	3
+BY - Belarus -> FR - France	3
+BY - Belarus -> PT - Portugal	3
+BY - Belarus -> SK - Slovakia	3
+CA - Canada -> CY - Cyprus	3
+CA - Canada -> RO - Romania	3
+CD - Congo (Democratic Republic of) -> BE - Belgium	3
+CL - Chile -> UK - United Kingdom	3
+CN - China (People's Republic of) -> NL - Netherlands	3
+CN - China (People's Republic of) -> SK - Slovakia	3
+CO - Colombia -> MT - Malta	3
+CR - Costa Rica -> AT - Austria	3
+CR - Costa Rica -> DE - Germany	3
+CU - Cuba -> SK - Slovakia	3
+CZ - Czechia -> MY - Malaysia	3
+CZ - Czechia -> PG - Papua New Guinea	3
+CZ - Czechia -> US - United States	3
+CZ - Czechia -> UZ - Uzbekistan	3
+DE - Germany -> CN - China (People's Republic of)	3
+DE - Germany -> DO - Dominican Republic	3
+DE - Germany -> HK - Hong Kong	3
+DE - Germany -> LA - Lao (People's Democratic Republic)	3
+DE - Germany -> MD - Republic of Moldova	3
+DE - Germany -> MG - Madagascar	3
+DE - Germany -> MN - Mongolia	3
+DE - Germany -> TG - Togo	3
+DE - Germany -> UY - Uruguay	3
+DE - Germany -> UZ - Uzbekistan	3
+DK - Denmark -> BZ - Belize	3
+DK - Denmark -> JO - Jordan	3
+DK - Denmark -> LI - Liechtenstein	3
+DK - Denmark -> MX - Mexico	3
+DK - Denmark -> PS - Palestine	3
+DK - Denmark -> TH - Thailand	3
+DK - Denmark -> UG - Uganda	3
+DK - Denmark -> VN - Viet Nam	3
+DO - Dominican Republic -> DE - Germany	3
+DO - Dominican Republic -> LV - Latvia	3
+DO - Dominican Republic -> PT - Portugal	3
+DZ - Algeria -> CY - Cyprus	3
+EC - Ecuador -> CZ - Czechia	3
+EC - Ecuador -> FI - Finland	3
+EC - Ecuador -> NL - Netherlands	3
+EE - Estonia -> AU - Australia	3
+EE - Estonia -> CA - Canada	3
+EE - Estonia -> NZ - New Zealand	3
+EL - Greece -> BJ - Benin	3
+EL - Greece -> LB - Lebanon	3
+EL - Greece -> MD - Republic of Moldova	3
+EL - Greece -> MY - Malaysia	3
+EL - Greece -> UZ - Uzbekistan	3
+ES - Spain -> AW - Aruba	3
+ES - Spain -> CM - Cameroon	3
+ES - Spain -> HK - Hong Kong	3
+ES - Spain -> MD - Moldova (Republic of)	3
+ES - Spain -> MD - Republic of Moldova	3
+ES - Spain -> PK - Pakistan	3
+ES - Spain -> ST - Sao Tome and Principe	3
+ET - Ethiopia -> HU - Hungary	3
+FI - Finland -> CO - Colombia	3
+FI - Finland -> GL - Greenland	3
+FI - Finland -> KG - Kyrgyzstan	3
+FI - Finland -> TZ - Tanzania	3
+FI - Finland -> US - United States	3
+FJ - Fiji -> ES - Spain	3
+FR - France -> CN - China	3
+FR - France -> KM - Comoros	3
+FR - France -> LA - Lao (People's Democratic Republic)	3
+FR - France -> RU - Russia	3
+GA - Gabon -> ES - Spain	3
+GH - Ghana -> NO - Norway	3
+GQ - Equatorial Guinea -> ES - Spain	3
+GW - Guinea-Bissau -> PT - Portugal	3
+HN - Honduras -> HR - Croatia	3
+HR - Croatia -> BT - Bhutan	3
+HR - Croatia -> DO - Dominican Republic	3
+HR - Croatia -> MD - Moldova (Republic of)	3
+HR - Croatia -> PH - Philippines	3
+HR - Croatia -> RU - Russia	3
+HR - Croatia -> RU - Russian Federation	3
+HR - Croatia -> TH - Thailand	3
+HR - Croatia -> VN - Vietnam	3
+HR - Croatia -> XK - Kosovo	3
+HU - Hungary -> DO - Dominican Republic	3
+HU - Hungary -> IN - India	3
+HU - Hungary -> IR - Iran	3
+HU - Hungary -> MD - Moldova (Republic of)	3
+HU - Hungary -> VN - Vietnam	3
+ID - Indonesia -> NO - Norway	3
+IE - Ireland -> TZ - Tanzania (United Republic of)	3
+IE - Ireland -> UA - Ukraine	3
+IN - India -> CZ - Czechia	3
+IN - India -> IE - Ireland	3
+IQ - Iraq -> DE - Germany	3
+IR - Iran -> DK - Denmark	3
+IR - Iran (Islamic Republic of) -> SE - Sweden	3
+IT - Italy -> CM - Cameroon	3
+IT - Italy -> ID - Indonesia	3
+IT - Italy -> IR - Iran	3
+IT - Italy -> MD - Moldova (Republic of)	3
+IT - Italy -> MY - Malaysia	3
+JO - Jordan -> UA - Ukraine	3
+JP - Japan -> CZ - Czechia	3
+JP - Japan -> HU - Hungary	3
+JP - Japan -> LT - Lithuania	3
+JP - Japan -> NO - Norway	3
+JP - Japan -> RO - Romania	3
+JP - Japan -> SK - Slovakia	3
+KG - Kyrgyzstan -> FI - Finland	3
+KG - Kyrgyzstan -> TR - Turkey	3
+KR - Korea (Republic of) -> BE - Belgium	3
+KR - Korea (Republic of) -> LV - Latvia	3
+KR - Korea (Republic of) -> RO - Romania	3
+LA - Lao (People's Democratic Republic) -> BE - Belgium	3
+LB - Lebanon -> GE - Georgia	3
+LB - Lebanon -> MA - Morocco	3
+LI - Liechtenstein -> SE - Sweden	3
+LI - Liechtenstein -> SK - Slovakia	3
+LK - Sri Lanka -> HR - Croatia	3
+LK - Sri Lanka -> NO - Norway	3
+LK - Sri Lanka -> PL - Poland	3
+LK - Sri Lanka -> PT - Portugal	3
+LT - Lithuania -> AR - Argentina	3
+LT - Lithuania -> ID - Indonesia	3
+LT - Lithuania -> RU - Russian Federation	3
+LT - Lithuania -> XK - Kosovo	3
+LU - Luxembourg -> LT - Lithuania	3
+LV - Latvia -> CV - Cape Verde	3
+LV - Latvia -> KZ - Kazakhstan	3
+LV - Latvia -> MD - Republic of Moldova	3
+LY - Libya -> TR - Turkey	3
+MA - Morocco -> DK - Denmark	3
+MA - Morocco -> JO - Jordan	3
+MA - Morocco -> LU - Luxembourg	3
+MA - Morocco -> SI - Slovenia	3
+ME - Montenegro -> BA - Bosnia and Herzegovina	3
+ML - Mali -> NO - Norway	3
+MM - Myanmar -> EE - Estonia	3
+MM - Myanmar -> IT - Italy	3
+MN - Mongolia -> EE - Estonia	3
+MN - Mongolia -> ES - Spain	3
+MN - Mongolia -> TR - Turkey	3
+MO - Macao -> PT - Portugal	3
+MT - Malta -> AM - Armenia	3
+MT - Malta -> IN - India	3
+MT - Malta -> LU - Luxembourg	3
+MT - Malta -> MK - North Macedonia	3
+MU - Mauritius -> AT - Austria	3
+MU - Mauritius -> ES - Spain	3
+MW - Malawi -> DE - Germany	3
+MX - Mexico -> EL - Greece	3
+MX - Mexico -> HR - Croatia	3
+MX - Mexico -> IT - Italy	3
+MX - Mexico -> LV - Latvia	3
+MZ - Mozambique -> EE - Estonia	3
+MZ - Mozambique -> IE - Ireland	3
+NG - Nigeria -> LT - Lithuania	3
+NL - Netherlands -> IR - Iran (Islamic Republic of)	3
+NL - Netherlands -> KZ - Kazakhstan	3
+NL - Netherlands -> MW - Malawi	3
+NL - Netherlands -> MZ - Mozambique	3
+NL - Netherlands -> UA - Ukraine	3
+NL - Netherlands -> UY - Uruguay	3
+NL - Netherlands -> VN - Vietnam	3
+NL - Netherlands -> XK - Kosovo	3
+NO - Norway -> BR - Brazil	3
+NO - Norway -> CA - Canada	3
+NO - Norway -> ET - Ethiopia	3
+NO - Norway -> RU - Russia	3
+NO - Norway -> TH - Thailand	3
+NO - Norway -> UG - Uganda	3
+NP - Nepal -> PT - Portugal	3
+NZ - New Zealand -> DE - Germany	3
+PE - Peru -> PT - Portugal	3
+PE - Peru -> TR - Turkey	3
+PG - Papua New Guinea -> CZ - Czechia	3
+PK - Pakistan -> FR - France	3
+PL - Poland -> JM - Jamaica	3
+PL - Poland -> LI - Liechtenstein	3
+PL - Poland -> LK - Sri Lanka	3
+PL - Poland -> MG - Madagascar	3
+PL - Poland -> PH - Philippines	3
+PL - Poland -> SN - Senegal	3
+PL - Poland -> UY - Uruguay	3
+PL - Poland -> ZM - Zambia	3
+PS - Palestine -> AT - Austria	3
+PS - Palestine -> JO - Jordan	3
+PT - Portugal -> CU - Cuba	3
+PT - Portugal -> LI - Liechtenstein	3
+PT - Portugal -> PY - Paraguay	3
+PT - Portugal -> US - United States of America	3
+PT - Portugal -> XK - Kosovo	3
+PY - Paraguay -> BG - Bulgaria	3
+PY - Paraguay -> IT - Italy	3
+RO - Romania -> BD - Bangladesh	3
+RO - Romania -> BO - Bolivia	3
+RO - Romania -> CO - Colombia	3
+RO - Romania -> CW - Curaçao	3
+RO - Romania -> IR - Iran (Islamic Republic of)	3
+RO - Romania -> KZ - Kazakhstan	3
+RO - Romania -> NI - Nicaragua	3
+RO - Romania -> PE - Peru	3
+RO - Romania -> PS - Palestine	3
+RS - Serbia -> AZ - Azerbaijan	3
+RS - Serbia -> IE - Ireland	3
+RS - Serbia -> MA - Morocco	3
+RS - Serbia -> MX - Mexico	3
+RS - Serbia -> TH - Thailand	3
+RU - Russia -> BG - Bulgaria	3
+RU - Russia -> ES - Spain	3
+RU - Russia -> TR - Türkiye	3
+RU - Russian Federation -> RS - Serbia	3
+RW - Rwanda -> IT - Italy	3
+SC - Seychelles -> ES - Spain	3
+SE - Sweden -> AM - Armenia	3
+SE - Sweden -> BD - Bangladesh	3
+SE - Sweden -> GL - Greenland	3
+SE - Sweden -> LA - Lao (People's Democratic Republic)	3
+SE - Sweden -> RW - Rwanda	3
+SE - Sweden -> UA - Ukraine	3
+SG - Singapore -> DE - Germany	3
+SG - Singapore -> ES - Spain	3
+SG - Singapore -> UK - United Kingdom	3
+SI - Slovenia -> JO - Jordan	3
+SI - Slovenia -> KZ - Kazakhstan	3
+SI - Slovenia -> PH - Philippines	3
+SI - Slovenia -> US - United States of America	3
+SK - Slovakia -> AZ - Azerbaijan	3
+SK - Slovakia -> DO - Dominican Republic	3
+SK - Slovakia -> MD - Moldova (Republic of)	3
+SK - Slovakia -> PS - Palestine	3
+SK - Slovakia -> US - United States	3
+SN - Senegal -> LU - Luxembourg	3
+SN - Senegal -> NL - Netherlands	3
+SN - Senegal -> PL - Poland	3
+SO - Somalia -> ES - Spain	3
+ST - Sao Tome and Principe -> ES - Spain	3
+SV - El Salvador -> PL - Poland	3
+SV - El Salvador -> RO - Romania	3
+SY - Syrian Arab Republic -> AT - Austria	3
+SY - Syrian Arab Republic -> PT - Portugal	3
+TH - Thailand -> EE - Estonia	3
+TH - Thailand -> NO - Norway	3
+TH - Thailand -> UK - United Kingdom	3
+TN - Tunisia -> CY - Cyprus	3
+TN - Tunisia -> JO - Jordan	3
+TN - Tunisia -> NL - Netherlands	3
+TN - Tunisia -> SI - Slovenia	3
+TR - Turkey -> JP - Japan	3
+TR - Türkiye -> CH - Switzerland	3
+TT - Trinidad and Tobago -> FI - Finland	3
+TZ - Tanzania (United Republic of) -> FI - Finland	3
+TZ - Tanzania (United Republic of) -> FR - France	3
+TZ - Tanzania (United Republic of) -> RO - Romania	3
+UA - Ukraine -> XK - Kosovo	3
+UG - Uganda -> CZ - Czechia	3
+UG - Uganda -> IS - Iceland	3
+UG - Uganda -> PT - Portugal	3
+UG - Uganda -> SK - Slovakia	3
+UK - United Kingdom -> LK - Sri Lanka	3
+UK - United Kingdom -> NP - Nepal	3
+UK - United Kingdom -> PH - Philippines	3
+UK - United Kingdom -> RU - Russian Federation	3
+UK - United Kingdom -> TH - Thailand	3
+US - United States -> DK - Denmark	3
+US - United States -> SI - Slovenia	3
+UY - Uruguay -> CZ - Czechia	3
+UZ - Uzbekistan -> LV - Latvia	3
+UZ - Uzbekistan -> SE - Sweden	3
+UZ - Uzbekistan -> SI - Slovenia	3
+VE - Venezuela -> ES - Spain	3
+VN - Viet Nam -> FI - Finland	3
+VN - Vietnam -> AT - Austria	3
+XK - Kosovo -> FR - France	3
+XK - Kosovo -> MK - North Macedonia	3
+ZA - South Africa -> LV - Latvia	3
+ZA - South Africa -> SI - Slovenia	3
+AF - Afghanistan -> ES - Spain	2
+AM - Armenia -> BA - Bosnia and Herzegovina	2
+AT - Austria -> GT - Guatemala	2
+AT - Austria -> HK - Hong Kong	2
+AT - Austria -> MA - Morocco	2
+AT - Austria -> NG - Nigeria	2
+AT - Austria -> RW - Rwanda	2
+AT - Austria -> TZ - Tanzania (United Republic of)	2
+AT - Austria -> UZ - Uzbekistan	2
+AU - Australia -> EL - Greece	2
+AU - Australia -> HU - Hungary	2
+AU - Australia -> IE - Ireland	2
+AU - Australia -> SE - Sweden	2
+BD - Bangladesh -> ES - Spain	2
+BE - Belgium -> BB - Barbados	2
+BE - Belgium -> BF - Burkina Faso	2
+BE - Belgium -> CV - Cabo Verde	2
+BE - Belgium -> ID - Indonesia	2
+BE - Belgium -> KE - Kenya	2
+BE - Belgium -> KP - North Korea	2
+BE - Belgium -> MC - Monaco	2
+BE - Belgium -> NZ - New Zealand	2
+BE - Belgium -> PA - Panama	2
+BE - Belgium -> UG - Uganda	2
+BE - Belgium -> UY - Uruguay	2
+BE - Belgium -> VN - Vietnam	2
+BE - Belgium -> XK - Kosovo	2
+BF - Burkina Faso -> BE - Belgium	2
+BF - Burkina Faso -> NL - Netherlands	2
+BG - Bulgaria -> AR - Argentina	2
+BG - Bulgaria -> AW - Aruba	2
+BG - Bulgaria -> CV - Cape Verde	2
+BG - Bulgaria -> FJ - Fiji	2
+BG - Bulgaria -> KR - Korea (Republic of)	2
+BG - Bulgaria -> KZ - Kazakhstan	2
+BG - Bulgaria -> TH - Thailand	2
+BG - Bulgaria -> TT - Trinidad and Tobago	2
+BI - Burundi -> NL - Netherlands	2
+BR - Brazil -> BG - Bulgaria	2
+BR - Brazil -> CY - Cyprus	2
+BR - Brazil -> EE - Estonia	2
+BR - Brazil -> NO - Norway	2
+BT - Bhutan -> EE - Estonia	2
+BW - Botswana -> EL - Greece	2
+BW - Botswana -> SK - Slovakia	2
+CA - Canada -> FI - Finland	2
+CA - Canada -> HU - Hungary	2
+CA - Canada -> IS - Iceland	2
+CA - Canada -> SK - Slovakia	2
+CD - Congo (Democratic Republic of) -> RO - Romania	2
+CH - Switzerland -> FR - France	2
+CL - Chile -> BG - Bulgaria	2
+CL - Chile -> DK - Denmark	2
+CL - Chile -> HU - Hungary	2
+CL - Chile -> IS - Iceland	2
+CL - Chile -> PT - Portugal	2
+CM - Cameroon -> BE - Belgium	2
+CN - China (People's Republic of) -> CZ - Czechia	2
+CN - China (People's Republic of) -> FI - Finland	2
+CN - China (People's Republic of) -> FR - France	2
+CN - China (People's Republic of) -> LV - Latvia	2
+CO - Colombia -> FI - Finland	2
+CR - Costa Rica -> BE - Belgium	2
+CU - Cuba -> RO - Romania	2
+CY - Cyprus -> BR - Brazil	2
+CY - Cyprus -> IL - Israel	2
+CY - Cyprus -> IS - Iceland	2
+CY - Cyprus -> MN - Mongolia	2
+CY - Cyprus -> TR - Türkiye	2
+CZ - Czechia -> AR - Argentina	2
+CZ - Czechia -> GH - Ghana	2
+CZ - Czechia -> MA - Morocco	2
+CZ - Czechia -> MD - Moldova (Republic of)	2
+CZ - Czechia -> UG - Uganda	2
+CZ - Czechia -> VN - Vietnam	2
+CZ - Czechia -> ZM - Zambia	2
+DE - Germany -> AE - United Arab Emirates	2
+DE - Germany -> BO - Bolivia	2
+DE - Germany -> CV - Cabo Verde	2
+DE - Germany -> MW - Malawi	2
+DE - Germany -> PY - Paraguay	2
+DE - Germany -> TD - Chad	2
+DE - Germany -> TL - Timor Leste	2
+DK - Denmark -> AR - Argentina	2
+DK - Denmark -> GL - Greenland	2
+DK - Denmark -> NP - Nepal	2
+DK - Denmark -> PH - Philippines	2
+DO - Dominican Republic -> SK - Slovakia	2
+EE - Estonia -> AL - Albania	2
+EE - Estonia -> AR - Argentina	2
+EE - Estonia -> BH - Bahrain	2
+EE - Estonia -> CW - Curaçao	2
+EE - Estonia -> TW - Taiwan	2
+EG - Egypt -> AM - Armenia	2
+EG - Egypt -> MT - Malta	2
+EG - Egypt -> RS - Serbia	2
+EL - Greece -> AR - Argentina	2
+EL - Greece -> CL - Chile	2
+EL - Greece -> CM - Cameroon	2
+EL - Greece -> IR - Iran (Islamic Republic of)	2
+ES - Spain -> BT - Bhutan	2
+ES - Spain -> CN - China (People's Republic of)	2
+ES - Spain -> DO - Dominican Republic	2
+ES - Spain -> ET - Ethiopia	2
+ES - Spain -> GM - Gambia	2
+ES - Spain -> NI - Nicaragua	2
+ES - Spain -> QA - Qatar	2
+ES - Spain -> SC - Seychelles	2
+ES - Spain -> TW - Taiwan	2
+ET - Ethiopia -> EL - Greece	2
+FI - Finland -> AR - Argentina	2
+FI - Finland -> BB - Barbados	2
+FI - Finland -> CR - Costa Rica	2
+FI - Finland -> ID - Indonesia	2
+FI - Finland -> JO - Jordan	2
+FI - Finland -> MN - Mongolia	2
+FI - Finland -> RU - Russian Federation	2
+FI - Finland -> VN - Vietnam	2
+FJ - Fiji -> IT - Italy	2
+FR - France -> CF - Central African Republic	2
+FR - France -> ET - Ethiopia	2
+FR - France -> FJ - Fiji	2
+FR - France -> KR - Korea (Republic of)	2
+FR - France -> MD - Moldova (Republic of)	2
+FR - France -> PA - Panama	2
+FR - France -> SD - Sudan	2
+FR - France -> SG - Singapore	2
+FR - France -> SX - Sint Maarten	2
+FR - France -> TD - Chad	2
+GM - Gambia -> BE - Belgium	2
+GT - Guatemala -> PL - Poland	2
+HK - Hong Kong -> LV - Latvia	2
+HR - Croatia -> AU - Australia	2
+HR - Croatia -> CA - Canada	2
+HR - Croatia -> GH - Ghana	2
+HR - Croatia -> UA - Ukraine	2
+HR - Croatia -> UZ - Uzbekistan	2
+HU - Hungary -> AU - Australia	2
+HU - Hungary -> CL - Chile	2
+HU - Hungary -> CU - Cuba	2
+HU - Hungary -> ET - Ethiopia	2
+HU - Hungary -> KP - North Korea	2
+HU - Hungary -> PH - Philippines	2
+HU - Hungary -> RU - Russia	2
+HU - Hungary -> RU - Russian Federation	2
+HU - Hungary -> SY - Syrian Arab Republic	2
+HU - Hungary -> TZ - Tanzania (United Republic of)	2
+IE - Ireland -> CN - China (People's Republic of)	2
+IE - Ireland -> JP - Japan	2
+IE - Ireland -> KE - Kenya	2
+IE - Ireland -> KR - South Korea	2
+IE - Ireland -> LB - Lebanon	2
+IE - Ireland -> MX - Mexico	2
+IE - Ireland -> US - United States of America	2
+IL - Israel -> LI - Liechtenstein	2
+IL - Israel -> LU - Luxembourg	2
+IL - Israel -> TR - Turkey	2
+IN - India -> BG - Bulgaria	2
+IR - Iran -> DE - Germany	2
+IR - Iran (Islamic Republic of) -> BG - Bulgaria	2
+IR - Iran (Islamic Republic of) -> NL - Netherlands	2
+IR - Iran (Islamic Republic of) -> SK - Slovakia	2
+IS - Iceland -> AR - Argentina	2
+IS - Iceland -> BA - Bosnia and Herzegovina	2
+IS - Iceland -> CA - Canada	2
+IS - Iceland -> CL - Chile	2
+IS - Iceland -> GH - Ghana	2
+IS - Iceland -> MT - Malta	2
+IS - Iceland -> SK - Slovakia	2
+IT - Italy -> BF - Burkina Faso	2
+IT - Italy -> BJ - Benin	2
+IT - Italy -> ET - Ethiopia	2
+IT - Italy -> GT - Guatemala	2
+IT - Italy -> KH - Cambodia	2
+IT - Italy -> LI - Liechtenstein	2
+IT - Italy -> MU - Mauritius	2
+IT - Italy -> MW - Malawi	2
+IT - Italy -> NG - Nigeria	2
+IT - Italy -> PE - Peru	2
+IT - Italy -> SN - Senegal	2
+IT - Italy -> SX - Sint Maarten	2
+IT - Italy -> VE - Venezuela	2
+IT - Italy -> VN - Vietnam	2
+IT - Italy -> XK - Kosovo	2
+JM - Jamaica -> EL - Greece	2
+JM - Jamaica -> LV - Latvia	2
+JO - Jordan -> LB - Lebanon	2
+JP - Japan -> EL - Greece	2
+JP - Japan -> HR - Croatia	2
+KE - Kenya -> LI - Liechtenstein	2
+KE - Kenya -> PT - Portugal	2
+KG - Kyrgyzstan -> CZ - Czechia	2
+KG - Kyrgyzstan -> EE - Estonia	2
+KG - Kyrgyzstan -> PT - Portugal	2
+KH - Cambodia -> NL - Netherlands	2
+KH - Cambodia -> SE - Sweden	2
+KH - Cambodia -> TR - Turkey	2
+KR - Korea (Republic of) -> NL - Netherlands	2
+LA - Lao (People's Democratic Republic) -> FI - Finland	2
+LA - Lao (People's Democratic Republic) -> FR - France	2
+LA - Lao (People's Democratic Republic) -> PT - Portugal	2
+LB - Lebanon -> EE - Estonia	2
+LI - Liechtenstein -> BG - Bulgaria	2
+LI - Liechtenstein -> FI - Finland	2
+LI - Liechtenstein -> IL - Israel	2
+LK - Sri Lanka -> BE - Belgium	2
+LK - Sri Lanka -> DE - Germany	2
+LT - Lithuania -> BT - Bhutan	2
+LT - Lithuania -> EC - Ecuador	2
+LT - Lithuania -> HK - Hong Kong	2
+LT - Lithuania -> KH - Cambodia	2
+LT - Lithuania -> NP - Nepal	2
+LT - Lithuania -> ZA - South Africa	2
+LU - Luxembourg -> HU - Hungary	2
+LU - Luxembourg -> LV - Latvia	2
+LU - Luxembourg -> NO - Norway	2
+LV - Latvia -> DO - Dominican Republic	2
+LV - Latvia -> DZ - Algeria	2
+LV - Latvia -> HK - Hong Kong	2
+LV - Latvia -> KE - Kenya	2
+LV - Latvia -> PY - Paraguay	2
+LV - Latvia -> TF - French Southern and Antarctic Territories	2
+LV - Latvia -> ZM - Zambia	2
+MA - Morocco -> LT - Lithuania	2
+MD - Moldova (Republic of) -> AZ - Azerbaijan	2
+MD - Moldova (Republic of) -> MT - Malta	2
+MD - Republic of Moldova -> BG - Bulgaria	2
+MD - Republic of Moldova -> HR - Croatia	2
+ME - Montenegro -> FI - Finland	2
+ME - Montenegro -> MK - The Republic of North Macedonia	2
+MG - Madagascar -> DE - Germany	2
+MK - North Macedonia -> AW - Aruba	2
+MK - North Macedonia -> MT - Malta	2
+MK - The Republic of North Macedonia -> AM - Armenia	2
+MK - The Republic of North Macedonia -> XK - Kosovo * UN resolution	2
+MN - Mongolia -> IT - Italy	2
+MT - Malta -> MD - Moldova (Republic of)	2
+MT - Malta -> MU - Mauritius	2
+MT - Malta -> TN - Tunisia	2
+MU - Mauritius -> BG - Bulgaria	2
+MU - Mauritius -> DK - Denmark	2
+MY - Malaysia -> DK - Denmark	2
+MY - Malaysia -> FI - Finland	2
+MY - Malaysia -> HR - Croatia	2
+NA - Namibia -> HR - Croatia	2
+NA - Namibia -> UK - United Kingdom	2
+NE - Niger -> DE - Germany	2
+NE - Niger -> IT - Italy	2
+NG - Nigeria -> CZ - Czechia	2
+NG - Nigeria -> FR - France	2
+NG - Nigeria -> HR - Croatia	2
+NG - Nigeria -> RO - Romania	2
+NL - Netherlands -> CM - Cameroon	2
+NL - Netherlands -> CU - Cuba	2
+NL - Netherlands -> CV - Cabo Verde	2
+NL - Netherlands -> JO - Jordan	2
+NL - Netherlands -> MD - Moldova (Republic of)	2
+NL - Netherlands -> TT - Trinidad and Tobago	2
+NO - Norway -> AU - Australia	2
+NO - Norway -> IL - Israel	2
+NO - Norway -> SL - Sierra Leone	2
+NO - Norway -> TN - Tunisia	2
+NO - Norway -> ZA - South Africa	2
+NP - Nepal -> CZ - Czechia	2
+NP - Nepal -> DK - Denmark	2
+NP - Nepal -> HU - Hungary	2
+NP - Nepal -> SK - Slovakia	2
+PA - Panama -> PL - Poland	2
+PE - Peru -> BE - Belgium	2
+PE - Peru -> IT - Italy	2
+PE - Peru -> LT - Lithuania	2
+PF - French Polynesia -> FR - France	2
+PH - Philippines -> LT - Lithuania	2
+PH - Philippines -> RO - Romania	2
+PH - Philippines -> SI - Slovenia	2
+PK - Pakistan -> NO - Norway	2
+PL - Poland -> BD - Bangladesh	2
+PL - Poland -> BT - Bhutan	2
+PS - Palestine -> AM - Armenia	2
+PS - Palestine -> EE - Estonia	2
+PS - Palestine -> LB - Lebanon	2
+PT - Portugal -> AU - Australia	2
+PT - Portugal -> DO - Dominican Republic	2
+PT - Portugal -> ET - Ethiopia	2
+PT - Portugal -> JP - Japan	2
+PT - Portugal -> KE - Kenya	2
+PT - Portugal -> KG - Kyrgyzstan	2
+PT - Portugal -> KR - South Korea	2
+PT - Portugal -> TJ - Tajikistan	2
+PY - Paraguay -> LV - Latvia	2
+PY - Paraguay -> PL - Poland	2
+RO - Romania -> AE - United Arab Emirates	2
+RO - Romania -> AW - Aruba	2
+RO - Romania -> CD - Congo (Democratic Republic of)	2
+RO - Romania -> CH - Switzerland	2
+RO - Romania -> KE - Kenya	2
+RO - Romania -> KR - South Korea	2
+RO - Romania -> LI - Liechtenstein	2
+RO - Romania -> PY - Paraguay	2
+RO - Romania -> RU - Russian Federation	2
+RS - Serbia -> DO - Dominican Republic	2
+RS - Serbia -> JO - Jordan	2
+RU - Russia -> SI - Slovenia	2
+RW - Rwanda -> IE - Ireland	2
+SE - Sweden -> BT - Bhutan	2
+SE - Sweden -> CA - Canada	2
+SE - Sweden -> CU - Cuba	2
+SE - Sweden -> KE - Kenya	2
+SE - Sweden -> LB - Lebanon	2
+SE - Sweden -> MX - Mexico	2
+SE - Sweden -> RU - Russian Federation	2
+SE - Sweden -> TN - Tunisia	2
+SE - Sweden -> UZ - Uzbekistan	2
+SG - Singapore -> DK - Denmark	2
+SI - Slovenia -> AE - United Arab Emirates	2
+SI - Slovenia -> CH - Switzerland	2
+SI - Slovenia -> MN - Mongolia	2
+SI - Slovenia -> RU - Russian Federation	2
+SI - Slovenia -> TN - Tunisia	2
+SI - Slovenia -> UA - Ukraine	2
+SK - Slovakia -> AU - Australia	2
+SK - Slovakia -> CR - Costa Rica	2
+SK - Slovakia -> ID - Indonesia	2
+SK - Slovakia -> KR - South Korea	2
+SK - Slovakia -> NP - Nepal	2
+SK - Slovakia -> UZ - Uzbekistan	2
+SL - Sierra Leone -> NO - Norway	2
+SN - Senegal -> CZ - Czechia	2
+SN - Senegal -> LT - Lithuania	2
+SN - Senegal -> PT - Portugal	2
+SN - Senegal -> SI - Slovenia	2
+SO - Somalia -> RO - Romania	2
+SV - El Salvador -> IT - Italy	2
+SY - Syrian Arab Republic -> BG - Bulgaria	2
+TH - Thailand -> BE - Belgium	2
+TH - Thailand -> DK - Denmark	2
+TH - Thailand -> EL - Greece	2
+TH - Thailand -> HR - Croatia	2
+TH - Thailand -> SK - Slovakia	2
+TJ - Tajikistan -> HR - Croatia	2
+TJ - Tajikistan -> PT - Portugal	2
+TJ - Tajikistan -> SK - Slovakia	2
+TJ - Tajikistan -> UK - United Kingdom	2
+TN - Tunisia -> AM - Armenia	2
+TN - Tunisia -> LT - Lithuania	2
+TN - Tunisia -> RS - Serbia	2
+TN - Tunisia -> UK - United Kingdom	2
+TR - Turkey -> BR - Brazil	2
+TR - Turkey -> CR - Costa Rica	2
+TR - Turkey -> CY - Cyprus	2
+TR - Turkey -> GT - Guatemala	2
+TR - Turkey -> TH - Thailand	2
+TR - Turkey -> UY - Uruguay	2
+TR - Türkiye -> BD - Bangladesh	2
+TR - Türkiye -> DZ - Algeria	2
+TR - Türkiye -> LB - Lebanon	2
+TR - Türkiye -> US - United States of America	2
+TR - Türkiye -> ZA - South Africa	2
+TT - Trinidad and Tobago -> CZ - Czechia	2
+TW - Taiwan -> NO - Norway	2
+TW - Taiwan -> UK - United Kingdom	2
+TZ - Tanzania -> DK - Denmark	2
+TZ - Tanzania (United Republic of) -> EL - Greece	2
+TZ - Tanzania (United Republic of) -> HU - Hungary	2
+TZ - Tanzania (United Republic of) -> SE - Sweden	2
+UA - Ukraine -> UA - Ukraine	2
+UK - United Kingdom -> CN - China (People's Republic of)	2
+UK - United Kingdom -> KZ - Kazakhstan	2
+UK - United Kingdom -> PE - Peru	2
+UK - United Kingdom -> UZ - Uzbekistan	2
+US - United States -> NL - Netherlands	2
+US - United States -> SE - Sweden	2
+US - United States -> SK - Slovakia	2
+US - United States of America -> DK - Denmark	2
+UY - Uruguay -> DE - Germany	2
+UY - Uruguay -> TR - Turkey	2
+UZ - Uzbekistan -> BE - Belgium	2
+UZ - Uzbekistan -> DK - Denmark	2
+VE - Venezuela -> FR - France	2
+VN - Viet Nam -> EL - Greece	2
+VN - Viet Nam -> SE - Sweden	2
+VN - Viet Nam -> TR - Turkey	2
+XK - Kosovo -> BG - Bulgaria	2
+ZW - Zimbabwe -> EL - Greece	2
+AR - Argentina -> CY - Cyprus	1
+AR - Argentina -> IS - Iceland	1
+AR - Argentina -> PT - Portugal	1
+AR - Argentina -> SK - Slovakia	1
+AR - Argentina -> UK - United Kingdom	1
+AT - Austria -> AO - Angola	1
+AT - Austria -> BB - Barbados	1
+AT - Austria -> CD - Democratic Republic of the Congo	1
+AT - Austria -> CU - Cuba	1
+AT - Austria -> EC - Ecuador	1
+AT - Austria -> IR - Iran (Islamic Republic of)	1
+AT - Austria -> KG - Kyrgyzstan	1
+AT - Austria -> KH - Cambodia	1
+AT - Austria -> KR - Korea (Republic of)	1
+AT - Austria -> KZ - Kazakhstan	1
+AT - Austria -> MK - The Republic of North Macedonia	1
+AT - Austria -> MW - Malawi	1
+AT - Austria -> PH - Philippines	1
+AT - Austria -> SV - El Salvador	1
+AT - Austria -> UA - Ukraine	1
+AU - Australia -> AT - Austria	1
+AU - Australia -> EE - Estonia	1
+AU - Australia -> FI - Finland	1
+AU - Australia -> NO - Norway	1
+AZ - Azerbaijan -> BE - Belgium	1
+AZ - Azerbaijan -> JO - Jordan	1
+BA - Bosnia and Herzegovina -> LU - Luxembourg	1
+BB - Barbados -> PL - Poland	1
+BD - Bangladesh -> AT - Austria	1
+BD - Bangladesh -> PT - Portugal	1
+BD - Bangladesh -> SI - Slovenia	1
+BD - Bangladesh -> UK - United Kingdom	1
+BE - Belgium -> BI - Burundi	1
+BE - Belgium -> CK - Cook Islands	1
+BE - Belgium -> DO - Dominican Republic	1
+BE - Belgium -> KZ - Kazakhstan	1
+BE - Belgium -> MD - Moldova (Republic of)	1
+BE - Belgium -> TZ - Tanzania	1
+BE - Belgium -> UA - Ukraine	1
+BG - Bulgaria -> BR - Brazil	1
+BG - Bulgaria -> ID - Indonesia	1
+BG - Bulgaria -> IN - India	1
+BG - Bulgaria -> JP - Japan	1
+BG - Bulgaria -> KR - South Korea	1
+BG - Bulgaria -> LB - Lebanon	1
+BG - Bulgaria -> LI - Liechtenstein	1
+BG - Bulgaria -> MN - Mongolia	1
+BG - Bulgaria -> NG - Nigeria	1
+BG - Bulgaria -> PY - Paraguay	1
+BG - Bulgaria -> SN - Senegal	1
+BJ - Benin -> TR - Turkey	1
+BO - Bolivia -> RO - Romania	1
+BR - Brazil -> LU - Luxembourg	1
+BT - Bhutan -> LI - Liechtenstein	1
+BW - Botswana -> DE - Germany	1
+BY - Belarus -> EL - Greece	1
+BY - Belarus -> FI - Finland	1
+BY - Belarus -> IE - Ireland	1
+BY - Belarus -> UK - United Kingdom	1
+CA - Canada -> EE - Estonia	1
+CA - Canada -> IE - Ireland	1
+CA - Canada -> LT - Lithuania	1
+CG - Congo -> RO - Romania	1
+CI - Cote d'Ivoire -> BE - Belgium	1
+CI - Cote d'Ivoire -> PL - Poland	1
+CL - Chile -> FI - Finland	1
+CL - Chile -> SI - Slovenia	1
+CL - Chile -> TR - Turkey	1
+CM - Cameroon -> EL - Greece	1
+CN - China (People's Republic of) -> AT - Austria	1
+CN - China (People's Republic of) -> HR - Croatia	1
+CN - China (People's Republic of) -> HU - Hungary	1
+CN - China (People's Republic of) -> LU - Luxembourg	1
+CO - Colombia -> BE - Belgium	1
+CO - Colombia -> EE - Estonia	1
+CO - Colombia -> LT - Lithuania	1
+CO - Colombia -> RO - Romania	1
+CR - Costa Rica -> RO - Romania	1
+CR - Costa Rica -> SK - Slovakia	1
+CU - Cuba -> AT - Austria	1
+CV - Cape Verde -> LV - Latvia	1
+CY - Cyprus -> AR - Argentina	1
+CY - Cyprus -> JO - Jordan	1
+CY - Cyprus -> JP - Japan	1
+CY - Cyprus -> LB - Lebanon	1
+CY - Cyprus -> MA - Morocco	1
+CY - Cyprus -> MK - The Republic of North Macedonia	1
+CY - Cyprus -> US - United States of America	1
+CY - Cyprus -> XK - Kosovo * UN resolution	1
+CY - Cyprus -> ZM - Zambia	1
+CZ - Czechia -> AE - United Arab Emirates	1
+CZ - Czechia -> AU - Australia	1
+CZ - Czechia -> CM - Cameroon	1
+CZ - Czechia -> CU - Cuba	1
+CZ - Czechia -> DZ - Algeria	1
+CZ - Czechia -> EC - Ecuador	1
+CZ - Czechia -> KG - Kyrgyzstan	1
+CZ - Czechia -> MG - Madagascar	1
+CZ - Czechia -> SD - Sudan	1
+CZ - Czechia -> SV - El Salvador	1
+CZ - Czechia -> TT - Trinidad and Tobago	1
+CZ - Czechia -> UY - Uruguay	1
+DE - Germany -> AO - Angola	1
+DE - Germany -> CD - Democratic Republic of the Congo	1
+DE - Germany -> CN - China	1
+DE - Germany -> IQ - Iraq	1
+DE - Germany -> NE - Niger	1
+DE - Germany -> RU - Russia	1
+DE - Germany -> TT - Trinidad and Tobago	1
+DE - Germany -> ZM - Zambia	1
+DE - Germany -> ZW - Zimbabwe	1
+DK - Denmark -> BH - Bahrain	1
+DK - Denmark -> CL - Chile	1
+DK - Denmark -> CN - China	1
+DK - Denmark -> CR - Costa Rica	1
+DK - Denmark -> KE - Kenya	1
+DK - Denmark -> MA - Morocco	1
+DK - Denmark -> MY - Malaysia	1
+DK - Denmark -> QA - Qatar	1
+DK - Denmark -> SG - Singapore	1
+DK - Denmark -> ZW - Zimbabwe	1
+DO - Dominican Republic -> HU - Hungary	1
+DZ - Algeria -> MK - The Republic of North Macedonia	1
+EC - Ecuador -> EL - Greece	1
+EC - Ecuador -> LV - Latvia	1
+EE - Estonia -> AE - United Arab Emirates	1
+EE - Estonia -> BA - Bosnia and Herzegovina	1
+EE - Estonia -> BD - Bangladesh	1
+EE - Estonia -> CO - Colombia	1
+EE - Estonia -> CR - Costa Rica	1
+EE - Estonia -> GH - Ghana	1
+EE - Estonia -> IR - Iran	1
+EE - Estonia -> KG - Kyrgyzstan	1
+EE - Estonia -> KZ - Kazakhstan	1
+EE - Estonia -> MD - Republic of Moldova	1
+EE - Estonia -> PA - Panama	1
+EE - Estonia -> UA - Ukraine	1
+EE - Estonia -> UG - Uganda	1
+EE - Estonia -> UY - Uruguay	1
+EL - Greece -> BB - Barbados	1
+EL - Greece -> BN - Brunei Darussalam	1
+EL - Greece -> CD - Congo (Democratic Republic of)	1
+EL - Greece -> CU - Cuba	1
+EL - Greece -> EC - Ecuador	1
+EL - Greece -> ID - Indonesia	1
+EL - Greece -> KG - Kyrgyzstan	1
+EL - Greece -> KR - Korea (Republic of)	1
+EL - Greece -> KZ - Kazakhstan	1
+EL - Greece -> MX - Mexico	1
+EL - Greece -> NZ - New Zealand	1
+EL - Greece -> PH - Philippines	1
+EL - Greece -> TW - Taiwan	1
+EL - Greece -> UY - Uruguay	1
+ES - Spain -> AO - Angola	1
+ES - Spain -> BF - Burkina Faso	1
+ES - Spain -> BI - Burundi	1
+ES - Spain -> BW - Botswana	1
+ES - Spain -> BZ - Belize	1
+ES - Spain -> CD - Congo (Democratic Republic of)	1
+ES - Spain -> CN - China	1
+ES - Spain -> GQ - Equatorial Guinea	1
+ES - Spain -> LA - Lao (People's Democratic Republic)	1
+ES - Spain -> LK - Sri Lanka	1
+ES - Spain -> MC - Monaco	1
+ES - Spain -> NG - Nigeria	1
+ES - Spain -> PF - French Polynesia	1
+ES - Spain -> RU - Russia	1
+ES - Spain -> VN - Vietnam	1
+ET - Ethiopia -> NL - Netherlands	1
+ET - Ethiopia -> RO - Romania	1
+FI - Finland -> AM - Armenia	1
+FI - Finland -> CN - China (People's Republic of)	1
+FI - Finland -> JP - Japan	1
+FI - Finland -> LB - Lebanon	1
+FI - Finland -> LK - Sri Lanka	1
+FI - Finland -> MA - Morocco	1
+FI - Finland -> MX - Mexico	1
+FI - Finland -> TZ - Tanzania (United Republic of)	1
+FJ - Fiji -> HU - Hungary	1
+FR - France -> BO - Bolivia	1
+FR - France -> CG - Congo	1
+FR - France -> CV - Cabo Verde	1
+FR - France -> GA - Gabon	1
+FR - France -> GI - Gibraltar	1
+FR - France -> JM - Jamaica	1
+FR - France -> KZ - Kazakhstan	1
+FR - France -> LC - Saint Lucia	1
+FR - France -> LK - Sri Lanka	1
+FR - France -> NE - Niger	1
+FR - France -> NP - Nepal	1
+FR - France -> SA - Saudi Arabia	1
+FR - France -> UA - Ukraine	1
+FR - France -> VE - Venezuela	1
+GA - Gabon -> DE - Germany	1
+GH - Ghana -> IS - Iceland	1
+GH - Ghana -> LT - Lithuania	1
+GL - Greenland -> DK - Denmark	1
+GN - Guinea -> BE - Belgium	1
+GT - Guatemala -> FR - France	1
+GT - Guatemala -> NO - Norway	1
+HK - Hong Kong -> PL - Poland	1
+HN - Honduras -> RO - Romania	1
+HR - Croatia -> AZ - Azerbaijan	1
+HR - Croatia -> CH - Switzerland	1
+HR - Croatia -> CL - Chile	1
+HR - Croatia -> CN - China	1
+HR - Croatia -> EC - Ecuador	1
+HR - Croatia -> KG - Kyrgyzstan	1
+HR - Croatia -> LB - Lebanon	1
+HR - Croatia -> MY - Malaysia	1
+HR - Croatia -> VN - Viet Nam	1
+HT - Haiti -> DE - Germany	1
+HU - Hungary -> BR - Brazil	1
+HU - Hungary -> CV - Cape Verde	1
+HU - Hungary -> GH - Ghana	1
+HU - Hungary -> HK - Hong Kong	1
+HU - Hungary -> PS - Palestine	1
+HU - Hungary -> UZ - Uzbekistan	1
+HU - Hungary -> VA - Holy See (Vatican City State)	1
+ID - Indonesia -> BE - Belgium	1
+ID - Indonesia -> IT - Italy	1
+IE - Ireland -> BA - Bosnia and Herzegovina	1
+IE - Ireland -> GE - Georgia	1
+IE - Ireland -> HK - Hong Kong	1
+IE - Ireland -> IN - India	1
+IE - Ireland -> MK - The Republic of North Macedonia	1
+IE - Ireland -> NZ - New Zealand	1
+IE - Ireland -> PK - Pakistan	1
+IE - Ireland -> RS - Serbia	1
+IE - Ireland -> RW - Rwanda	1
+IL - Israel -> IS - Iceland	1
+IN - India -> IS - Iceland	1
+IN - India -> SE - Sweden	1
+IQ - Iraq -> FI - Finland	1
+IR - Iran (Islamic Republic of) -> EE - Estonia	1
+IR - Iran (Islamic Republic of) -> FI - Finland	1
+IR - Iran (Islamic Republic of) -> LV - Latvia	1
+IR - Iran (Islamic Republic of) -> SI - Slovenia	1
+IS - Iceland -> AU - Australia	1
+IS - Iceland -> GE - Georgia	1
+IS - Iceland -> IN - India	1
+IS - Iceland -> JO - Jordan	1
+IS - Iceland -> KR - South Korea	1
+IS - Iceland -> LB - Lebanon	1
+IS - Iceland -> ME - Montenegro	1
+IS - Iceland -> PS - Palestine	1
+IS - Iceland -> US - United States of America	1
+IS - Iceland -> XK - Kosovo * UN resolution	1
+IS - Iceland -> ZA - South Africa	1
+IT - Italy -> CI - Cote d'Ivoire	1
+IT - Italy -> CN - China (People's Republic of)	1
+IT - Italy -> CO - Colombia	1
+IT - Italy -> CW - Curaçao	1
+IT - Italy -> GH - Ghana	1
+IT - Italy -> GW - Guinea-Bissau	1
+IT - Italy -> HK - Hong Kong	1
+IT - Italy -> IR - Iran (Islamic Republic of)	1
+IT - Italy -> KP - North Korea	1
+IT - Italy -> KR - Korea (Republic of)	1
+IT - Italy -> LK - Sri Lanka	1
+IT - Italy -> MC - Monaco	1
+IT - Italy -> MN - Mongolia	1
+IT - Italy -> NZ - New Zealand	1
+IT - Italy -> OM - Oman	1
+IT - Italy -> PF - French Polynesia	1
+IT - Italy -> PK - Pakistan	1
+IT - Italy -> PY - Paraguay	1
+IT - Italy -> SV - El Salvador	1
+IT - Italy -> ZM - Zambia	1
+JM - Jamaica -> AT - Austria	1
+JM - Jamaica -> PL - Poland	1
+JO - Jordan -> SI - Slovenia	1
+JP - Japan -> CY - Cyprus	1
+JP - Japan -> NL - Netherlands	1
+JP - Japan -> PT - Portugal	1
+JP - Japan -> SI - Slovenia	1
+KE - Kenya -> AT - Austria	1
+KE - Kenya -> IS - Iceland	1
+KH - Cambodia -> HU - Hungary	1
+KN - St Kitts and Nevis -> RO - Romania	1
+KR - Korea (Republic of) -> EL - Greece	1
+KR - Korea (Republic of) -> HR - Croatia	1
+KR - Korea (Republic of) -> SK - Slovakia	1
+KR - South Korea -> CZ - Czechia	1
+KR - South Korea -> LT - Lithuania	1
+KZ - Kazakhstan -> HR - Croatia	1
+KZ - Kazakhstan -> IE - Ireland	1
+KZ - Kazakhstan -> LV - Latvia	1
+LA - Lao (People's Democratic Republic) -> LU - Luxembourg	1
+LB - Lebanon -> CZ - Czechia	1
+LI - Liechtenstein -> CW - Curaçao	1
+LI - Liechtenstein -> DK - Denmark	1
+LI - Liechtenstein -> EE - Estonia	1
+LI - Liechtenstein -> IS - Iceland	1
+LI - Liechtenstein -> JP - Japan	1
+LI - Liechtenstein -> KE - Kenya	1
+LI - Liechtenstein -> LV - Latvia	1
+LI - Liechtenstein -> MA - Morocco	1
+LI - Liechtenstein -> PL - Poland	1
+LI - Liechtenstein -> PT - Portugal	1
+LI - Liechtenstein -> UK - United Kingdom	1
+LK - Sri Lanka -> SE - Sweden	1
+LK - Sri Lanka -> TR - Turkey	1
+LK - Sri Lanka -> UK - United Kingdom	1
+LT - Lithuania -> KE - Kenya	1
+LT - Lithuania -> MD - Moldova (Republic of)	1
+LT - Lithuania -> PH - Philippines	1
+LT - Lithuania -> PS - Palestine	1
+LT - Lithuania -> UZ - Uzbekistan	1
+LT - Lithuania -> VN - Vietnam	1
+LU - Luxembourg -> AZ - Azerbaijan	1
+LU - Luxembourg -> BA - Bosnia and Herzegovina	1
+LU - Luxembourg -> DK - Denmark	1
+LU - Luxembourg -> JO - Jordan	1
+LU - Luxembourg -> LI - Liechtenstein	1
+LU - Luxembourg -> MD - Republic of Moldova	1
+LU - Luxembourg -> RS - Serbia	1
+LU - Luxembourg -> TR - Türkiye	1
+LU - Luxembourg -> US - United States of America	1
+LU - Luxembourg -> ZA - South Africa	1
+LV - Latvia -> CH - Switzerland	1
+LV - Latvia -> CW - Curaçao	1
+LV - Latvia -> EC - Ecuador	1
+LV - Latvia -> JP - Japan	1
+LV - Latvia -> KG - Kyrgyzstan	1
+LV - Latvia -> LI - Liechtenstein	1
+LV - Latvia -> UA - Ukraine	1
+LV - Latvia -> UZ - Uzbekistan	1
+LV - Latvia -> XK - Kosovo	1
+LY - Libya -> TR - Türkiye	1
+MD - Moldova (Republic of) -> AT - Austria	1
+MD - Moldova (Republic of) -> EE - Estonia	1
+MD - Moldova (Republic of) -> FI - Finland	1
+MD - Moldova (Republic of) -> NO - Norway	1
+MD - Republic of Moldova -> BE - Belgium	1
+MG - Madagascar -> PL - Poland	1
+MK - North Macedonia -> IE - Ireland	1
+MK - North Macedonia -> LI - Liechtenstein	1
+MK - North Macedonia -> XK - Kosovo	1
+MK - The Republic of North Macedonia -> AZ - Azerbaijan	1
+MK - The Republic of North Macedonia -> DZ - Algeria	1
+MK - The Republic of North Macedonia -> EG - Egypt	1
+MK - The Republic of North Macedonia -> US - United States	1
+MN - Mongolia -> AT - Austria	1
+MN - Mongolia -> PT - Portugal	1
+MR - Mauritania -> FR - France	1
+MT - Malta -> AU - Australia	1
+MT - Malta -> PS - Palestine	1
+MT - Malta -> SD - Sudan	1
+MT - Malta -> SK - Slovakia	1
+MU - Mauritius -> EL - Greece	1
+MU - Mauritius -> SK - Slovakia	1
+MW - Malawi -> BE - Belgium	1
+MW - Malawi -> NO - Norway	1
+MX - Mexico -> RS - Serbia	1
+MX - Mexico -> TR - Turkey	1
+MY - Malaysia -> BE - Belgium	1
+MY - Malaysia -> SI - Slovenia	1
+NA - Namibia -> IT - Italy	1
+NE - Niger -> ES - Spain	1
+NG - Nigeria -> HU - Hungary	1
+NG - Nigeria -> PL - Poland	1
+NI - Nicaragua -> DE - Germany	1
+NL - Netherlands -> CI - Cote d'Ivoire	1
+NL - Netherlands -> CL - Chile	1
+NL - Netherlands -> FJ - Fiji	1
+NL - Netherlands -> GT - Guatemala	1
+NL - Netherlands -> HK - Hong Kong	1
+NL - Netherlands -> KH - Cambodia	1
+NL - Netherlands -> LA - Lao (People's Democratic Republic)	1
+NL - Netherlands -> MU - Mauritius	1
+NL - Netherlands -> RU - Russian Federation	1
+NL - Netherlands -> SG - Singapore	1
+NL - Netherlands -> SN - Senegal	1
+NL - Netherlands -> UZ - Uzbekistan	1
+NO - Norway -> AM - Armenia	1
+NO - Norway -> CH - Switzerland	1
+NO - Norway -> CL - Chile	1
+NO - Norway -> EG - Egypt	1
+NO - Norway -> FO - Faroe Islands	1
+NO - Norway -> ID - Indonesia	1
+NO - Norway -> KG - Kyrgyzstan	1
+NO - Norway -> LI - Liechtenstein	1
+NO - Norway -> LK - Sri Lanka	1
+NP - Nepal -> CY - Cyprus	1
+NP - Nepal -> EL - Greece	1
+NZ - New Zealand -> FI - Finland	1
+NZ - New Zealand -> IT - Italy	1
+NZ - New Zealand -> PL - Poland	1
+PA - Panama -> LV - Latvia	1
+PE - Peru -> FI - Finland	1
+PE - Peru -> UK - United Kingdom	1
+PH - Philippines -> EL - Greece	1
+PH - Philippines -> TR - Turkey	1
+PK - Pakistan -> BE - Belgium	1
+PK - Pakistan -> EL - Greece	1
+PK - Pakistan -> IE - Ireland	1
+PK - Pakistan -> RO - Romania	1
+PL - Poland -> BS - Bahamas	1
+PL - Poland -> EC - Ecuador	1
+PL - Poland -> KR - South Korea	1
+PL - Poland -> MN - Mongolia	1
+PL - Poland -> NZ - New Zealand	1
+PL - Poland -> PA - Panama	1
+PL - Poland -> RW - Rwanda	1
+PL - Poland -> SR - Suriname	1
+PL - Poland -> VN - Vietnam	1
+PL - Poland -> ZW - Zimbabwe	1
+PS - Palestine -> CY - Cyprus	1
+PS - Palestine -> IS - Iceland	1
+PS - Palestine -> LV - Latvia	1
+PT - Portugal -> BD - Bangladesh	1
+PT - Portugal -> BO - Bolivia	1
+PT - Portugal -> LA - Lao (People's Democratic Republic)	1
+PT - Portugal -> LK - Sri Lanka	1
+PT - Portugal -> PK - Pakistan	1
+PT - Portugal -> TL - Timor Leste	1
+PT - Portugal -> UA - Ukraine	1
+PT - Portugal -> UY - Uruguay	1
+PY - Paraguay -> RO - Romania	1
+RO - Romania -> BJ - Benin	1
+RO - Romania -> BW - Botswana	1
+RO - Romania -> CR - Costa Rica	1
+RO - Romania -> LB - Lebanon	1
+RO - Romania -> MV - Maldives	1
+RO - Romania -> NG - Nigeria	1
+RO - Romania -> SG - Singapore	1
+RO - Romania -> SM - San Marino	1
+RO - Romania -> TJ - Tajikistan	1
+RO - Romania -> TZ - Tanzania (United Republic of)	1
+RS - Serbia -> US - United States	1
+RS - Serbia -> XK - Kosovo * UN resolution	1
+RU - Russia -> AT - Austria	1
+RU - Russia -> EE - Estonia	1
+RU - Russian Federation -> IE - Ireland	1
+RU - Russian Federation -> LU - Luxembourg	1
+RW - Rwanda -> PL - Poland	1
+SD - Sudan -> FR - France	1
+SE - Sweden -> AL - Albania	1
+SE - Sweden -> AR - Argentina	1
+SE - Sweden -> IR - Iran (Islamic Republic of)	1
+SE - Sweden -> KH - Cambodia	1
+SE - Sweden -> LK - Sri Lanka	1
+SE - Sweden -> SG - Singapore	1
+SE - Sweden -> TZ - Tanzania (United Republic of)	1
+SE - Sweden -> US - United States	1
+SE - Sweden -> XK - Kosovo * UN resolution	1
+SE - Sweden -> ZW - Zimbabwe	1
+SG - Singapore -> PL - Poland	1
+SI - Slovenia -> CA - Canada	1
+SI - Slovenia -> CL - Chile	1
+SI - Slovenia -> KR - Korea (Republic of)	1
+SI - Slovenia -> MX - Mexico	1
+SI - Slovenia -> UZ - Uzbekistan	1
+SI - Slovenia -> XK - Kosovo	1
+SI - Slovenia -> XK - Kosovo * UN resolution	1
+SK - Slovakia -> BW - Botswana	1
+SK - Slovakia -> CA - Canada	1
+SK - Slovakia -> CO - Colombia	1
+SK - Slovakia -> EC - Ecuador	1
+SK - Slovakia -> IN - India	1
+SK - Slovakia -> IR - Iran (Islamic Republic of)	1
+SK - Slovakia -> KG - Kyrgyzstan	1
+SK - Slovakia -> KR - Korea (Republic of)	1
+SK - Slovakia -> TH - Thailand	1
+SN - Senegal -> BE - Belgium	1
+SN - Senegal -> BG - Bulgaria	1
+SN - Senegal -> EL - Greece	1
+SV - El Salvador -> CZ - Czechia	1
+SV - El Salvador -> SI - Slovenia	1
+SV - El Salvador -> SK - Slovakia	1
+SY - Syria -> TR - Türkiye	1
+TH - Thailand -> BG - Bulgaria	1
+TJ - Tajikistan -> PL - Poland	1
+TJ - Tajikistan -> RO - Romania	1
+TN - Tunisia -> MT - Malta	1
+TR - Turkey -> EG - Egypt	1
+TR - Turkey -> GM - Gambia	1
+TR - Turkey -> HK - Hong Kong	1
+TR - Turkey -> MX - Mexico	1
+TR - Turkey -> PE - Peru	1
+TR - Turkey -> PH - Philippines	1
+TR - Turkey -> SG - Singapore	1
+TR - Türkiye -> BR - Brazil	1
+TR - Türkiye -> CO - Colombia	1
+TR - Türkiye -> ID - Indonesia	1
+TR - Türkiye -> KW - Kuwait	1
+TR - Türkiye -> UZ - Uzbekistan	1
+TT - Trinidad and Tobago -> BG - Bulgaria	1
+TT - Trinidad and Tobago -> DE - Germany	1
+TT - Trinidad and Tobago -> LI - Liechtenstein	1
+TZ - Tanzania -> LI - Liechtenstein	1
+TZ - Tanzania (United Republic of) -> NO - Norway	1
+TZ - Tanzania (United Republic of) -> PL - Poland	1
+UA - Ukraine -> IS - Iceland	1
+UG - Uganda -> PL - Poland	1
+UK - United Kingdom -> AL - Albania	1
+UK - United Kingdom -> AR - Argentina	1
+UK - United Kingdom -> BD - Bangladesh	1
+UK - United Kingdom -> LI - Liechtenstein	1
+UK - United Kingdom -> MW - Malawi	1
+UK - United Kingdom -> PS - Palestine	1
+UK - United Kingdom -> UY - Uruguay	1
+UK - United Kingdom -> ZM - Zambia	1
+UK - United Kingdom -> ZW - Zimbabwe	1
+US - United States -> CY - Cyprus	1
+US - United States -> CZ - Czechia	1
+US - United States of America -> DE - Germany	1
+US - United States of America -> IE - Ireland	1
+UY - Uruguay -> EE - Estonia	1
+UY - Uruguay -> LT - Lithuania	1
+UY - Uruguay -> RO - Romania	1
+UZ - Uzbekistan -> HR - Croatia	1
+UZ - Uzbekistan -> MT - Malta	1
+VN - Viet Nam -> EE - Estonia	1
+VN - Viet Nam -> SK - Slovakia	1
+VN - Vietnam -> NO - Norway	1
+WF - Wallis and Futuna -> CZ - Czechia	1
+XK - Kosovo * UN resolution -> IS - Iceland	1
+ZA - South Africa -> SK - Slovakia	1

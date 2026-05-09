@@ -1,0 +1,192 @@
+FR - France	67041	112389	-45348
+TR - Turkey	27750	58570	-30820
+PL - Poland	43176	69612	-26436
+RO - Romania	24595	43979	-19384
+DE - Germany	84556	102891	-18335
+SK - Slovakia	10301	18846	-8545
+UA - Ukraine	76	8317	-8241
+LT - Lithuania	11129	18918	-7789
+HU - Hungary	21521	27972	-6451
+BG - Bulgaria	11920	18215	-6295
+NL - Netherlands	30274	35346	-5072
+LV - Latvia	8591	12023	-3432
+MK - North Macedonia	3461	6875	-3414
+RS - Serbia	3905	5929	-2024
+EE - Estonia	7679	9633	-1954
+AL - Albania	1484	2753	-1269
+BA - Bosnia and Herzegovina	1566	2641	-1075
+AM - Armenia	1601	2658	-1057
+MD - Moldova	362	1287	-925
+TN - Tunisia	624	1295	-671
+XK - Kosovo	482	1086	-604
+RU - Russia	260	798	-538
+PS - Palestine	504	993	-489
+EG - Egypt	325	792	-467
+DZ - Algeria	161	620	-459
+LB - Lebanon	277	662	-385
+KZ - Kazakhstan	119	502	-383
+JO - Jordan	670	984	-314
+AZ - Azerbaijan	618	926	-308
+ME - Montenegro	606	851	-245
+UZ - Uzbekistan	84	305	-221
+BY - Belarus	47	230	-183
+VN - Vietnam	261	441	-180
+IR - Iran	65	221	-156
+GH - Ghana	181	336	-155
+ET - Ethiopia	35	183	-148
+BT - Bhutan	28	166	-138
+CN - China	22	149	-127
+CM - Cameroon	48	167	-119
+IL - Israel	1427	1545	-118
+KG - Kyrgyzstan	50	166	-116
+MY - Malaysia	173	287	-114
+CI - Cote d'Ivoire	81	193	-112
+IN - India	202	312	-110
+UG - Uganda	109	203	-94
+KE - Kenya	176	266	-90
+SY - Syrian Arab Republic	10	89	-79
+IQ - Iraq	11	79	-68
+NG - Nigeria	21	85	-64
+PK - Pakistan	11	75	-64
+TH - Thailand	252	306	-54
+SN - Senegal	141	194	-53
+ML - Mali	4	53	-49
+MZ - Mozambique	60	102	-42
+BF - Burkina Faso	5	45	-40
+BJ - Benin	68	108	-40
+BR - Brazil	263	302	-39
+HT - Haiti	0	35	-35
+CU - Cuba	65	99	-34
+PH - Philippines	78	112	-34
+LY - Libya	0	28	-28
+LA - Lao (People's Democratic Republic)	12	38	-26
+BD - Bangladesh	34	59	-25
+HN - Honduras	19	43	-24
+MN - Mongolia	31	55	-24
+ID - Indonesia	226	249	-23
+TJ - Tajikistan	24	46	-22
+TT - Trinidad and Tobago	6	26	-20
+MM - Myanmar	6	24	-18
+SO - Somalia	0	18	-18
+NE - Niger	2	17	-15
+NA - Namibia	70	84	-14
+SV - El Salvador	13	27	-14
+MG - Madagascar	67	80	-13
+TW - Taiwan	48	61	-13
+PY - Paraguay	16	28	-12
+GN - Guinea	9	19	-10
+NP - Nepal	117	127	-10
+TD - Chad	4	14	-10
+TL - Timor Leste	3	13	-10
+BW - Botswana	3	12	-9
+GT - Guatemala	34	43	-9
+ZM - Zambia	28	37	-9
+KH - Cambodia	133	141	-8
+NI - Nicaragua	5	13	-8
+TK - Tokelau	0	7	-7
+UY - Uruguay	59	66	-7
+LS - Lesotho	0	6	-6
+TZ - Tanzania	157	163	-6
+ZW - Zimbabwe	9	15	-6
+BI - Burundi	2	7	-5
+GM - Gambia	7	12	-5
+LR - Liberia	0	5	-5
+MO - Macao	0	3	-3
+MV - Maldives	1	4	-3
+AF - Afghanistan	0	2	-2
+GQ - Equatorial Guinea	1	3	-2
+JM - Jamaica	17	19	-2
+VE - Venezuela	3	5	-2
+DO - Dominican Republic	95	96	-1
+KM - Comoros	3	4	-1
+LI - Liechtenstein	166	167	-1
+SC - Seychelles	2	3	-1
+SY - Syria	0	1	-1
+WF - Wallis and Futuna	0	1	-1
+LK - Sri Lanka	39	39	0
+PG - Papua New Guinea	3	3	0
+BN - Brunei Darussalam	1	0	1
+BS - Bahamas	1	0	1
+CK - Cook Islands	1	0	1
+GI - Gibraltar	1	0	1
+KW - Kuwait	1	0	1
+OM - Oman	1	0	1
+SA - Saudi Arabia	1	0	1
+SD - Sudan	25	24	1
+VA - Holy See (Vatican City State)	1	0	1
+AO - Angola	12	10	2
+CF - Central African Republic	2	0	2
+GA - Gabon	6	4	2
+TF - French Southern and Antarctic Territories	2	0	2
+BH - Bahrain	3	0	3
+BZ - Belize	4	0	4
+CG - Congo	5	1	4
+MR - Mauritania	15	11	4
+SL - Sierra Leone	10	6	4
+SZ - Eswatini	4	0	4
+KP - North Korea	5	0	5
+KN - St Kitts and Nevis	7	1	6
+LC - Saint Lucia	6	0	6
+MW - Malawi	21	15	6
+AW - Aruba	106	99	7
+QA - Qatar	7	0	7
+TG - Togo	53	46	7
+FJ - Fiji	14	6	8
+BB - Barbados	10	1	9
+EC - Ecuador	86	77	9
+PA - Panama	18	9	9
+PF - French Polynesia	11	2	9
+BO - Bolivia	52	42	10
+CO - Colombia	186	175	11
+ST - Sao Tome and Principe	19	8	11
+CD - Democratic Republic of the Congo	27	15	12
+DJ - Djibouti	12	0	12
+AD - Andorra	14	0	14
+SM - San Marino	14	0	14
+GW - Guinea-Bissau	18	3	15
+MC - Monaco	16	0	16
+RW - Rwanda	58	39	19
+AR - Argentina	210	190	20
+FO - Faroe Islands	21	0	21
+HK - Hong Kong	32	7	25
+MU - Mauritius	77	50	27
+ZA - South Africa	504	474	30
+NZ - New Zealand	49	6	43
+SR - Suriname	66	22	44
+CV - Cabo Verde	186	140	46
+CR - Costa Rica	84	37	47
+SG - Singapore	62	12	50
+SX - Sint Maarten	58	8	50
+PE - Peru	117	66	51
+GL - Greenland	87	31	56
+CL - Chile	229	167	62
+AE - United Arab Emirates	79	0	79
+CW - Curaçao	127	31	96
+HR - Croatia	13921	13812	109
+MX - Mexico	284	151	133
+AU - Australia	230	53	177
+KR - South Korea	331	80	251
+JP - Japan	371	114	257
+GE - Georgia	5655	5070	585
+MA - Morocco	2394	1613	781
+US - United States	1157	312	845
+SI - Slovenia	12503	11542	961
+CZ - Czechia	30321	29356	965
+CA - Canada	1177	188	989
+CH - Switzerland	1217	2	1215
+DK - Denmark	16380	14046	2334
+BE - Belgium	27786	25444	2342
+LU - Luxembourg	3753	1381	2372
+UK - United Kingdom	24213	21404	2809
+IS - Iceland	6309	2671	3638
+SE - Sweden	22156	16905	5251
+NO - Norway	16374	11120	5254
+AT - Austria	26983	21525	5458
+CY - Cyprus	11388	4111	7277
+EL - Greece	34652	27101	7551
+FI - Finland	24195	16065	8130
+IT - Italy	111015	100362	10653
+MT - Malta	23544	2578	20966
+PT - Portugal	55349	31078	24271
+IE - Ireland	41932	8736	33196
+ES - Spain	163356	107071	56285
